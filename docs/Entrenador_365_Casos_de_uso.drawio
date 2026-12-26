@@ -1,0 +1,756 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="vista1" name="Vista general">
+    <mxGraphModel pageWidth="1320" pageHeight="1600" grid="0" page="1" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v1" parent="1" vertex="1" value="ENTRENADOR 365     /     WEB LOCAL" style="text;html=0;align=center;verticalAlign=middle;fontSize=18;fontFamily=Arial;fontStyle=1;fontColor=#006B5F;fillColor=none;strokeColor=none;">
+          <mxGeometry x="49" y="35.4" width="336.03027343750006" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="v2" parent="1" vertex="1" value="UML     /     VISTA GENERAL" style="text;html=0;align=center;verticalAlign=middle;fontSize=18;fontFamily=Arial;fontStyle=1;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="1020.98828125" y="35.4" width="250.01171875000003" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="v3" parent="1" vertex="1" value="Diagrama de casos de uso" style="text;html=0;align=center;verticalAlign=middle;fontSize=46;fontFamily=Arial;fontStyle=1;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="47" y="72.80000000000001" width="590.345703125" height="64.39999999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="v4" parent="1" vertex="1" value="Los 29 casos de uso corresponden a un único actor. El mismo usuario aparece a ambos lados del diagrama." style="text;html=0;align=center;verticalAlign=middle;fontSize=22;fontFamily=Arial;fontStyle=0;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="49" y="138.6" width="1070.275390625" height="30.799999999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="v5" parent="1" vertex="1" value="" style="strokeColor=none;fillColor=#BACDD3;">
+          <mxGeometry x="54" y="1515.25" width="1212" height="1.5" as="geometry" />
+        </mxCell>
+        <mxCell id="v6" parent="1" vertex="1" value="Entrenador 365     /     Requisitos v1.1 y propuesta RF-34     ·     Prototipo HTML v2" style="text;html=0;align=center;verticalAlign=middle;fontSize=18;fontFamily=Arial;fontStyle=0;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="49" y="1541.4" width="672.2998046875001" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="v7" parent="1" vertex="1" value="01   /   03" style="text;html=0;align=center;verticalAlign=middle;fontSize=18;fontFamily=Arial;fontStyle=1;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="1185.9501953125" y="1541.4" width="85.04980468750001" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="v8" parent="1" vertex="1" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#142F42;strokeWidth=2;">
+          <mxGeometry x="140" y="199" width="1040" height="1182" as="geometry" />
+        </mxCell>
+        <mxCell id="v9" parent="1" vertex="1" value="Entrenador 365" style="text;html=0;align=center;verticalAlign=middle;fontSize=24;fontFamily=Arial;fontStyle=1;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="567.63671875" y="212.2" width="184.7265625" height="33.599999999999994" as="geometry" />
+        </mxCell>
+        <mxCell id="v10" parent="1" vertex="1" value="" style="strokeColor=none;fillColor=#BACDD3;">
+          <mxGeometry x="140" y="254.5" width="1040" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v11" parent="1" vertex="1" value="" style="strokeColor=none;fillColor=#BACDD3;">
+          <mxGeometry x="140" y="817.5" width="1040" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v12" parent="1" vertex="1" value="" style="rounded=0;fillColor=#D8E2E5;strokeColor=none;strokeWidth=1;">
+          <mxGeometry x="659.5" y="255" width="1" height="1126" as="geometry" />
+        </mxCell>
+        <mxCell id="v13" parent="1" vertex="1" value="Preparación de la sesión" style="text;html=0;align=center;verticalAlign=middle;fontSize=23;fontFamily=Arial;fontStyle=1;fontColor=#006B5F;fillColor=none;strokeColor=none;">
+          <mxGeometry x="287.498779296875" y="269.9" width="281.00244140625" height="32.199999999999996" as="geometry" />
+        </mxCell>
+        <mxCell id="cu1" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#006B5F&quot;&gt;CU-01&lt;/span&gt;&lt;br/&gt;Consultar la próxima rutina" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#006B5F;fillColor=#ECF8F4;fontColor=#142F42;fontSize=19;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="215.0" y="313.0" width="426" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="cu2" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#006B5F&quot;&gt;CU-02&lt;/span&gt;&lt;br/&gt;Iniciar una rutina" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#006B5F;fillColor=#ECF8F4;fontColor=#142F42;fontSize=19;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="215.0" y="376.0" width="426" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="cu3" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#006B5F&quot;&gt;CU-03&lt;/span&gt;&lt;br/&gt;Elegir otra rutina" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#006B5F;fillColor=#ECF8F4;fontColor=#142F42;fontSize=19;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="215.0" y="439.0" width="426" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="cu4" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#006B5F&quot;&gt;CU-04&lt;/span&gt;&lt;br/&gt;Retomar un borrador" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#006B5F;fillColor=#ECF8F4;fontColor=#142F42;fontSize=19;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="215.0" y="502.0" width="426" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="cu5" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#006B5F&quot;&gt;CU-05&lt;/span&gt;&lt;br/&gt;Respaldar y descartar el borrador" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#006B5F;fillColor=#ECF8F4;fontColor=#142F42;fontSize=19;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="215.0" y="565.0" width="426" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="cu29" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#9A490A&quot;&gt;CU-29   ·   PENDIENTE&lt;/span&gt;&lt;br/&gt;Hacer el calentamiento guiado" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#9A490A;fillColor=#FFF3DF;fontColor=#142F42;fontSize=19;fontStyle=1;fontFamily=Arial;dashed=1;">
+          <mxGeometry x="215.0" y="628.0" width="426" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="cu6" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#006B5F&quot;&gt;CU-06&lt;/span&gt;&lt;br/&gt;Temporizar el calentamiento" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#006B5F;fillColor=#ECF8F4;fontColor=#142F42;fontSize=19;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="215.0" y="691.0" width="426" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="cu7" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#006B5F&quot;&gt;CU-07&lt;/span&gt;&lt;br/&gt;Ajustar el sonido y la pantalla" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#006B5F;fillColor=#ECF8F4;fontColor=#142F42;fontSize=19;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="215.0" y="754.0" width="426" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="v22" parent="1" vertex="1" value="Ejercicios y tiempos" style="text;html=0;align=center;verticalAlign=middle;fontSize=23;fontFamily=Arial;fontStyle=1;fontColor=#215F99;fillColor=none;strokeColor=none;">
+          <mxGeometry x="311.78466796875" y="831.9" width="232.4306640625" height="32.199999999999996" as="geometry" />
+        </mxCell>
+        <mxCell id="cu8" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#215F99&quot;&gt;CU-08&lt;/span&gt;&lt;br/&gt;Seguir la guía de ejercicios" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#215F99;fillColor=#EFF6FC;fontColor=#142F42;fontSize=21;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="215.0" y="878.0" width="426" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="cu9" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#215F99&quot;&gt;CU-09&lt;/span&gt;&lt;br/&gt;Consultar la técnica" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#215F99;fillColor=#EFF6FC;fontColor=#142F42;fontSize=21;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="215.0" y="950.0" width="426" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="cu10" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#215F99&quot;&gt;CU-10&lt;/span&gt;&lt;br/&gt;Registrar una serie" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#215F99;fillColor=#EFF6FC;fontColor=#142F42;fontSize=21;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="215.0" y="1022.0" width="426" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="cu11" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#215F99&quot;&gt;CU-11&lt;/span&gt;&lt;br/&gt;Editar u omitir una serie" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#215F99;fillColor=#EFF6FC;fontColor=#142F42;fontSize=21;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="215.0" y="1094.0" width="426" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="cu12" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#215F99&quot;&gt;CU-12&lt;/span&gt;&lt;br/&gt;Controlar el descanso entre series" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#215F99;fillColor=#EFF6FC;fontColor=#142F42;fontSize=20;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="215.0" y="1166.0" width="426" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="cu13" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#215F99&quot;&gt;CU-13&lt;/span&gt;&lt;br/&gt;Consultar el tiempo total" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#215F99;fillColor=#EFF6FC;fontColor=#142F42;fontSize=21;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="215.0" y="1238.0" width="426" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="cu14" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#9A490A&quot;&gt;CU-14   ·   PENDIENTE&lt;/span&gt;&lt;br/&gt;Reiniciar el reloj de la sesión" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#9A490A;fillColor=#FFF3DF;fontColor=#142F42;fontSize=21;fontStyle=1;fontFamily=Arial;dashed=1;">
+          <mxGeometry x="215.0" y="1310.0" width="426" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="v30" parent="1" vertex="1" value="Cierre y progreso" style="text;html=0;align=center;verticalAlign=middle;fontSize=23;fontFamily=Arial;fontStyle=1;fontColor=#624E94;fillColor=none;strokeColor=none;">
+          <mxGeometry x="791.131103515625" y="269.9" width="201.73779296875" height="32.199999999999996" as="geometry" />
+        </mxCell>
+        <mxCell id="cu15" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#624E94&quot;&gt;CU-15&lt;/span&gt;&lt;br/&gt;Guardar el entrenamiento" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#624E94;fillColor=#F5F2FC;fontColor=#142F42;fontSize=21;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="679.0" y="316.0" width="426" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="cu16" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#624E94&quot;&gt;CU-16&lt;/span&gt;&lt;br/&gt;Revisar el resumen y la fecha" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#624E94;fillColor=#F5F2FC;fontColor=#142F42;fontSize=21;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="679.0" y="388.0" width="426" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="cu17" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#624E94&quot;&gt;CU-17&lt;/span&gt;&lt;br/&gt;Decidir si una sesión parcial cuenta" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#624E94;fillColor=#F5F2FC;fontColor=#142F42;fontSize=19;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="679.0" y="460.0" width="426" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="cu18" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#624E94&quot;&gt;CU-18&lt;/span&gt;&lt;br/&gt;Programar revisiones de progreso" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#624E94;fillColor=#F5F2FC;fontColor=#142F42;fontSize=20;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="679.0" y="532.0" width="426" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="cu19" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#624E94&quot;&gt;CU-19&lt;/span&gt;&lt;br/&gt;Registrar una revisión de progreso" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#624E94;fillColor=#F5F2FC;fontColor=#142F42;fontSize=19;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="679.0" y="604.0" width="426" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="cu20" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#624E94&quot;&gt;CU-20&lt;/span&gt;&lt;br/&gt;Comparar medidas y series" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#624E94;fillColor=#F5F2FC;fontColor=#142F42;fontSize=21;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="679.0" y="676.0" width="426" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="cu21" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#624E94&quot;&gt;CU-21&lt;/span&gt;&lt;br/&gt;Registrar un descanso o caminata" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#624E94;fillColor=#F5F2FC;fontColor=#142F42;fontSize=20;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="679.0" y="748.0" width="426" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="v38" parent="1" vertex="1" value="Historial y archivos" style="text;html=0;align=center;verticalAlign=middle;fontSize=23;fontFamily=Arial;fontStyle=1;fontColor=#16697B;fillColor=none;strokeColor=none;">
+          <mxGeometry x="780.900146484375" y="831.9" width="222.19970703125" height="32.199999999999996" as="geometry" />
+        </mxCell>
+        <mxCell id="cu22" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#16697B&quot;&gt;CU-22&lt;/span&gt;&lt;br/&gt;Consultar el historial" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#16697B;fillColor=#EFF8FA;fontColor=#142F42;fontSize=21;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="679.0" y="878.0" width="426" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="cu23" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#16697B&quot;&gt;CU-23&lt;/span&gt;&lt;br/&gt;Exportar entrenamientos" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#16697B;fillColor=#EFF8FA;fontColor=#142F42;fontSize=21;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="679.0" y="950.0" width="426" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="cu24" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#16697B&quot;&gt;CU-24&lt;/span&gt;&lt;br/&gt;Descargar una copia completa" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#16697B;fillColor=#EFF8FA;fontColor=#142F42;fontSize=21;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="679.0" y="1022.0" width="426" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="cu25" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#16697B&quot;&gt;CU-25&lt;/span&gt;&lt;br/&gt;Importar y combinar datos" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#16697B;fillColor=#EFF8FA;fontColor=#142F42;fontSize=21;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="679.0" y="1094.0" width="426" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="cu26" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#16697B&quot;&gt;CU-26&lt;/span&gt;&lt;br/&gt;Guardar en una carpeta autorizada" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#16697B;fillColor=#EFF8FA;fontColor=#142F42;fontSize=20;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="679.0" y="1166.0" width="426" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="cu27" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#16697B&quot;&gt;CU-27&lt;/span&gt;&lt;br/&gt;Comprobar el estado del guardado" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#16697B;fillColor=#EFF8FA;fontColor=#142F42;fontSize=20;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="679.0" y="1238.0" width="426" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="cu28" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#16697B&quot;&gt;CU-28&lt;/span&gt;&lt;br/&gt;Actualizar el plan desde JSON" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#16697B;fillColor=#EFF8FA;fontColor=#142F42;fontSize=21;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="679.0" y="1310.0" width="426" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="actor0" parent="1" vertex="1" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;strokeWidth=3;strokeColor=#142F42;fillColor=none;">
+          <mxGeometry x="40" y="774" width="48" height="101" as="geometry" />
+        </mxCell>
+        <mxCell id="v47" parent="1" vertex="1" value="Usuario" style="text;html=0;align=center;verticalAlign=middle;fontSize=19;fontFamily=Arial;fontStyle=1;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="23.630126953125" y="889.7" width="80.73974609375" height="26.599999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="e48" parent="1" edge="1" source="actor0" target="cu1" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=1;exitY=0.435;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="195" y="341" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e49" parent="1" edge="1" source="actor0" target="cu2" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=1;exitY=0.435;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="195" y="404" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e50" parent="1" edge="1" source="actor0" target="cu3" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=1;exitY=0.435;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="195" y="467" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e51" parent="1" edge="1" source="actor0" target="cu4" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=1;exitY=0.435;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="195" y="530" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e52" parent="1" edge="1" source="actor0" target="cu5" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=1;exitY=0.435;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="195" y="593" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e53" parent="1" edge="1" source="actor0" target="cu29" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=1;exitY=0.435;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="195" y="656" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e54" parent="1" edge="1" source="actor0" target="cu6" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=1;exitY=0.435;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="195" y="719" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e55" parent="1" edge="1" source="actor0" target="cu7" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=1;exitY=0.435;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="195" y="782" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e56" parent="1" edge="1" source="actor0" target="cu8" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=1;exitY=0.435;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="195" y="910" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e57" parent="1" edge="1" source="actor0" target="cu9" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=1;exitY=0.435;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="195" y="982" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e58" parent="1" edge="1" source="actor0" target="cu10" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=1;exitY=0.435;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="195" y="1054" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e59" parent="1" edge="1" source="actor0" target="cu11" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=1;exitY=0.435;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="195" y="1126" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e60" parent="1" edge="1" source="actor0" target="cu12" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=1;exitY=0.435;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="195" y="1198" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e61" parent="1" edge="1" source="actor0" target="cu13" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=1;exitY=0.435;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="195" y="1270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e62" parent="1" edge="1" source="actor0" target="cu14" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=1;exitY=0.435;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="195" y="1342" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="actor1" parent="1" vertex="1" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;strokeWidth=3;strokeColor=#142F42;fillColor=none;">
+          <mxGeometry x="1232" y="774" width="48" height="101" as="geometry" />
+        </mxCell>
+        <mxCell id="v64" parent="1" vertex="1" value="Usuario" style="text;html=0;align=center;verticalAlign=middle;fontSize=19;fontFamily=Arial;fontStyle=1;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="1215.630126953125" y="889.7" width="80.73974609375" height="26.599999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="e65" parent="1" edge="1" source="actor1" target="cu15" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=0;exitY=0.435;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1125" y="348" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e66" parent="1" edge="1" source="actor1" target="cu16" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=0;exitY=0.435;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1125" y="420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e67" parent="1" edge="1" source="actor1" target="cu17" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=0;exitY=0.435;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1125" y="492" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e68" parent="1" edge="1" source="actor1" target="cu18" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=0;exitY=0.435;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1125" y="564" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e69" parent="1" edge="1" source="actor1" target="cu19" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=0;exitY=0.435;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1125" y="636" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e70" parent="1" edge="1" source="actor1" target="cu20" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=0;exitY=0.435;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1125" y="708" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e71" parent="1" edge="1" source="actor1" target="cu21" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=0;exitY=0.435;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1125" y="780" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e72" parent="1" edge="1" source="actor1" target="cu22" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=0;exitY=0.435;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1125" y="910" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e73" parent="1" edge="1" source="actor1" target="cu23" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=0;exitY=0.435;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1125" y="982" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e74" parent="1" edge="1" source="actor1" target="cu24" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=0;exitY=0.435;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1125" y="1054" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e75" parent="1" edge="1" source="actor1" target="cu25" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=0;exitY=0.435;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1125" y="1126" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e76" parent="1" edge="1" source="actor1" target="cu26" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=0;exitY=0.435;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1125" y="1198" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e77" parent="1" edge="1" source="actor1" target="cu27" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=0;exitY=0.435;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1125" y="1270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e78" parent="1" edge="1" source="actor1" target="cu28" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=0;exitY=0.435;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1125" y="1342" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v79" parent="1" vertex="1" value="CU-29" style="text;html=0;align=center;verticalAlign=middle;fontSize=21;fontFamily=Arial;fontStyle=1;fontColor=#9A490A;fillColor=none;strokeColor=none;">
+          <mxGeometry x="49" y="1408.3" width="70.6826171875" height="29.4" as="geometry" />
+        </mxCell>
+        <mxCell id="v80" parent="1" vertex="1" value="Cada rutina debe tener guardada su propia lista de ejercicios de calentamiento. La guía está pendiente." style="text;html=0;align=center;verticalAlign=middle;fontSize=21;fontFamily=Arial;fontStyle=0;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="153" y="1408.3" width="974.3183593750001" height="29.4" as="geometry" />
+        </mxCell>
+        <mxCell id="v81" parent="1" vertex="1" value="CU-14" style="text;html=0;align=center;verticalAlign=middle;fontSize=21;fontFamily=Arial;fontStyle=1;fontColor=#9A490A;fillColor=none;strokeColor=none;">
+          <mxGeometry x="49" y="1454.3" width="70.6826171875" height="29.4" as="geometry" />
+        </mxCell>
+        <mxCell id="v82" parent="1" vertex="1" value="También queda pendiente reiniciar el reloj total sin modificar los descansos ni los resultados registrados." style="text;html=0;align=center;verticalAlign=middle;fontSize=21;fontFamily=Arial;fontStyle=0;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="153" y="1454.3" width="982.3471679687501" height="29.4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="vista2" name="Calentamiento">
+    <mxGraphModel pageWidth="1320" pageHeight="1600" grid="0" page="1" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v1" parent="1" vertex="1" value="ENTRENADOR 365     /     WEB LOCAL" style="text;html=0;align=center;verticalAlign=middle;fontSize=18;fontFamily=Arial;fontStyle=1;fontColor=#006B5F;fillColor=none;strokeColor=none;">
+          <mxGeometry x="49" y="35.4" width="336.03027343750006" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="v2" parent="1" vertex="1" value="UML     /     CALENTAMIENTO" style="text;html=0;align=center;verticalAlign=middle;fontSize=18;fontFamily=Arial;fontStyle=1;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="1011.0126953125" y="35.4" width="259.9873046875" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="v3" parent="1" vertex="1" value="Calentamiento según la rutina" style="text;html=0;align=center;verticalAlign=middle;fontSize=46;fontFamily=Arial;fontStyle=1;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="47" y="72.80000000000001" width="666.892578125" height="64.39999999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="v4" parent="1" vertex="1" value="Antes de la primera serie de fuerza, el usuario puede seguir los ejercicios de calentamiento de la rutina que eligió." style="text;html=0;align=center;verticalAlign=middle;fontSize=22;fontFamily=Arial;fontStyle=0;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="49" y="138.6" width="1120.419921875" height="30.799999999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="v5" parent="1" vertex="1" value="" style="strokeColor=none;fillColor=#BACDD3;">
+          <mxGeometry x="54" y="1515.25" width="1212" height="1.5" as="geometry" />
+        </mxCell>
+        <mxCell id="v6" parent="1" vertex="1" value="Entrenador 365     /     Requisitos v1.1 y propuesta RF-34     ·     Prototipo HTML v2" style="text;html=0;align=center;verticalAlign=middle;fontSize=18;fontFamily=Arial;fontStyle=0;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="49" y="1541.4" width="672.2998046875001" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="v7" parent="1" vertex="1" value="02   /   03" style="text;html=0;align=center;verticalAlign=middle;fontSize=18;fontFamily=Arial;fontStyle=1;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="1185.9501953125" y="1541.4" width="85.04980468750001" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="v8" parent="1" vertex="1" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#142F42;strokeWidth=2;">
+          <mxGeometry x="166" y="204" width="1100" height="722" as="geometry" />
+        </mxCell>
+        <mxCell id="v9" parent="1" vertex="1" value="Entrenador 365" style="text;html=0;align=center;verticalAlign=middle;fontSize=24;fontFamily=Arial;fontStyle=1;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="623.63671875" y="227.2" width="184.7265625" height="33.599999999999994" as="geometry" />
+        </mxCell>
+        <mxCell id="v10" parent="1" vertex="1" value="" style="strokeColor=none;fillColor=#BACDD3;">
+          <mxGeometry x="166" y="277.5" width="1100" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" parent="1" vertex="1" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;strokeWidth=3;strokeColor=#142F42;fillColor=none;">
+          <mxGeometry x="56" y="552" width="48" height="101" as="geometry" />
+        </mxCell>
+        <mxCell id="v12" parent="1" vertex="1" value="Usuario" style="text;html=0;align=center;verticalAlign=middle;fontSize=19;fontFamily=Arial;fontStyle=1;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="39.630126953125" y="667.7" width="80.73974609375" height="26.599999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="cu2" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#006B5F&quot;&gt;CU-02&lt;/span&gt;&lt;br/&gt;Iniciar una rutina" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#006B5F;fillColor=#ECF8F4;fontColor=#142F42;fontSize=21;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="250.0" y="316.0" width="430" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" parent="1" edge="1" source="actor" target="cu2" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=1;exitY=0.44;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="212" y="366" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cu29" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#9A490A&quot;&gt;CU-29   ·   PENDIENTE&lt;/span&gt;&lt;br/&gt;Hacer el calentamiento guiado" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#9A490A;fillColor=#FFF3DF;fontColor=#142F42;fontSize=21;fontStyle=1;fontFamily=Arial;dashed=1;">
+          <mxGeometry x="250.0" y="546.0" width="430" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" parent="1" edge="1" source="actor" target="cu29" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=1;exitY=0.44;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="212" y="596" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cu6" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#006B5F&quot;&gt;CU-06&lt;/span&gt;&lt;br/&gt;Temporizar el calentamiento" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#006B5F;fillColor=#ECF8F4;fontColor=#142F42;fontSize=21;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="250.0" y="776.0" width="430" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" parent="1" edge="1" source="actor" target="cu6" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=1;exitY=0.44;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="212" y="826" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e19" parent="1" edge="1" source="cu29" target="cu2" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=open;endFill=0;dashed=1;strokeWidth=2;strokeColor=#142F42;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v20" parent="1" vertex="1" value="«extend»" style="text;html=0;align=center;verticalAlign=middle;fontSize=20;fontFamily=Arial;fontStyle=1;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="479" y="454.0" width="96.708984375" height="28.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v21" parent="1" vertex="1" value="Si elige la guía" style="text;html=0;align=center;verticalAlign=middle;fontSize=18;fontFamily=Arial;fontStyle=0;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="479" y="484.4" width="128.0810546875" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" parent="1" edge="1" source="cu6" target="cu29" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=open;endFill=0;dashed=1;strokeWidth=2;strokeColor=#142F42;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v23" parent="1" vertex="1" value="«extend»" style="text;html=0;align=center;verticalAlign=middle;fontSize=20;fontFamily=Arial;fontStyle=1;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="479" y="684.0" width="96.708984375" height="28.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v24" parent="1" vertex="1" value="Si activa el temporizador" style="text;html=0;align=center;verticalAlign=middle;fontSize=18;fontFamily=Arial;fontStyle=0;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="479" y="714.4" width="207.08593750000003" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="v25" parent="1" vertex="1" value="Rutina seleccionada" style="text;html=0;align=center;verticalAlign=middle;fontSize=22;fontFamily=Arial;fontStyle=1;fontColor=#006B5F;fillColor=none;strokeColor=none;">
+          <mxGeometry x="748" y="302.6" width="222.73828125" height="30.799999999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="v26" parent="1" vertex="1" value="La app usa la rutina que el usuario inicia," style="text;html=0;align=center;verticalAlign=middle;fontSize=21;fontFamily=Arial;fontStyle=0;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="748" y="342.3" width="391.7529296875" height="29.4" as="geometry" />
+        </mxCell>
+        <mxCell id="v27" parent="1" vertex="1" value="aunque sea distinta de la recomendada." style="text;html=0;align=center;verticalAlign=middle;fontSize=21;fontFamily=Arial;fontStyle=0;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="748" y="372.3" width="383.60107421875" height="29.4" as="geometry" />
+        </mxCell>
+        <mxCell id="v28" parent="1" vertex="1" value="Si elige «Ya calenté», pasa directamente" style="text;html=0;align=center;verticalAlign=middle;fontSize=21;fontFamily=Arial;fontStyle=0;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="748" y="402.3" width="391.74267578125" height="29.4" as="geometry" />
+        </mxCell>
+        <mxCell id="v29" parent="1" vertex="1" value="al primer ejercicio de fuerza." style="text;html=0;align=center;verticalAlign=middle;fontSize=21;fontFamily=Arial;fontStyle=0;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="748" y="432.3" width="273.771484375" height="29.4" as="geometry" />
+        </mxCell>
+        <mxCell id="v30" parent="1" vertex="1" value="" style="rounded=0;fillColor=#FFF6E9;strokeColor=none;strokeWidth=1;">
+          <mxGeometry x="728" y="480" width="507" height="222" as="geometry" />
+        </mxCell>
+        <mxCell id="v31" parent="1" vertex="1" value="" style="rounded=0;fillColor=#9A490A;strokeColor=none;strokeWidth=1;">
+          <mxGeometry x="728" y="480" width="5" height="222" as="geometry" />
+        </mxCell>
+        <mxCell id="v32" parent="1" vertex="1" value="Condición previa de CU-29" style="text;html=0;align=center;verticalAlign=middle;fontSize=22;fontFamily=Arial;fontStyle=1;fontColor=#9A490A;fillColor=none;strokeColor=none;">
+          <mxGeometry x="748" y="499.6" width="289.94140625" height="30.799999999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="v33" parent="1" vertex="1" value="El plan local ya contiene todos los ejercicios" style="text;html=0;align=center;verticalAlign=middle;fontSize=21;fontFamily=Arial;fontStyle=0;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="748" y="542.3" width="419.7255859375" height="29.4" as="geometry" />
+        </mxCell>
+        <mxCell id="v34" parent="1" vertex="1" value="de calentamiento de la rutina elegida." style="text;html=0;align=center;verticalAlign=middle;fontSize=21;fontFamily=Arial;fontStyle=0;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="748" y="570.3" width="359.07373046875" height="29.4" as="geometry" />
+        </mxCell>
+        <mxCell id="v35" parent="1" vertex="1" value="La guía muestra el orden, las instrucciones" style="text;html=0;align=center;verticalAlign=middle;fontSize=21;fontFamily=Arial;fontStyle=0;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="748" y="598.3" width="410.38427734375" height="29.4" as="geometry" />
+        </mxCell>
+        <mxCell id="v36" parent="1" vertex="1" value="y la duración o las repeticiones de cada" style="text;html=0;align=center;verticalAlign=middle;fontSize=21;fontFamily=Arial;fontStyle=0;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="748" y="626.3" width="378.89453125" height="29.4" as="geometry" />
+        </mxCell>
+        <mxCell id="v37" parent="1" vertex="1" value="ejercicio." style="text;html=0;align=center;verticalAlign=middle;fontSize=21;fontFamily=Arial;fontStyle=0;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="748" y="654.3" width="92.86181640625" height="29.4" as="geometry" />
+        </mxCell>
+        <mxCell id="v38" parent="1" vertex="1" value="Tiempo opcional" style="text;html=0;align=center;verticalAlign=middle;fontSize=22;fontFamily=Arial;fontStyle=1;fontColor=#006B5F;fillColor=none;strokeColor=none;">
+          <mxGeometry x="748" y="749.6" width="184.7861328125" height="30.799999999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="v39" parent="1" vertex="1" value="El usuario puede activar la cuenta de 6 u 8" style="text;html=0;align=center;verticalAlign=middle;fontSize=21;fontFamily=Arial;fontStyle=0;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="748" y="791.3" width="408.09765625" height="29.4" as="geometry" />
+        </mxCell>
+        <mxCell id="v40" parent="1" vertex="1" value="minutos mientras sigue la guía. El tiempo" style="text;html=0;align=center;verticalAlign=middle;fontSize=21;fontFamily=Arial;fontStyle=0;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="748" y="821.3" width="394.01904296875" height="29.4" as="geometry" />
+        </mxCell>
+        <mxCell id="v41" parent="1" vertex="1" value="de calentamiento se mide por separado" style="text;html=0;align=center;verticalAlign=middle;fontSize=21;fontFamily=Arial;fontStyle=0;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="748" y="851.3" width="378.89453125" height="29.4" as="geometry" />
+        </mxCell>
+        <mxCell id="v42" parent="1" vertex="1" value="de los descansos entre series." style="text;html=0;align=center;verticalAlign=middle;fontSize=21;fontFamily=Arial;fontStyle=0;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="748" y="881.3" width="293.65380859375" height="29.4" as="geometry" />
+        </mxCell>
+        <mxCell id="v43" parent="1" vertex="1" value="RF-34 propuesto     /     Ejercicios de calentamiento por rutina" style="text;html=0;align=center;verticalAlign=middle;fontSize=27;fontFamily=Arial;fontStyle=1;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="49" y="967.1" width="796.1640625" height="37.8" as="geometry" />
+        </mxCell>
+        <mxCell id="v44" parent="1" vertex="1" value="El plan debe guardar una secuencia completa para cada rutina del ciclo. Al iniciar una sesión, la app carga" style="text;html=0;align=center;verticalAlign=middle;fontSize=22;fontFamily=Arial;fontStyle=0;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="49" y="1018.6" width="1049.5322265625" height="30.799999999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="v45" parent="1" vertex="1" value="la secuencia asociada y guía al usuario hasta el primer ejercicio de fuerza." style="text;html=0;align=center;verticalAlign=middle;fontSize=22;fontFamily=Arial;fontStyle=0;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="49" y="1050.6" width="736.3974609375" height="30.799999999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="v46" parent="1" vertex="1" value="" style="strokeColor=none;fillColor=#BACDD3;">
+          <mxGeometry x="54" y="1100.5" width="1212" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v47" parent="1" vertex="1" value="Cambio de rutina" style="text;html=0;align=center;verticalAlign=middle;fontSize=21;fontFamily=Arial;fontStyle=1;fontColor=#006B5F;fillColor=none;strokeColor=none;">
+          <mxGeometry x="49" y="1128.3" width="181.51708984375" height="29.4" as="geometry" />
+        </mxCell>
+        <mxCell id="v48" parent="1" vertex="1" value="La app recomienda Superior A y el usuario elige Inferior B. La guía muestra todos" style="text;html=0;align=center;verticalAlign=middle;fontSize=21;fontFamily=Arial;fontStyle=0;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="332" y="1128.3" width="769.9375" height="29.4" as="geometry" />
+        </mxCell>
+        <mxCell id="v49" parent="1" vertex="1" value="los ejercicios de calentamiento de Inferior B en el orden guardado." style="text;html=0;align=center;verticalAlign=middle;fontSize=21;fontFamily=Arial;fontStyle=0;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="332" y="1159.3" width="627.54150390625" height="29.4" as="geometry" />
+        </mxCell>
+        <mxCell id="v50" parent="1" vertex="1" value="" style="strokeColor=none;fillColor=#BACDD3;">
+          <mxGeometry x="54" y="1216.5" width="1212" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v51" parent="1" vertex="1" value="Sesión reanudada" style="text;html=0;align=center;verticalAlign=middle;fontSize=21;fontFamily=Arial;fontStyle=1;fontColor=#006B5F;fillColor=none;strokeColor=none;">
+          <mxGeometry x="49" y="1241.3" width="190.88916015625" height="29.4" as="geometry" />
+        </mxCell>
+        <mxCell id="v52" parent="1" vertex="1" value="Al retomar el borrador, la guía usa la copia de la rutina con la que se inició la sesión," style="text;html=0;align=center;verticalAlign=middle;fontSize=21;fontFamily=Arial;fontStyle=0;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="332" y="1241.3" width="795.61328125" height="29.4" as="geometry" />
+        </mxCell>
+        <mxCell id="v53" parent="1" vertex="1" value="incluso si después se actualizó el plan." style="text;html=0;align=center;verticalAlign=middle;fontSize=21;fontFamily=Arial;fontStyle=0;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="332" y="1272.3" width="371.880859375" height="29.4" as="geometry" />
+        </mxCell>
+        <mxCell id="v54" parent="1" vertex="1" value="" style="strokeColor=none;fillColor=#BACDD3;">
+          <mxGeometry x="54" y="1329.5" width="1212" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v55" parent="1" vertex="1" value="Plan sin ejercicios" style="text;html=0;align=center;verticalAlign=middle;fontSize=21;fontFamily=Arial;fontStyle=1;fontColor=#006B5F;fillColor=none;strokeColor=none;">
+          <mxGeometry x="49" y="1354.3" width="193.2578125" height="29.4" as="geometry" />
+        </mxCell>
+        <mxCell id="v56" parent="1" vertex="1" value="Si la lista falta o está incompleta, la app avisa al usuario y mantiene disponibles" style="text;html=0;align=center;verticalAlign=middle;fontSize=21;fontFamily=Arial;fontStyle=0;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="332" y="1354.3" width="750.0859375" height="29.4" as="geometry" />
+        </mxCell>
+        <mxCell id="v57" parent="1" vertex="1" value="el temporizador y «Ya calenté». Nunca muestra la guía de otra rutina." style="text;html=0;align=center;verticalAlign=middle;fontSize=21;fontFamily=Arial;fontStyle=0;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="332" y="1385.3" width="657.8623046875" height="29.4" as="geometry" />
+        </mxCell>
+        <mxCell id="v58" parent="1" vertex="1" value="El prototipo actual permite temporizar y marcar «Ya calenté». Las cuatro rutinas aún carecen de una guía guardada." style="text;html=0;align=center;verticalAlign=middle;fontSize=20;fontFamily=Arial;fontStyle=0;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="49" y="1466.0" width="1040.595703125" height="28.0" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="vista3" name="Relaciones">
+    <mxGraphModel pageWidth="1320" pageHeight="1600" grid="0" page="1" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v1" parent="1" vertex="1" value="ENTRENADOR 365     /     WEB LOCAL" style="text;html=0;align=center;verticalAlign=middle;fontSize=18;fontFamily=Arial;fontStyle=1;fontColor=#006B5F;fillColor=none;strokeColor=none;">
+          <mxGeometry x="49" y="35.4" width="336.03027343750006" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="v2" parent="1" vertex="1" value="UML     /     RELACIONES" style="text;html=0;align=center;verticalAlign=middle;fontSize=18;fontFamily=Arial;fontStyle=1;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="1048.990234375" y="35.4" width="222.00976562500003" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="v3" parent="1" vertex="1" value="Relaciones entre casos de uso" style="text;html=0;align=center;verticalAlign=middle;fontSize=46;fontFamily=Arial;fontStyle=1;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="47" y="72.80000000000001" width="682.390625" height="64.39999999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="v4" parent="1" vertex="1" value="La flecha «extend» apunta al caso base. La flecha «include» apunta a la acción que siempre forma parte del caso de origen." style="text;html=0;align=center;verticalAlign=middle;fontSize=22;fontFamily=Arial;fontStyle=0;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="49" y="138.6" width="1223.265625" height="30.799999999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="v5" parent="1" vertex="1" value="" style="strokeColor=none;fillColor=#BACDD3;">
+          <mxGeometry x="54" y="1515.25" width="1212" height="1.5" as="geometry" />
+        </mxCell>
+        <mxCell id="v6" parent="1" vertex="1" value="Entrenador 365     /     Requisitos v1.1 y propuesta RF-34     ·     Prototipo HTML v2" style="text;html=0;align=center;verticalAlign=middle;fontSize=18;fontFamily=Arial;fontStyle=0;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="49" y="1541.4" width="672.2998046875001" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="v7" parent="1" vertex="1" value="03   /   03" style="text;html=0;align=center;verticalAlign=middle;fontSize=18;fontFamily=Arial;fontStyle=1;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="1185.9501953125" y="1541.4" width="85.04980468750001" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="v8" parent="1" vertex="1" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#142F42;strokeWidth=2;">
+          <mxGeometry x="176" y="205" width="1088" height="1110" as="geometry" />
+        </mxCell>
+        <mxCell id="v9" parent="1" vertex="1" value="Entrenador 365" style="text;html=0;align=center;verticalAlign=middle;fontSize=24;fontFamily=Arial;fontStyle=1;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="627.63671875" y="227.2" width="184.7265625" height="33.599999999999994" as="geometry" />
+        </mxCell>
+        <mxCell id="v10" parent="1" vertex="1" value="" style="strokeColor=none;fillColor=#BACDD3;">
+          <mxGeometry x="176" y="276.5" width="1088" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" parent="1" vertex="1" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;strokeWidth=3;strokeColor=#142F42;fillColor=none;">
+          <mxGeometry x="62" y="744" width="48" height="101" as="geometry" />
+        </mxCell>
+        <mxCell id="v12" parent="1" vertex="1" value="Usuario" style="text;html=0;align=center;verticalAlign=middle;fontSize=19;fontFamily=Arial;fontStyle=1;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="45.630126953125" y="859.7" width="80.73974609375" height="26.599999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="cu2" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#006B5F&quot;&gt;CU-02&lt;/span&gt;&lt;br/&gt;Iniciar una rutina" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#006B5F;fillColor=#ECF8F4;fontColor=#142F42;fontSize=21;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="246.0" y="319.0" width="408" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="cu3" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#006B5F&quot;&gt;CU-03&lt;/span&gt;&lt;br/&gt;Elegir otra rutina" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#006B5F;fillColor=#ECF8F4;fontColor=#142F42;fontSize=21;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="780.0" y="319.0" width="426" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" parent="1" edge="1" source="actor" target="cu2" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=1;exitY=0.44;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="218" y="366" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16" parent="1" edge="1" source="cu3" target="cu2" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=open;endFill=0;dashed=1;strokeWidth=2;strokeColor=#142F42;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v17" parent="1" vertex="1" value="«extend»" style="text;html=0;align=center;verticalAlign=middle;fontSize=20;fontFamily=Arial;fontStyle=1;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="668.6455078125" y="331.0" width="96.708984375" height="28.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v18" parent="1" vertex="1" value="Si se cambia la sugerencia" style="text;html=0;align=center;verticalAlign=middle;fontSize=18;fontFamily=Arial;fontStyle=1;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="873.43896484375" y="422.4" width="239.12207031250003" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="v19" parent="1" vertex="1" value="El usuario puede iniciar la rutina recomendada o escoger otra antes de empezar." style="text;html=0;align=center;verticalAlign=middle;fontSize=19;fontFamily=Arial;fontStyle=0;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="374.38232421875" y="455.7" width="691.2353515625" height="26.599999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="v20" parent="1" vertex="1" value="" style="strokeColor=none;fillColor=#BACDD3;">
+          <mxGeometry x="244" y="502.5" width="956" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cu8" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#215F99&quot;&gt;CU-08&lt;/span&gt;&lt;br/&gt;Seguir la guía de ejercicios" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#215F99;fillColor=#EFF6FC;fontColor=#142F42;fontSize=21;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="246.0" y="519.0" width="408" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="cu9" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#215F99&quot;&gt;CU-09&lt;/span&gt;&lt;br/&gt;Consultar la técnica" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#215F99;fillColor=#EFF6FC;fontColor=#142F42;fontSize=21;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="780.0" y="519.0" width="426" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" parent="1" edge="1" source="actor" target="cu8" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=1;exitY=0.44;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="218" y="566" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e24" parent="1" edge="1" source="cu9" target="cu8" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=open;endFill=0;dashed=1;strokeWidth=2;strokeColor=#142F42;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v25" parent="1" vertex="1" value="«extend»" style="text;html=0;align=center;verticalAlign=middle;fontSize=20;fontFamily=Arial;fontStyle=1;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="668.6455078125" y="531.0" width="96.708984375" height="28.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v26" parent="1" vertex="1" value="Si se abre la guía técnica" style="text;html=0;align=center;verticalAlign=middle;fontSize=18;fontFamily=Arial;fontStyle=1;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="880.94921875" y="622.4" width="224.10156250000003" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="v27" parent="1" vertex="1" value="Las indicaciones y el enlace externo se consultan sin perder el registro de las series." style="text;html=0;align=center;verticalAlign=middle;fontSize=19;fontFamily=Arial;fontStyle=0;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="358.55517578125" y="655.7" width="722.8896484375" height="26.599999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="v28" parent="1" vertex="1" value="" style="strokeColor=none;fillColor=#BACDD3;">
+          <mxGeometry x="244" y="702.5" width="956" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cu13" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#215F99&quot;&gt;CU-13&lt;/span&gt;&lt;br/&gt;Consultar el tiempo total" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#215F99;fillColor=#EFF6FC;fontColor=#142F42;fontSize=21;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="246.0" y="719.0" width="408" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="cu14" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#9A490A&quot;&gt;CU-14   ·   PENDIENTE&lt;/span&gt;&lt;br/&gt;Reiniciar el reloj de la sesión" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#9A490A;fillColor=#FFF3DF;fontColor=#142F42;fontSize=21;fontStyle=1;fontFamily=Arial;dashed=1;">
+          <mxGeometry x="780.0" y="719.0" width="426" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="e31" parent="1" edge="1" source="actor" target="cu13" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=1;exitY=0.44;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="218" y="766" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e32" parent="1" edge="1" source="cu14" target="cu13" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=open;endFill=0;dashed=1;strokeWidth=2;strokeColor=#142F42;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v33" parent="1" vertex="1" value="«extend»" style="text;html=0;align=center;verticalAlign=middle;fontSize=20;fontFamily=Arial;fontStyle=1;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="668.6455078125" y="731.0" width="96.708984375" height="28.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v34" parent="1" vertex="1" value="Si se solicita el reinicio" style="text;html=0;align=center;verticalAlign=middle;fontSize=18;fontFamily=Arial;fontStyle=1;fontColor=#9A490A;fillColor=none;strokeColor=none;">
+          <mxGeometry x="888.9560546875" y="822.4" width="208.08789062500003" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="v35" parent="1" vertex="1" value="Con la sesión activa, el reinicio conserva los resultados y el descanso en curso. RF-33 está pendiente." style="text;html=0;align=center;verticalAlign=middle;fontSize=19;fontFamily=Arial;fontStyle=0;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="283.046875" y="855.7" width="873.90625" height="26.599999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="v36" parent="1" vertex="1" value="" style="strokeColor=none;fillColor=#BACDD3;">
+          <mxGeometry x="244" y="902.5" width="956" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cu15" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#624E94&quot;&gt;CU-15&lt;/span&gt;&lt;br/&gt;Guardar el entrenamiento" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#624E94;fillColor=#F5F2FC;fontColor=#142F42;fontSize=21;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="246.0" y="919.0" width="408" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="cu17" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#624E94&quot;&gt;CU-17&lt;/span&gt;&lt;br/&gt;Decidir si una sesión parcial cuenta" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#624E94;fillColor=#F5F2FC;fontColor=#142F42;fontSize=21;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="780.0" y="919.0" width="426" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="e39" parent="1" edge="1" source="actor" target="cu15" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=none;endFill=0;dashed=0;strokeWidth=1.55;strokeColor=#7793A0;exitX=1;exitY=0.44;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="218" y="966" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e40" parent="1" edge="1" source="cu17" target="cu15" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=open;endFill=0;dashed=1;strokeWidth=2;strokeColor=#142F42;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v41" parent="1" vertex="1" value="«extend»" style="text;html=0;align=center;verticalAlign=middle;fontSize=20;fontFamily=Arial;fontStyle=1;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="668.6455078125" y="931.0" width="96.708984375" height="28.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v42" parent="1" vertex="1" value="Si la sesión es parcial" style="text;html=0;align=center;verticalAlign=middle;fontSize=18;fontFamily=Arial;fontStyle=1;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="894.44921875" y="1022.4" width="197.10156250000003" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="cu16" parent="1" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#624E94&quot;&gt;CU-16&lt;/span&gt;&lt;br/&gt;Revisar el resumen y la fecha" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeWidth=2;strokeColor=#624E94;fillColor=#F5F2FC;fontColor=#142F42;fontSize=21;fontStyle=1;fontFamily=Arial;dashed=0;">
+          <mxGeometry x="246.0" y="1137.0" width="408" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="e44" parent="1" edge="1" source="cu15" target="cu16" style="edgeStyle=none;rounded=0;html=1;startArrow=none;endArrow=open;endFill=0;dashed=1;strokeWidth=2;strokeColor=#142F42;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v45" parent="1" vertex="1" value="«include»" style="text;html=0;align=center;verticalAlign=middle;fontSize=20;fontFamily=Arial;fontStyle=1;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="468" y="1060.0" width="102.255859375" height="28.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v46" parent="1" vertex="1" value="Condiciones de guardado" style="text;html=0;align=center;verticalAlign=middle;fontSize=21;fontFamily=Arial;fontStyle=1;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="717" y="1104.3" width="267.85498046875" height="29.4" as="geometry" />
+        </mxCell>
+        <mxCell id="v47" parent="1" vertex="1" value="Hace falta al menos una serie realizada." style="text;html=0;align=center;verticalAlign=middle;fontSize=20;fontFamily=Arial;fontStyle=0;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="717" y="1145.0" width="366.865234375" height="28.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v48" parent="1" vertex="1" value="Si la sesión está completa, el ciclo avanza." style="text;html=0;align=center;verticalAlign=middle;fontSize=20;fontFamily=Arial;fontStyle=0;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="717" y="1174.0" width="390.1953125" height="28.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v49" parent="1" vertex="1" value="Si está incompleta, es obligatorio decidir" style="text;html=0;align=center;verticalAlign=middle;fontSize=20;fontFamily=Arial;fontStyle=0;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="717" y="1203.0" width="367.96875" height="28.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v50" parent="1" vertex="1" value="si avanzar o mantener la misma rutina." style="text;html=0;align=center;verticalAlign=middle;fontSize=20;fontFamily=Arial;fontStyle=0;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="717" y="1232.0" width="354.58984375" height="28.0" as="geometry" />
+        </mxCell>
+        <mxCell id="v51" parent="1" vertex="1" value="Desde el resumen se puede volver al borrador para corregir datos antes de guardar." style="text;html=0;align=center;verticalAlign=middle;fontSize=19;fontFamily=Arial;fontStyle=0;fontColor=#425F70;fillColor=none;strokeColor=none;">
+          <mxGeometry x="366.13232421875" y="1257.7" width="719.7353515625" height="26.599999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="v52" parent="1" vertex="1" value="Dos relojes independientes" style="text;html=0;align=center;verticalAlign=middle;fontSize=23;fontFamily=Arial;fontStyle=1;fontColor=#006B5F;fillColor=none;strokeColor=none;">
+          <mxGeometry x="49" y="1346.9" width="309.07861328125" height="32.199999999999996" as="geometry" />
+        </mxCell>
+        <mxCell id="v53" parent="1" vertex="1" value="Registrar una serie inicia el descanso. Reiniciar el tiempo total de la sesión deja ese intervalo intacto." style="text;html=0;align=center;verticalAlign=middle;fontSize=22;fontFamily=Arial;fontStyle=0;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="49" y="1392.6" width="995.6386718749999" height="30.799999999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="v54" parent="1" vertex="1" value="Con RF-33, si se abre la rutina a las 18:00, se reinicia el reloj a las 18:10 y se termina a las 18:45," style="text;html=0;align=center;verticalAlign=middle;fontSize=22;fontFamily=Arial;fontStyle=0;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="49" y="1425.6" width="965.0556640625" height="30.799999999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="v55" parent="1" vertex="1" value="la duración guardada es de 35 minutos. La hora original de apertura se conserva." style="text;html=0;align=center;verticalAlign=middle;fontSize=22;fontFamily=Arial;fontStyle=0;fontColor=#142F42;fillColor=none;strokeColor=none;">
+          <mxGeometry x="49" y="1458.6" width="803.7294921875" height="30.799999999999997" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

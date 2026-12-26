@@ -1,0 +1,838 @@
+{
+  "schema": "entrenador.plan.v1",
+  "version": "demo-v1",
+  "capturedAt": "2026-12-21T18:01:11.162Z",
+  "source": {
+    "spreadsheetId": "entrenador-365-demo",
+    "modifiedAt": "2026-12-19T03:17:12.780Z"
+  },
+  "routines": [
+    {
+      "id": "superior-a",
+      "name": "Superior A",
+      "description": "Tren superior · plan de demostración",
+      "templateSessionId": "S008",
+      "templateScheduledDate": "2026-12-19",
+      "exercises": [
+        {
+          "id": "exercise-151",
+          "name": "Press de pecho en suelo",
+          "muscles": "Pecho, tríceps",
+          "unit": "reps",
+          "loadType": "perDumbbell",
+          "min": 8,
+          "max": 12,
+          "rirTarget": 3,
+          "restSeconds": 120,
+          "guide": {
+            "preparation": "Acuéstate boca arriba sobre una superficie firme. Rodillas flexionadas, pies apoyados. Sujeta las mancuernas cerca del pecho.",
+            "steps": "1. Empuja las mancuernas hacia arriba con muñecas alineadas.\n2. Baja despacio hasta que los brazos toquen suavemente el suelo.\n3. Repite sin rebotes.",
+            "checks": "Antebrazos relativamente verticales al bajar, muñecas firmes, hombros cómodos y movimiento simétrico.",
+            "errors": "Golpear los codos contra el suelo, abrir los brazos excesivamente, arquear sin control o levantar peso que obliga a compensar.",
+            "adaptations": "Usa agarre neutro (palmas enfrentadas) si te resulta más cómodo y peso ligero. Si reaparece dolor de codo, detén el ejercicio.",
+            "url": "https://www.strengthlog.com/dumbbell-floor-press/"
+          },
+          "sets": [
+            {
+              "id": "row-151",
+              "row": 151,
+              "side": "Ambos",
+              "number": 1,
+              "weightSuggestion": 25,
+              "restSeconds": 120
+            },
+            {
+              "id": "row-152",
+              "row": 152,
+              "side": "Ambos",
+              "number": 2,
+              "weightSuggestion": 25,
+              "restSeconds": 120
+            }
+          ]
+        },
+        {
+          "id": "exercise-153",
+          "name": "Remo unilateral apoyado",
+          "muscles": "Espalda, bíceps",
+          "unit": "reps",
+          "loadType": "single",
+          "min": 8,
+          "max": 12,
+          "rirTarget": 3,
+          "restSeconds": 90,
+          "guide": {
+            "preparation": "Apoya una mano en un banco o mesa estable; cadera atrás, espalda neutral y pies firmes. Mancuerna cuelga bajo el hombro.",
+            "steps": "1. Mantén el tronco quieto.\n2. Tira del codo hacia la cadera, con el brazo próximo al costado.\n3. Baja lentamente hasta casi extender el codo.",
+            "checks": "No giras el torso, no encoges el hombro; peso controlado. Es normal que participe el bíceps.",
+            "errors": "Encoger hombro, elevar codo muy abierto, girar el tronco para ayudar o tirar hacia el pecho cuando intentas enfatizar dorsal.",
+            "adaptations": "Por la fatiga anterior del hombro que comentaste, prueba una carga más ligera y una trayectoria hacia la cadera. Si hay pinchazo/dolor, detén.",
+            "url": "https://www.strengthlog.com/dumbbell-row/"
+          },
+          "sets": [
+            {
+              "id": "row-153",
+              "row": 153,
+              "side": "Izquierdo",
+              "number": 1,
+              "weightSuggestion": 10,
+              "restSeconds": 90
+            },
+            {
+              "id": "row-154",
+              "row": 154,
+              "side": "Derecho",
+              "number": 1,
+              "weightSuggestion": 10,
+              "restSeconds": 90
+            },
+            {
+              "id": "row-155",
+              "row": 155,
+              "side": "Izquierdo",
+              "number": 2,
+              "weightSuggestion": 10,
+              "restSeconds": 90
+            },
+            {
+              "id": "row-156",
+              "row": 156,
+              "side": "Derecho",
+              "number": 2,
+              "weightSuggestion": 10,
+              "restSeconds": 90
+            }
+          ]
+        },
+        {
+          "id": "exercise-157",
+          "name": "Elevaciones laterales con mancuernas",
+          "muscles": "Deltoides lateral",
+          "unit": "reps",
+          "loadType": "perDumbbell",
+          "min": 12,
+          "max": 20,
+          "rirTarget": 3,
+          "restSeconds": 60,
+          "guide": {
+            "preparation": "Ponte de pie con dos mancuernas LIGERAS, codos ligeramente flexionados y hombros relajados.",
+            "steps": "1. Inicia con brazos a los lados.\n2. Sube lateralmente hasta altura de hombros o rango cómodo, sin impulso.\n3. Baja lentamente; mantén muñecas neutras.",
+            "checks": "Brazos y tronco controlados; hombros sin pinchazos. No es necesario elevar mucho más allá de la altura del hombro.",
+            "errors": "Balancear el tronco; subir con impulso; elevar hombros hacia orejas; comenzar con demasiada carga.",
+            "adaptations": "Empieza muy ligero. Si hay dolor articular, reduce rango o sustituye por otra variante. RIR 3.",
+            "url": "https://www.strengthlog.com/dumbbell-lateral-raise/"
+          },
+          "sets": [
+            {
+              "id": "row-157",
+              "row": 157,
+              "side": "Ambos",
+              "number": 1,
+              "weightSuggestion": 5,
+              "restSeconds": 60
+            },
+            {
+              "id": "row-158",
+              "row": 158,
+              "side": "Ambos",
+              "number": 2,
+              "weightSuggestion": 5,
+              "restSeconds": 60
+            }
+          ]
+        },
+        {
+          "id": "exercise-159",
+          "name": "Curl unilateral de bíceps",
+          "muscles": "Bíceps",
+          "unit": "reps",
+          "loadType": "single",
+          "min": 10,
+          "max": 15,
+          "rirTarget": 3,
+          "restSeconds": 60,
+          "guide": {
+            "preparation": "De pie o sentado, una mancuerna con palma hacia delante y codo cerca del costado.",
+            "steps": "1. Flexiona el codo y eleva la mancuerna sin balancear el cuerpo.\n2. Mantén la muñeca firme.\n3. Baja lentamente y cambia de brazo.",
+            "checks": "Tronco estable y rango similar en ambos brazos. Comienza con el izquierdo (más débil) y empata repeticiones a la derecha.",
+            "errors": "Dar impulso con espalda, adelantar demasiado hombro, flexionar muñeca o usar distinto recorrido a izquierda y derecha.",
+            "adaptations": "Usa un peso manejable para el izquierdo; evita probar el fallo en esta etapa. Suspende si provoca dolor de codo.",
+            "url": "https://www.strengthlog.com/dumbbell-curl/"
+          },
+          "sets": [
+            {
+              "id": "row-159",
+              "row": 159,
+              "side": "Izquierdo",
+              "number": 1,
+              "weightSuggestion": 7.5,
+              "restSeconds": 60
+            },
+            {
+              "id": "row-160",
+              "row": 160,
+              "side": "Derecho",
+              "number": 1,
+              "weightSuggestion": 7.5,
+              "restSeconds": 60
+            },
+            {
+              "id": "row-161",
+              "row": 161,
+              "side": "Izquierdo",
+              "number": 2,
+              "weightSuggestion": 7.5,
+              "restSeconds": 60
+            },
+            {
+              "id": "row-162",
+              "row": 162,
+              "side": "Derecho",
+              "number": 2,
+              "weightSuggestion": 7.5,
+              "restSeconds": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "superior-b",
+      "name": "Superior B",
+      "description": "Tren superior · plan de demostración",
+      "templateSessionId": "S006",
+      "templateScheduledDate": "2026-12-17",
+      "exercises": [
+        {
+          "id": "exercise-109",
+          "name": "Remo unilateral apoyado",
+          "muscles": "Espalda, bíceps",
+          "unit": "reps",
+          "loadType": "single",
+          "min": 10,
+          "max": 15,
+          "rirTarget": 3,
+          "restSeconds": 90,
+          "guide": {
+            "preparation": "Apoya una mano en un banco o mesa estable; cadera atrás, espalda neutral y pies firmes. Mancuerna cuelga bajo el hombro.",
+            "steps": "1. Mantén el tronco quieto.\n2. Tira del codo hacia la cadera, con el brazo próximo al costado.\n3. Baja lentamente hasta casi extender el codo.",
+            "checks": "No giras el torso, no encoges el hombro; peso controlado. Es normal que participe el bíceps.",
+            "errors": "Encoger hombro, elevar codo muy abierto, girar el tronco para ayudar o tirar hacia el pecho cuando intentas enfatizar dorsal.",
+            "adaptations": "Por la fatiga anterior del hombro que comentaste, prueba una carga más ligera y una trayectoria hacia la cadera. Si hay pinchazo/dolor, detén.",
+            "url": "https://www.strengthlog.com/dumbbell-row/"
+          },
+          "sets": [
+            {
+              "id": "row-109",
+              "row": 109,
+              "side": "Izquierdo",
+              "number": 1,
+              "weightSuggestion": 10,
+              "restSeconds": 90
+            },
+            {
+              "id": "row-110",
+              "row": 110,
+              "side": "Derecho",
+              "number": 1,
+              "weightSuggestion": 10,
+              "restSeconds": 90
+            },
+            {
+              "id": "row-111",
+              "row": 111,
+              "side": "Izquierdo",
+              "number": 2,
+              "weightSuggestion": 10,
+              "restSeconds": 90
+            },
+            {
+              "id": "row-112",
+              "row": 112,
+              "side": "Derecho",
+              "number": 2,
+              "weightSuggestion": 10,
+              "restSeconds": 90
+            }
+          ]
+        },
+        {
+          "id": "exercise-113",
+          "name": "Press de pecho en suelo",
+          "muscles": "Pecho, tríceps",
+          "unit": "reps",
+          "loadType": "perDumbbell",
+          "min": 8,
+          "max": 12,
+          "rirTarget": 3,
+          "restSeconds": 120,
+          "guide": {
+            "preparation": "Acuéstate boca arriba sobre una superficie firme. Rodillas flexionadas, pies apoyados. Sujeta las mancuernas cerca del pecho.",
+            "steps": "1. Empuja las mancuernas hacia arriba con muñecas alineadas.\n2. Baja despacio hasta que los brazos toquen suavemente el suelo.\n3. Repite sin rebotes.",
+            "checks": "Antebrazos relativamente verticales al bajar, muñecas firmes, hombros cómodos y movimiento simétrico.",
+            "errors": "Golpear los codos contra el suelo, abrir los brazos excesivamente, arquear sin control o levantar peso que obliga a compensar.",
+            "adaptations": "Usa agarre neutro (palmas enfrentadas) si te resulta más cómodo y peso ligero. Si reaparece dolor de codo, detén el ejercicio.",
+            "url": "https://www.strengthlog.com/dumbbell-floor-press/"
+          },
+          "sets": [
+            {
+              "id": "row-113",
+              "row": 113,
+              "side": "Ambos",
+              "number": 1,
+              "weightSuggestion": 25,
+              "restSeconds": 120
+            },
+            {
+              "id": "row-114",
+              "row": 114,
+              "side": "Ambos",
+              "number": 2,
+              "weightSuggestion": 25,
+              "restSeconds": 120
+            }
+          ]
+        },
+        {
+          "id": "exercise-115",
+          "name": "Pájaros sentado con mancuernas",
+          "muscles": "Deltoides posterior, espalda alta",
+          "unit": "reps",
+          "loadType": "perDumbbell",
+          "min": 12,
+          "max": 20,
+          "rirTarget": 3,
+          "restSeconds": 60,
+          "guide": {
+            "preparation": "Siéntate en una silla estable con pies firmes; inclina suavemente el tronco y apóyalo cerca de los muslos si te resulta cómodo. Usa mancuernas muy ligeras.",
+            "steps": "1. Deja brazos colgar bajo los hombros.\n2. Separa brazos hacia los lados con codos ligeramente doblados.\n3. Vuelve despacio, sin sacudidas.",
+            "checks": "El movimiento se percibe atrás del hombro; tronco estable y ausencia de molestias lumbares.",
+            "errors": "Balanceo, levantar muy alto, empujar desde la espalda baja, usar peso excesivo.",
+            "adaptations": "Si la postura inclinada provoca dolor lumbar, no lo hagas; consulta alternativa de apoyo o supervisión.",
+            "url": "https://www.strengthlog.com/reverse-dumbbell-flyes/"
+          },
+          "sets": [
+            {
+              "id": "row-115",
+              "row": 115,
+              "side": "Ambos",
+              "number": 1,
+              "weightSuggestion": 2.5,
+              "restSeconds": 60
+            },
+            {
+              "id": "row-116",
+              "row": 116,
+              "side": "Ambos",
+              "number": 2,
+              "weightSuggestion": 2.5,
+              "restSeconds": 60
+            }
+          ]
+        },
+        {
+          "id": "exercise-117",
+          "name": "Curl martillo unilateral",
+          "muscles": "Braquial, bíceps, braquiorradial",
+          "unit": "reps",
+          "loadType": "single",
+          "min": 10,
+          "max": 15,
+          "rirTarget": 3,
+          "restSeconds": 60,
+          "guide": {
+            "preparation": "De pie o sentado, toma una mancuerna con palma orientada hacia el cuerpo, brazo cerca del tronco.",
+            "steps": "1. Mantén el codo próximo al costado.\n2. Flexiona el codo sin girar la muñeca.\n3. Desciende con control y repite en el otro brazo.",
+            "checks": "Movimientos parecidos en ambos brazos; empieza con el más débil. Sin balancear la espalda.",
+            "errors": "Inclinar el tronco, elevar demasiado el hombro, cambiar muñeca o perder control al bajar.",
+            "adaptations": "Carga que permita 10–15 reps con ~3 RIR; no entrenes al fallo en calibración.",
+            "url": "https://www.strengthlog.com/hammer-curl/"
+          },
+          "sets": [
+            {
+              "id": "row-117",
+              "row": 117,
+              "side": "Izquierdo",
+              "number": 1,
+              "weightSuggestion": 7.5,
+              "restSeconds": 60
+            },
+            {
+              "id": "row-118",
+              "row": 118,
+              "side": "Derecho",
+              "number": 1,
+              "weightSuggestion": 7.5,
+              "restSeconds": 60
+            },
+            {
+              "id": "row-119",
+              "row": 119,
+              "side": "Izquierdo",
+              "number": 2,
+              "weightSuggestion": 7.5,
+              "restSeconds": 60
+            },
+            {
+              "id": "row-120",
+              "row": 120,
+              "side": "Derecho",
+              "number": 2,
+              "weightSuggestion": 7.5,
+              "restSeconds": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inferior-a",
+      "name": "Inferior A",
+      "description": "Pierna y core · plan de demostración",
+      "templateSessionId": "S009",
+      "templateScheduledDate": "2026-12-20",
+      "exercises": [
+        {
+          "id": "exercise-172",
+          "name": "Sentadilla Goblet",
+          "muscles": "Cuádriceps, glúteos",
+          "unit": "reps",
+          "loadType": "total",
+          "min": 8,
+          "max": 12,
+          "rirTarget": 3,
+          "restSeconds": 90,
+          "guide": {
+            "preparation": "Pies aproximadamente al ancho de hombros; puntas algo abiertas. Sujeta una mancuerna vertical junto al pecho.",
+            "steps": "1. Inhala y estabiliza abdomen.\n2. Flexiona caderas y rodillas; baja hasta un rango cómodo sin despegar los talones.\n3. Empuja el suelo y sube con control; exhala.",
+            "checks": "Talones apoyados, rodillas siguen dirección de los pies y mancuerna cerca del pecho. Descenso y subida repetibles.",
+            "errors": "Talones que se elevan, colapso de rodillas hacia dentro, perder estabilidad o dejar caer la mancuerna.",
+            "adaptations": "Practica sin peso o siéntate sobre una silla firme y vuelve a levantarte. Detén si hay dolor articular o pérdida importante del equilibrio.",
+            "url": "https://www.strengthlog.com/dumbbell-goblet-squat-2/"
+          },
+          "sets": [
+            {
+              "id": "row-172",
+              "row": 172,
+              "side": "Ambos",
+              "number": 1,
+              "weightSuggestion": 15,
+              "restSeconds": 90
+            },
+            {
+              "id": "row-173",
+              "row": 173,
+              "side": "Ambos",
+              "number": 2,
+              "weightSuggestion": 15,
+              "restSeconds": 90
+            }
+          ]
+        },
+        {
+          "id": "exercise-174",
+          "name": "Sentadilla dividida asistida",
+          "muscles": "Cuádriceps, glúteos",
+          "unit": "reps",
+          "loadType": "total",
+          "min": 8,
+          "max": 12,
+          "rirTarget": 3,
+          "restSeconds": 90,
+          "guide": {
+            "preparation": "Un pie adelante y otro atrás, con separación lateral suficiente para mantener equilibrio. Apoya una mano en pared o silla estable.",
+            "steps": "1. Desciende casi vertical flexionando ambas rodillas.\n2. Detente cuando la rodilla posterior se acerque al suelo dentro de tu rango cómodo.\n3. Empuja con el pie delantero y sube; repite luego con la otra pierna.",
+            "checks": "Pie delantero firmemente apoyado, rodilla dirigida hacia los dedos y tronco estable.",
+            "errors": "Colocar pies en una sola línea como cuerda floja, rebotar con rodilla trasera o perder equilibrio.",
+            "adaptations": "Empieza con peso corporal y apoyo estable; reduce profundidad si hace falta. Variante con ambos pies en el suelo, NO búlgara con pie elevado.",
+            "url": "https://www.puregym.com/exercises/legs/quad-exercises/squats/split-squats/"
+          },
+          "sets": [
+            {
+              "id": "row-174",
+              "row": 174,
+              "side": "Izquierdo",
+              "number": 1,
+              "weightSuggestion": 10,
+              "restSeconds": 90
+            },
+            {
+              "id": "row-175",
+              "row": 175,
+              "side": "Derecho",
+              "number": 1,
+              "weightSuggestion": 10,
+              "restSeconds": 90
+            },
+            {
+              "id": "row-176",
+              "row": 176,
+              "side": "Izquierdo",
+              "number": 2,
+              "weightSuggestion": 10,
+              "restSeconds": 90
+            },
+            {
+              "id": "row-177",
+              "row": 177,
+              "side": "Derecho",
+              "number": 2,
+              "weightSuggestion": 10,
+              "restSeconds": 90
+            }
+          ]
+        },
+        {
+          "id": "exercise-178",
+          "name": "Puente de glúteos",
+          "muscles": "Glúteos",
+          "unit": "reps",
+          "loadType": "total",
+          "min": 12,
+          "max": 20,
+          "rirTarget": 3,
+          "restSeconds": 75,
+          "guide": {
+            "preparation": "Boca arriba, rodillas dobladas y pies a una distancia cómoda de los glúteos. Brazos al costado.",
+            "steps": "1. Activa abdomen y glúteos.\n2. Empuja con los pies para elevar la pelvis.\n3. Sube hasta alinear aproximadamente hombros, caderas y rodillas; baja con control.",
+            "checks": "La elevación sale de la cadera; costillas controladas y sin presión incómoda en la zona lumbar.",
+            "errors": "Arquear demasiado la espalda arriba, impulsarse con el cuello o colocar pies demasiado lejos.",
+            "adaptations": "Primero sin peso. Si es fácil y cómodo, coloca una mancuerna protegida sobre la cadera y sujétala.",
+            "url": "https://www.strengthlog.com/glute-bridge/"
+          },
+          "sets": [
+            {
+              "id": "row-178",
+              "row": 178,
+              "side": "Ambos",
+              "number": 1,
+              "weightSuggestion": 25,
+              "restSeconds": 75
+            },
+            {
+              "id": "row-179",
+              "row": 179,
+              "side": "Ambos",
+              "number": 2,
+              "weightSuggestion": 25,
+              "restSeconds": 75
+            }
+          ]
+        },
+        {
+          "id": "exercise-180",
+          "name": "Elevación de talones",
+          "muscles": "Gemelos",
+          "unit": "reps",
+          "loadType": "total",
+          "min": 12,
+          "max": 20,
+          "rirTarget": 3,
+          "restSeconds": 60,
+          "guide": {
+            "preparation": "De pie sobre piso firme, pies al ancho de caderas. Apóyate con una mano para equilibrio.",
+            "steps": "1. Eleva los talones empujando con la parte delantera de los pies.\n2. Haz una pausa breve arriba.\n3. Baja con control hasta apoyar los talones.",
+            "checks": "Tobillos estables, movimiento principalmente vertical, sin saltos ni rebotes.",
+            "errors": "Rebotar rápidamente, dejar caer talones o perder equilibrio por sostener demasiado peso.",
+            "adaptations": "Comienza con ambos pies y peso corporal; incorpora una mancuerna solo cuando controles el recorrido.",
+            "url": "https://www.strengthlog.com/heel-raise/"
+          },
+          "sets": [
+            {
+              "id": "row-180",
+              "row": 180,
+              "side": "Ambos",
+              "number": 1,
+              "weightSuggestion": 15,
+              "restSeconds": 60
+            },
+            {
+              "id": "row-181",
+              "row": 181,
+              "side": "Ambos",
+              "number": 2,
+              "weightSuggestion": 15,
+              "restSeconds": 60
+            }
+          ]
+        },
+        {
+          "id": "exercise-182",
+          "name": "Dead bug",
+          "muscles": "Abdominales",
+          "unit": "reps",
+          "loadType": "bodyweight",
+          "min": 6,
+          "max": 10,
+          "rirTarget": 3,
+          "restSeconds": 45,
+          "guide": {
+            "preparation": "Boca arriba; brazos al techo, rodillas a 90° y caderas flexionadas. Activa abdomen sin tensar excesivamente el cuello.",
+            "steps": "1. Extiende lentamente una pierna y el brazo contrario.\n2. Alcanza solo un rango donde controles la columna lumbar.\n3. Regresa y alterna lados; respira.",
+            "checks": "Pelvis y costillas estables; sin balanceo ni arqueo lumbar que no controles.",
+            "errors": "Bajar extremidades demasiado, hacerlo rápido, aguantar la respiración o compensar con cuello y hombros.",
+            "adaptations": "Reduce el rango y mantén los brazos quietos si es necesario. No requiere mancuernas al comenzar.",
+            "url": "https://www.strengthlog.com/dead-bugs/"
+          },
+          "sets": [
+            {
+              "id": "row-182",
+              "row": 182,
+              "side": "Ambos",
+              "number": 1,
+              "weightSuggestion": 0,
+              "restSeconds": 45
+            },
+            {
+              "id": "row-183",
+              "row": 183,
+              "side": "Ambos",
+              "number": 2,
+              "weightSuggestion": 0,
+              "restSeconds": 45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inferior-b",
+      "name": "Inferior B",
+      "description": "Pierna y core · plan de demostración",
+      "templateSessionId": "S007",
+      "templateScheduledDate": "2026-12-18",
+      "exercises": [
+        {
+          "id": "exercise-130",
+          "name": "Sentadilla dividida asistida",
+          "muscles": "Cuádriceps, glúteos",
+          "unit": "reps",
+          "loadType": "total",
+          "min": 8,
+          "max": 12,
+          "rirTarget": 3,
+          "restSeconds": 90,
+          "guide": {
+            "preparation": "Un pie adelante y otro atrás, con separación lateral suficiente para mantener equilibrio. Apoya una mano en pared o silla estable.",
+            "steps": "1. Desciende casi vertical flexionando ambas rodillas.\n2. Detente cuando la rodilla posterior se acerque al suelo dentro de tu rango cómodo.\n3. Empuja con el pie delantero y sube; repite luego con la otra pierna.",
+            "checks": "Pie delantero firmemente apoyado, rodilla dirigida hacia los dedos y tronco estable.",
+            "errors": "Colocar pies en una sola línea como cuerda floja, rebotar con rodilla trasera o perder equilibrio.",
+            "adaptations": "Empieza con peso corporal y apoyo estable; reduce profundidad si hace falta. Variante con ambos pies en el suelo, NO búlgara con pie elevado.",
+            "url": "https://www.puregym.com/exercises/legs/quad-exercises/squats/split-squats/"
+          },
+          "sets": [
+            {
+              "id": "row-130",
+              "row": 130,
+              "side": "Izquierdo",
+              "number": 1,
+              "weightSuggestion": 10,
+              "restSeconds": 90
+            },
+            {
+              "id": "row-131",
+              "row": 131,
+              "side": "Derecho",
+              "number": 1,
+              "weightSuggestion": 10,
+              "restSeconds": 90
+            },
+            {
+              "id": "row-132",
+              "row": 132,
+              "side": "Izquierdo",
+              "number": 2,
+              "weightSuggestion": 10,
+              "restSeconds": 90
+            },
+            {
+              "id": "row-133",
+              "row": 133,
+              "side": "Derecho",
+              "number": 2,
+              "weightSuggestion": 10,
+              "restSeconds": 90
+            }
+          ]
+        },
+        {
+          "id": "exercise-134",
+          "name": "Sentadilla Goblet",
+          "muscles": "Cuádriceps, glúteos",
+          "unit": "reps",
+          "loadType": "total",
+          "min": 10,
+          "max": 15,
+          "rirTarget": 3,
+          "restSeconds": 90,
+          "guide": {
+            "preparation": "Pies aproximadamente al ancho de hombros; puntas algo abiertas. Sujeta una mancuerna vertical junto al pecho.",
+            "steps": "1. Inhala y estabiliza abdomen.\n2. Flexiona caderas y rodillas; baja hasta un rango cómodo sin despegar los talones.\n3. Empuja el suelo y sube con control; exhala.",
+            "checks": "Talones apoyados, rodillas siguen dirección de los pies y mancuerna cerca del pecho. Descenso y subida repetibles.",
+            "errors": "Talones que se elevan, colapso de rodillas hacia dentro, perder estabilidad o dejar caer la mancuerna.",
+            "adaptations": "Practica sin peso o siéntate sobre una silla firme y vuelve a levantarte. Detén si hay dolor articular o pérdida importante del equilibrio.",
+            "url": "https://www.strengthlog.com/dumbbell-goblet-squat-2/"
+          },
+          "sets": [
+            {
+              "id": "row-134",
+              "row": 134,
+              "side": "Ambos",
+              "number": 1,
+              "weightSuggestion": 15,
+              "restSeconds": 90
+            },
+            {
+              "id": "row-135",
+              "row": 135,
+              "side": "Ambos",
+              "number": 2,
+              "weightSuggestion": 15,
+              "restSeconds": 90
+            }
+          ]
+        },
+        {
+          "id": "exercise-136",
+          "name": "Puente de glúteos",
+          "muscles": "Glúteos",
+          "unit": "reps",
+          "loadType": "total",
+          "min": 12,
+          "max": 20,
+          "rirTarget": 3,
+          "restSeconds": 75,
+          "guide": {
+            "preparation": "Boca arriba, rodillas dobladas y pies a una distancia cómoda de los glúteos. Brazos al costado.",
+            "steps": "1. Activa abdomen y glúteos.\n2. Empuja con los pies para elevar la pelvis.\n3. Sube hasta alinear aproximadamente hombros, caderas y rodillas; baja con control.",
+            "checks": "La elevación sale de la cadera; costillas controladas y sin presión incómoda en la zona lumbar.",
+            "errors": "Arquear demasiado la espalda arriba, impulsarse con el cuello o colocar pies demasiado lejos.",
+            "adaptations": "Primero sin peso. Si es fácil y cómodo, coloca una mancuerna protegida sobre la cadera y sujétala.",
+            "url": "https://www.strengthlog.com/glute-bridge/"
+          },
+          "sets": [
+            {
+              "id": "row-136",
+              "row": 136,
+              "side": "Ambos",
+              "number": 1,
+              "weightSuggestion": 25,
+              "restSeconds": 75
+            },
+            {
+              "id": "row-137",
+              "row": 137,
+              "side": "Ambos",
+              "number": 2,
+              "weightSuggestion": 25,
+              "restSeconds": 75
+            }
+          ]
+        },
+        {
+          "id": "exercise-138",
+          "name": "Elevación de talones",
+          "muscles": "Gemelos",
+          "unit": "reps",
+          "loadType": "total",
+          "min": 12,
+          "max": 20,
+          "rirTarget": 3,
+          "restSeconds": 60,
+          "guide": {
+            "preparation": "De pie sobre piso firme, pies al ancho de caderas. Apóyate con una mano para equilibrio.",
+            "steps": "1. Eleva los talones empujando con la parte delantera de los pies.\n2. Haz una pausa breve arriba.\n3. Baja con control hasta apoyar los talones.",
+            "checks": "Tobillos estables, movimiento principalmente vertical, sin saltos ni rebotes.",
+            "errors": "Rebotar rápidamente, dejar caer talones o perder equilibrio por sostener demasiado peso.",
+            "adaptations": "Comienza con ambos pies y peso corporal; incorpora una mancuerna solo cuando controles el recorrido.",
+            "url": "https://www.strengthlog.com/heel-raise/"
+          },
+          "sets": [
+            {
+              "id": "row-138",
+              "row": 138,
+              "side": "Ambos",
+              "number": 1,
+              "weightSuggestion": 15,
+              "restSeconds": 60
+            },
+            {
+              "id": "row-139",
+              "row": 139,
+              "side": "Ambos",
+              "number": 2,
+              "weightSuggestion": 15,
+              "restSeconds": 60
+            }
+          ]
+        },
+        {
+          "id": "exercise-140",
+          "name": "Plancha lateral con rodillas",
+          "muscles": "Abdominales oblicuos",
+          "unit": "seconds",
+          "loadType": "bodyweight",
+          "min": 15,
+          "max": 30,
+          "rirTarget": null,
+          "restSeconds": 45,
+          "guide": {
+            "preparation": "Acuéstate de lado, antebrazo bajo el hombro y rodillas flexionadas. Apóyate en antebrazo y rodillas.",
+            "steps": "1. Eleva la cadera formando una línea entre cabeza, tronco y rodillas.\n2. Respira de manera continua mientras sostienes.\n3. Baja lentamente y cambia de lado.",
+            "checks": "Hombro cómodo, cadera sin caer y cuello en línea con el tronco.",
+            "errors": "Hombro encogido, cadera caída, rotar el tronco o aguantar la respiración.",
+            "adaptations": "Acorta la duración o apoya más el tronco si hay molestias. En esta rutina el campo 'repeticiones' equivale a SEGUNDOS.",
+            "url": "https://www.strengthlog.com/kneeling-side-plank/"
+          },
+          "sets": [
+            {
+              "id": "row-140",
+              "row": 140,
+              "side": "Izquierdo",
+              "number": 1,
+              "weightSuggestion": 0,
+              "restSeconds": 45
+            },
+            {
+              "id": "row-141",
+              "row": 141,
+              "side": "Derecho",
+              "number": 1,
+              "weightSuggestion": 0,
+              "restSeconds": 45
+            },
+            {
+              "id": "row-142",
+              "row": 142,
+              "side": "Izquierdo",
+              "number": 2,
+              "weightSuggestion": 0,
+              "restSeconds": 45
+            },
+            {
+              "id": "row-143",
+              "row": 143,
+              "side": "Derecho",
+              "number": 2,
+              "weightSuggestion": 0,
+              "restSeconds": 45
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "history": [],
+  "progression": {
+    "cycle": [
+      "superior-a",
+      "inferior-a",
+      "superior-b",
+      "inferior-b"
+    ],
+    "version": 1,
+    "historyCapturedOn": "2026-12-24",
+    "historySourceModifiedAt": "2026-12-19T03:17:12.780Z"
+  },
+  "historyCapturedAt": "2026-12-24T15:43:20Z"
+}

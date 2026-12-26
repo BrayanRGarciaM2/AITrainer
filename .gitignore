@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.env*
+*.csv
+*.json
+!plan.json
+datos-iniciales/
+datos/
+respaldos/
