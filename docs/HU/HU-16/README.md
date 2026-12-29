@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** revisar el resumen y la fecha antes de guardar **para** corregir cualquier error a tiempo.
 
+## Caso de uso CU-16
+
+![Caso de uso de HU-16 · Revisar el resumen y la fecha](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-16.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** El borrador contiene al menos una serie realizada.
 
 **Resultado esperado.** Presentar resultados y permitir revisar la fecha.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-08](https://github.com/BrayanRGarciaM2/AITrainer/issues/8) · [HU-13](https://github.com/BrayanRGarciaM2/AITrainer/issues/13) · [HU-14](https://github.com/BrayanRGarciaM2/AITrainer/issues/14) · [HU-15](https://github.com/BrayanRGarciaM2/AITrainer/issues/15) · [HU-17](https://github.com/BrayanRGarciaM2/AITrainer/issues/17)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -57,8 +65,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Entrenamiento.** Separar registros realizados, omitidos y pendientes. Presentar resultados y permitir revisar la fecha.
-
-[Archivo editable de draw.io con las tres vistas](HU-16.drawio)
 
 ### Secuencia
 

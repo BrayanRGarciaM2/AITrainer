@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** elegir una carpeta de respaldo **para** guardar mis cambios fuera del navegador mientras uso la aplicación.
 
+## Caso de uso CU-26
+
+![Caso de uso de HU-26 · Guardar en una carpeta autorizada](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-26.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** El usuario abre la gestión de datos en un entorno con o sin acceso a carpetas.
 
 **Resultado esperado.** Guardar primero el respaldo completo y después las vistas.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-24](https://github.com/BrayanRGarciaM2/AITrainer/issues/24) · [HU-25](https://github.com/BrayanRGarciaM2/AITrainer/issues/25) · [HU-27](https://github.com/BrayanRGarciaM2/AITrainer/issues/27)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -63,8 +71,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Respaldo.** Validar, combinar y comprobar cambios externos. Guardar primero el respaldo completo y después las vistas.
-
-[Archivo editable de draw.io con las tres vistas](HU-26.drawio)
 
 ### Secuencia
 

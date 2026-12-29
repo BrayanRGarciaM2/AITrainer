@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** consultar sesiones anteriores y sus descansos **para** revisar qué hice y qué sesiones contaron para el ciclo.
 
+## Caso de uso CU-22
+
+![Caso de uso de HU-22 · Consultar el historial](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-22.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** Se abre el historial con o sin sesiones guardadas.
 
 **Resultado esperado.** Mostrar detalle de solo lectura con la decisión de avance.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-15](https://github.com/BrayanRGarciaM2/AITrainer/issues/15) · [HU-17](https://github.com/BrayanRGarciaM2/AITrainer/issues/17) · [HU-23](https://github.com/BrayanRGarciaM2/AITrainer/issues/23)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -63,8 +71,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Historial.** Distinguir sesión local, parcial y resumen de origen. Mostrar detalle de solo lectura con la decisión de avance.
-
-[Archivo editable de draw.io con las tres vistas](HU-22.drawio)
 
 ### Secuencia
 

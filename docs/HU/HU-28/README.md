@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** cargar una nueva versión del plan **para** cambiar mis próximas rutinas sin reescribir el pasado.
 
+## Caso de uso CU-28
+
+![Caso de uso de HU-28 · Actualizar el plan desde JSON](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-28.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** Hay un plan activo y se selecciona una versión de reemplazo.
 
 **Resultado esperado.** Activar la nueva versión solo para sesiones futuras.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-02](https://github.com/BrayanRGarciaM2/AITrainer/issues/2) · [HU-04](https://github.com/BrayanRGarciaM2/AITrainer/issues/4) · [HU-22](https://github.com/BrayanRGarciaM2/AITrainer/issues/22) · [HU-29](https://github.com/BrayanRGarciaM2/AITrainer/issues/29)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -57,8 +65,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Planificación.** Comprobar estructura y compatibilidad con el origen. Activar la nueva versión solo para sesiones futuras.
-
-[Archivo editable de draw.io con las tres vistas](HU-28.drawio)
 
 ### Secuencia
 

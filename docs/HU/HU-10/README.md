@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** anotar la carga y el resultado real de cada serie **para** conservar un registro fiel de mi esfuerzo.
 
+## Caso de uso CU-10
+
+![Caso de uso de HU-10 · Registrar una serie](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-10.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** La sesión está activa y hay una serie prevista sin completar.
 
 **Resultado esperado.** Guardar la serie en el borrador e iniciar descanso.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-08](https://github.com/BrayanRGarciaM2/AITrainer/issues/8) · [HU-11](https://github.com/BrayanRGarciaM2/AITrainer/issues/11) · [HU-12](https://github.com/BrayanRGarciaM2/AITrainer/issues/12) · [HU-15](https://github.com/BrayanRGarciaM2/AITrainer/issues/15)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -69,8 +77,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Entrenamiento.** Validar el resultado real sin limitarlo al objetivo. Guardar la serie en el borrador e iniciar descanso.
-
-[Archivo editable de draw.io con las tres vistas](HU-10.drawio)
 
 ### Secuencia
 

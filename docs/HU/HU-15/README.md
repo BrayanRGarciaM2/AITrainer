@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** guardar un entrenamiento completo o parcial **para** conservar los resultados y dar continuidad al ciclo.
 
+## Caso de uso CU-15
+
+![Caso de uso de HU-15 · Guardar el entrenamiento](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-15.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** Hay una sesión abierta con resultados por revisar.
 
 **Resultado esperado.** Guardar sesión, retirar borrador y actualizar ciclo.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-01](https://github.com/BrayanRGarciaM2/AITrainer/issues/1) · [HU-16](https://github.com/BrayanRGarciaM2/AITrainer/issues/16) · [HU-17](https://github.com/BrayanRGarciaM2/AITrainer/issues/17) · [HU-22](https://github.com/BrayanRGarciaM2/AITrainer/issues/22)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -63,8 +71,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Entrenamiento.** Validar el cierre y determinar si la rutina cuenta. Guardar sesión, retirar borrador y actualizar ciclo.
-
-[Archivo editable de draw.io con las tres vistas](HU-15.drawio)
 
 ### Secuencia
 

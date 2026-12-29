@@ -17,11 +17,11 @@ La [HU-29](docs/HU/HU-29/README.md) identifica los músculos que trabajan los ej
 
 ![Secuencia de generación del calentamiento](docs/HU/HU-29/secuencia.svg)
 
-[Componentes](docs/HU/HU-29/componentes.svg) · [Paquetes](docs/HU/HU-29/paquetes.svg) · [Descargar el archivo editable](docs/HU/HU-29/HU-29.drawio)
+[Caso de uso](docs/HU/HU-29/caso-de-uso.svg) · [Componentes](docs/HU/HU-29/componentes.svg) · [Paquetes](docs/HU/HU-29/paquetes.svg) · [Descargar el archivo editable](docs/HU/HU-29/HU-29.drawio)
 
 ## Cómo leer y editar los diagramas
 
-Cada historia tiene tres vistas UML de alto nivel. La secuencia se lee de arriba abajo y muestra los caminos alternativos dentro del marco «alt». Los componentes describen responsabilidades y las dependencias entre ellas. Los paquetes agrupan responsabilidades relacionadas, con flechas hacia los grupos de los que dependen. Las fronteras lógicas pueden convivir en una sola aplicación local.
+Cada historia tiene cuatro vistas UML de alto nivel. El caso de uso muestra el objetivo de la persona que entrena. La flecha «include» apunta a una acción necesaria y «extend» al caso que se amplía bajo una condición. La secuencia se lee de arriba abajo y muestra los caminos alternativos dentro del marco «alt». Los componentes describen responsabilidades y las dependencias entre ellas. Los paquetes agrupan responsabilidades relacionadas, con flechas hacia los grupos de los que dependen. Las fronteras lógicas pueden convivir en una sola aplicación local.
 
 En la ficha de la historia, descarga el archivo .drawio y ábrelo en draw.io mediante **Archivo → Abrir desde → Dispositivo**. Cada vista ocupa una pestaña. Si modificas una vista, exporta también el SVG de esa pestaña con el mismo nombre para actualizar la previsualización en GitHub.
 

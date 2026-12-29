@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** saber qué rutina sigue y por qué **para** retomar el ciclo aunque hayan pasado varios días.
 
+## Caso de uso CU-01
+
+![Caso de uso de HU-01 · Consultar la próxima rutina](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-01.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** Hay un plan activo con un ciclo ordenado.
 
 **Resultado esperado.** Mostrar próxima rutina y motivo.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-02](https://github.com/BrayanRGarciaM2/AITrainer/issues/2) · [HU-03](https://github.com/BrayanRGarciaM2/AITrainer/issues/3) · [HU-17](https://github.com/BrayanRGarciaM2/AITrainer/issues/17) · [HU-25](https://github.com/BrayanRGarciaM2/AITrainer/issues/25)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -63,8 +71,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Continuidad.** Ordenar registros válidos y resolver avance. Mostrar próxima rutina y motivo.
-
-[Archivo editable de draw.io con las tres vistas](HU-01.drawio)
 
 ### Secuencia
 

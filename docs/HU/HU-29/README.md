@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** que la aplicación identifique los músculos que voy a trabajar y genere un calentamiento con los ejercicios guardados **para** prepararme para los ejercicios de la sesión que elegí.
 
+## Caso de uso CU-29
+
+![Caso de uso de HU-29 · Hacer el calentamiento guiado](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-29.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** Se eligió una sesión con ejercicios de fuerza. El plan identifica qué músculos trabaja cada ejercicio y el catálogo local vincula cada ejercicio de calentamiento con los músculos que prepara.
 
 **Resultado esperado.** Generar la guía con el catálogo local y conservarla en el borrador.
@@ -26,7 +34,7 @@
 
 **Historias relacionadas.** [HU-02](https://github.com/BrayanRGarciaM2/AITrainer/issues/2) · [HU-03](https://github.com/BrayanRGarciaM2/AITrainer/issues/3) · [HU-04](https://github.com/BrayanRGarciaM2/AITrainer/issues/4) · [HU-06](https://github.com/BrayanRGarciaM2/AITrainer/issues/6) · [HU-08](https://github.com/BrayanRGarciaM2/AITrainer/issues/8) · [HU-24](https://github.com/BrayanRGarciaM2/AITrainer/issues/24) · [HU-28](https://github.com/BrayanRGarciaM2/AITrainer/issues/28)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -97,8 +105,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Planificación.** Reunir los músculos de la sesión sin duplicarlos. Generar la guía con el catálogo local y conservarla en el borrador.
-
-[Archivo editable de draw.io con las tres vistas](HU-29.drawio)
 
 ### Secuencia
 

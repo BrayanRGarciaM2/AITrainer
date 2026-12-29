@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** recorrer los ejercicios y ver las series pendientes **para** saber dónde voy dentro de la sesión.
 
+## Caso de uso CU-08
+
+![Caso de uso de HU-08 · Seguir la guía de ejercicios](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-08.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** Hay una sesión con ejercicios ordenados y series previstas.
 
 **Resultado esperado.** Mostrar ejercicio elegido y progreso actualizado.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-02](https://github.com/BrayanRGarciaM2/AITrainer/issues/2) · [HU-09](https://github.com/BrayanRGarciaM2/AITrainer/issues/9) · [HU-10](https://github.com/BrayanRGarciaM2/AITrainer/issues/10) · [HU-11](https://github.com/BrayanRGarciaM2/AITrainer/issues/11) · [HU-16](https://github.com/BrayanRGarciaM2/AITrainer/issues/16)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -63,8 +71,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Entrenamiento.** Calcular avance sin duplicar registros. Mostrar ejercicio elegido y progreso actualizado.
-
-[Archivo editable de draw.io con las tres vistas](HU-08.drawio)
 
 ### Secuencia
 

@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** consultar las instrucciones del ejercicio actual **para** repasar la técnica sin perder mi registro.
 
+## Caso de uso CU-09
+
+![Caso de uso de HU-09 · Consultar la técnica](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-09.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** La rutina incluye una ficha técnica con ilustración y datos opcionales.
 
 **Resultado esperado.** Presentar la técnica sin modificar la serie.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-08](https://github.com/BrayanRGarciaM2/AITrainer/issues/8) · [HU-28](https://github.com/BrayanRGarciaM2/AITrainer/issues/28)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -63,8 +71,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Planificación.** Identificar secciones disponibles y validar referencia. Presentar la técnica sin modificar la serie.
-
-[Archivo editable de draw.io con las tres vistas](HU-09.drawio)
 
 ### Secuencia
 

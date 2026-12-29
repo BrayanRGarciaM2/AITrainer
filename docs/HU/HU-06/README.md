@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** temporizar el calentamiento o indicar que ya lo hice **para** pasar a las series de fuerza cuando esté listo.
 
+## Caso de uso CU-06
+
+![Caso de uso de HU-06 · Temporizar el calentamiento](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-06.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** Una sesión activa ofrece el calentamiento antes de las series.
 
 **Resultado esperado.** Mostrar cuenta y habilitar el paso a fuerza.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-02](https://github.com/BrayanRGarciaM2/AITrainer/issues/2) · [HU-12](https://github.com/BrayanRGarciaM2/AITrainer/issues/12) · [HU-29](https://github.com/BrayanRGarciaM2/AITrainer/issues/29)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -63,8 +71,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Tiempos.** Calcular el final según la opción elegida. Mostrar cuenta y habilitar el paso a fuerza.
-
-[Archivo editable de draw.io con las tres vistas](HU-06.drawio)
 
 ### Secuencia
 

@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** decidir si una sesión parcial cuenta en el ciclo **para** conservar lo realizado y elegir si repito la rutina o avanzo.
 
+## Caso de uso CU-17
+
+![Caso de uso de HU-17 · Decidir si una sesión parcial cuenta](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-17.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** Se realizó al menos una serie y quedó otra sin realizar.
 
 **Resultado esperado.** Asociar la elección al entrenamiento al confirmar.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-01](https://github.com/BrayanRGarciaM2/AITrainer/issues/1) · [HU-15](https://github.com/BrayanRGarciaM2/AITrainer/issues/15) · [HU-16](https://github.com/BrayanRGarciaM2/AITrainer/issues/16) · [HU-22](https://github.com/BrayanRGarciaM2/AITrainer/issues/22) · [HU-25](https://github.com/BrayanRGarciaM2/AITrainer/issues/25)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -63,8 +71,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Continuidad.** Exigir una elección explícita para una sesión parcial. Asociar la elección al entrenamiento al confirmar.
-
-[Archivo editable de draw.io con las tres vistas](HU-17.drawio)
 
 ### Secuencia
 

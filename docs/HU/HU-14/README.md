@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** reiniciar el reloj al comenzar a entrenar **para** excluir la preparación previa sin borrar las series ni alterar los descansos.
 
+## Caso de uso CU-14
+
+![Caso de uso de HU-14 · Reiniciar el reloj de la sesión](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-14.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** Existe una sesión en curso y aún sin guardar.
 
 **Resultado esperado.** Persistir el nuevo inicio y mostrar 00:00.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-04](https://github.com/BrayanRGarciaM2/AITrainer/issues/4) · [HU-12](https://github.com/BrayanRGarciaM2/AITrainer/issues/12) · [HU-13](https://github.com/BrayanRGarciaM2/AITrainer/issues/13) · [HU-16](https://github.com/BrayanRGarciaM2/AITrainer/issues/16) · [HU-24](https://github.com/BrayanRGarciaM2/AITrainer/issues/24)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -63,8 +71,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Tiempos.** Sustituir solo el inicio efectivo y recalcular el aviso. Persistir el nuevo inicio y mostrar 00:00.
-
-[Archivo editable de draw.io con las tres vistas](HU-14.drawio)
 
 ### Secuencia
 

@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** reanudar la sesión después de cerrar la página **para** continuar desde el ejercicio en que me quedé.
 
+## Caso de uso CU-04
+
+![Caso de uso de HU-04 · Retomar un borrador](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-04.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** Hay una sesión sin terminar en el dispositivo o en un respaldo compatible.
 
 **Resultado esperado.** Retomar la misma sesión.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-02](https://github.com/BrayanRGarciaM2/AITrainer/issues/2) · [HU-05](https://github.com/BrayanRGarciaM2/AITrainer/issues/5) · [HU-12](https://github.com/BrayanRGarciaM2/AITrainer/issues/12) · [HU-14](https://github.com/BrayanRGarciaM2/AITrainer/issues/14) · [HU-24](https://github.com/BrayanRGarciaM2/AITrainer/issues/24)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -63,8 +71,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Entrenamiento.** Reconstruir la posición y resolver temporizadores. Retomar la misma sesión.
-
-[Archivo editable de draw.io con las tres vistas](HU-04.drawio)
 
 ### Secuencia
 

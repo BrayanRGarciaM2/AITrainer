@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** abrir una rutina con todos sus ejercicios cargados **para** empezar a entrenar sin preparar cada serie a mano.
 
+## Caso de uso CU-02
+
+![Caso de uso de HU-02 · Iniciar una rutina](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-02.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** Existe una rutina elegida y no hay otro borrador activo.
 
 **Resultado esperado.** Guardar copia en el borrador y abrir la sesión.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-01](https://github.com/BrayanRGarciaM2/AITrainer/issues/1) · [HU-03](https://github.com/BrayanRGarciaM2/AITrainer/issues/3) · [HU-04](https://github.com/BrayanRGarciaM2/AITrainer/issues/4) · [HU-28](https://github.com/BrayanRGarciaM2/AITrainer/issues/28) · [HU-29](https://github.com/BrayanRGarciaM2/AITrainer/issues/29)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -63,8 +71,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Entrenamiento.** Comprobar la rutina y crear una identidad independiente. Guardar copia en el borrador y abrir la sesión.
-
-[Archivo editable de draw.io con las tres vistas](HU-02.drawio)
 
 ### Secuencia
 

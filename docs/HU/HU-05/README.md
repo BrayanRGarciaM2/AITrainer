@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** descargar una copia antes de descartar el borrador **para** conservar lo registrado y poder iniciar otra sesión.
 
+## Caso de uso CU-05
+
+![Caso de uso de HU-05 · Respaldar y descartar el borrador](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-05.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** Hay un borrador disponible para descartar.
 
 **Resultado esperado.** Retirar el borrador sin cambiar la secuencia.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-04](https://github.com/BrayanRGarciaM2/AITrainer/issues/4) · [HU-24](https://github.com/BrayanRGarciaM2/AITrainer/issues/24) · [HU-25](https://github.com/BrayanRGarciaM2/AITrainer/issues/25)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -63,8 +71,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Entrenamiento.** Comprobar confirmación e inicio de descarga. Retirar el borrador sin cambiar la secuencia.
-
-[Archivo editable de draw.io con las tres vistas](HU-05.drawio)
 
 ### Secuencia
 

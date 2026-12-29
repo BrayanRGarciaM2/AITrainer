@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** elegir una rutina distinta de la sugerida **para** adaptar la sesión de hoy sin perder la continuidad.
 
+## Caso de uso CU-03
+
+![Caso de uso de HU-03 · Elegir otra rutina](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-03.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** Hay una recomendación y al menos otra rutina válida.
 
 **Resultado esperado.** Iniciar la opción elegida sin adelantar el ciclo.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-01](https://github.com/BrayanRGarciaM2/AITrainer/issues/1) · [HU-02](https://github.com/BrayanRGarciaM2/AITrainer/issues/2) · [HU-15](https://github.com/BrayanRGarciaM2/AITrainer/issues/15) · [HU-17](https://github.com/BrayanRGarciaM2/AITrainer/issues/17)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -63,8 +71,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Continuidad.** Distinguir rutina elegida y recomendada. Iniciar la opción elegida sin adelantar el ciclo.
-
-[Archivo editable de draw.io con las tres vistas](HU-03.drawio)
 
 ### Secuencia
 

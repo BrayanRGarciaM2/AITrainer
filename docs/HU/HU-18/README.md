@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** elegir cada cuántas sesiones revisar mi progreso **para** recibir recordatorios basados en los entrenamientos que cuentan.
 
+## Caso de uso CU-18
+
+![Caso de uso de HU-18 · Programar revisiones de progreso](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-18.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** Existe un plan activo y puede haber una revisión anterior.
 
 **Resultado esperado.** Mostrar contador y recordar la revisión al alcanzar el umbral.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-15](https://github.com/BrayanRGarciaM2/AITrainer/issues/15) · [HU-17](https://github.com/BrayanRGarciaM2/AITrainer/issues/17) · [HU-19](https://github.com/BrayanRGarciaM2/AITrainer/issues/19) · [HU-21](https://github.com/BrayanRGarciaM2/AITrainer/issues/21)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -63,8 +71,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Progreso.** Contar solo las sesiones posteriores que avanzan. Mostrar contador y recordar la revisión al alcanzar el umbral.
-
-[Archivo editable de draw.io con las tres vistas](HU-18.drawio)
 
 ### Secuencia
 

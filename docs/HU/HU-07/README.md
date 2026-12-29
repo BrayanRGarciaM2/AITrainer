@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** controlar el sonido y la pantalla encendida **para** seguir los avisos sin desbloquear continuamente el dispositivo.
 
+## Caso de uso CU-07
+
+![Caso de uso de HU-07 · Ajustar el sonido y la pantalla](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-07.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** El usuario dispone de ajustes de sesión, con capacidades del dispositivo variables.
 
 **Resultado esperado.** Mostrar ajustes y conservar preferencias.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-06](https://github.com/BrayanRGarciaM2/AITrainer/issues/6) · [HU-12](https://github.com/BrayanRGarciaM2/AITrainer/issues/12) · [HU-13](https://github.com/BrayanRGarciaM2/AITrainer/issues/13)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -57,8 +65,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Preferencias.** Aplicar la opción elegida y gestionar el permiso. Mostrar ajustes y conservar preferencias.
-
-[Archivo editable de draw.io con las tres vistas](HU-07.drawio)
 
 ### Secuencia
 

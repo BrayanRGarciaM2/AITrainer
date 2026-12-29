@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** comparar medidas y series equivalentes **para** interpretar los cambios con el contexto de cada carga.
 
+## Caso de uso CU-20
+
+![Caso de uso de HU-20 · Comparar medidas y series](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-20.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** Hay revisiones o sesiones de fuerza con datos comparables.
 
 **Resultado esperado.** Mostrar ambos valores con contexto y diferencia.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-10](https://github.com/BrayanRGarciaM2/AITrainer/issues/10) · [HU-19](https://github.com/BrayanRGarciaM2/AITrainer/issues/19) · [HU-22](https://github.com/BrayanRGarciaM2/AITrainer/issues/22)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -63,8 +71,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Progreso.** Emparejar por medida o identidad completa de serie. Mostrar ambos valores con contexto y diferencia.
-
-[Archivo editable de draw.io con las tres vistas](HU-20.drawio)
 
 ### Secuencia
 

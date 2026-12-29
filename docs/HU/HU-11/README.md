@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** corregir u omitir una serie del borrador **para** distinguir lo realizado de lo que dejé pendiente.
 
+## Caso de uso CU-11
+
+![Caso de uso de HU-11 · Editar u omitir una serie](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-11.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** Hay un borrador con series previstas realizadas o pendientes.
 
 **Resultado esperado.** Actualizar resultado u omisión y recalcular avance.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-08](https://github.com/BrayanRGarciaM2/AITrainer/issues/8) · [HU-10](https://github.com/BrayanRGarciaM2/AITrainer/issues/10) · [HU-15](https://github.com/BrayanRGarciaM2/AITrainer/issues/15) · [HU-22](https://github.com/BrayanRGarciaM2/AITrainer/issues/22)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -63,8 +71,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Entrenamiento.** Comprobar que la sesión sigue editable. Actualizar resultado u omisión y recalcular avance.
-
-[Archivo editable de draw.io con las tres vistas](HU-11.drawio)
 
 ### Secuencia
 

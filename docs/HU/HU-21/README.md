@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** registrar una caminata o un día de descanso **para** llevar el control de otras actividades sin avanzar en la rutina de fuerza.
 
+## Caso de uso CU-21
+
+![Caso de uso de HU-21 · Registrar un descanso o caminata](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-21.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** Se desea registrar actividad independiente del entrenamiento de fuerza.
 
 **Resultado esperado.** Guardar y mostrar la actividad sin cambiar la secuencia.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-01](https://github.com/BrayanRGarciaM2/AITrainer/issues/1) · [HU-18](https://github.com/BrayanRGarciaM2/AITrainer/issues/18) · [HU-24](https://github.com/BrayanRGarciaM2/AITrainer/issues/24)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -63,8 +71,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Actividad.** Validar la actividad como registro independiente. Guardar y mostrar la actividad sin cambiar la secuencia.
-
-[Archivo editable de draw.io con las tres vistas](HU-21.drawio)
 
 ### Secuencia
 

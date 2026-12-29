@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** combinar un respaldo con los datos actuales **para** recuperar información sin sobrescribir ni duplicar sesiones.
 
+## Caso de uso CU-25
+
+![Caso de uso de HU-25 · Importar y combinar datos](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-25.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** El usuario elige una copia completa o una sesión compatible.
 
 **Resultado esperado.** Combinar datos y recalcular ciclo y revisiones.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-01](https://github.com/BrayanRGarciaM2/AITrainer/issues/1) · [HU-04](https://github.com/BrayanRGarciaM2/AITrainer/issues/4) · [HU-17](https://github.com/BrayanRGarciaM2/AITrainer/issues/17) · [HU-24](https://github.com/BrayanRGarciaM2/AITrainer/issues/24) · [HU-26](https://github.com/BrayanRGarciaM2/AITrainer/issues/26)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -69,8 +77,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Respaldo.** Validar y contrastar identidades antes de aplicar. Combinar datos y recalcular ciclo y revisiones.
-
-[Archivo editable de draw.io con las tres vistas](HU-25.drawio)
 
 ### Secuencia
 

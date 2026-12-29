@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** comprobar dónde se ha guardado cada copia **para** detectar fallos antes de cerrar la aplicación.
 
+## Caso de uso CU-27
+
+![Caso de uso de HU-27 · Comprobar el estado del guardado](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-27.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** Se intenta guardar en el dispositivo o en una carpeta conectada.
 
 **Resultado esperado.** Mostrar un estado separado por destino.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-15](https://github.com/BrayanRGarciaM2/AITrainer/issues/15) · [HU-24](https://github.com/BrayanRGarciaM2/AITrainer/issues/24) · [HU-26](https://github.com/BrayanRGarciaM2/AITrainer/issues/26)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -63,8 +71,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Respaldo.** Distinguir resultados pendientes, completos y parciales. Mostrar un estado separado por destino.
-
-[Archivo editable de draw.io con las tres vistas](HU-27.drawio)
 
 ### Secuencia
 

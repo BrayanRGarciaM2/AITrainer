@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** ver cuánto tiempo llevo entrenando **para** organizar la sesión alrededor de una hora.
 
+## Caso de uso CU-13
+
+![Caso de uso de HU-13 · Consultar el tiempo total](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-13.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** Una sesión en curso tiene hora de apertura e inicio efectivo.
 
 **Resultado esperado.** Mostrar la duración y permitir seguir registrando.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-12](https://github.com/BrayanRGarciaM2/AITrainer/issues/12) · [HU-14](https://github.com/BrayanRGarciaM2/AITrainer/issues/14) · [HU-16](https://github.com/BrayanRGarciaM2/AITrainer/issues/16)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -57,8 +65,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Tiempos.** Calcular tiempo transcurrido incluidos descansos. Mostrar la duración y permitir seguir registrando.
-
-[Archivo editable de draw.io con las tres vistas](HU-13.drawio)
 
 ### Secuencia
 

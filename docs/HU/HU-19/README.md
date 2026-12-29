@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** registrar medidas y sensaciones desde el punto de partida **para** tener una referencia para revisiones futuras.
 
+## Caso de uso CU-19
+
+![Caso de uso de HU-19 · Registrar una revisión de progreso](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-19.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** El usuario decide registrar una referencia o una revisión opcional.
 
 **Resultado esperado.** Guardar una revisión sin alterar el plan.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-18](https://github.com/BrayanRGarciaM2/AITrainer/issues/18) · [HU-20](https://github.com/BrayanRGarciaM2/AITrainer/issues/20) · [HU-24](https://github.com/BrayanRGarciaM2/AITrainer/issues/24)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -63,8 +71,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Progreso.** Validar fecha y al menos un dato o nota. Guardar una revisión sin alterar el plan.
-
-[Archivo editable de draw.io con las tres vistas](HU-19.drawio)
 
 ### Secuencia
 

@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** descargar una copia completa **para** recuperar mi plan, mi progreso y el entrenamiento en curso en otro navegador.
 
+## Caso de uso CU-24
+
+![Caso de uso de HU-24 · Descargar una copia completa](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-24.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** Existen datos locales disponibles y se solicita una copia completa.
 
 **Resultado esperado.** Iniciar la descarga del respaldo completo.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-04](https://github.com/BrayanRGarciaM2/AITrainer/issues/4) · [HU-17](https://github.com/BrayanRGarciaM2/AITrainer/issues/17) · [HU-19](https://github.com/BrayanRGarciaM2/AITrainer/issues/19) · [HU-21](https://github.com/BrayanRGarciaM2/AITrainer/issues/21) · [HU-25](https://github.com/BrayanRGarciaM2/AITrainer/issues/25) · [HU-29](https://github.com/BrayanRGarciaM2/AITrainer/issues/29)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -57,8 +65,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Respaldo.** Construir una copia coherente con identidad y versión. Iniciar la descarga del respaldo completo.
-
-[Archivo editable de draw.io con las tres vistas](HU-24.drawio)
 
 ### Secuencia
 

@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** controlar el descanso entre series **para** ajustar la cuenta atrás y consultar después el tiempo medido.
 
+## Caso de uso CU-12
+
+![Caso de uso de HU-12 · Controlar el descanso entre series](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-12.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** Se confirma una serie válida con descanso programado.
 
 **Resultado esperado.** Cerrar el intervalo con su serie y motivo.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-06](https://github.com/BrayanRGarciaM2/AITrainer/issues/6) · [HU-10](https://github.com/BrayanRGarciaM2/AITrainer/issues/10) · [HU-13](https://github.com/BrayanRGarciaM2/AITrainer/issues/13) · [HU-14](https://github.com/BrayanRGarciaM2/AITrainer/issues/14) · [HU-22](https://github.com/BrayanRGarciaM2/AITrainer/issues/22)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -69,8 +77,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Tiempos.** Separar actividad y pausas y aplicar cambios de duración. Cerrar el intervalo con su serie y motivo.
-
-[Archivo editable de draw.io con las tres vistas](HU-12.drawio)
 
 ### Secuencia
 

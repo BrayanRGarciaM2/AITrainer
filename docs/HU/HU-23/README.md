@@ -6,6 +6,14 @@
 
 **Como** persona que entrena, **quiero** exportar sesiones individuales o el historial local **para** trasladar resultados a otra herramienta sin duplicarlos.
 
+## Caso de uso CU-23
+
+![Caso de uso de HU-23 · Exportar entrenamientos](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-23.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
 **Condición previa.** Se ha abierto la opción de exportar sesiones locales.
 
 **Resultado esperado.** Ofrecer archivo individual o de historial.
@@ -16,7 +24,7 @@
 
 **Historias relacionadas.** [HU-22](https://github.com/BrayanRGarciaM2/AITrainer/issues/22) · [HU-24](https://github.com/BrayanRGarciaM2/AITrainer/issues/24) · [HU-25](https://github.com/BrayanRGarciaM2/AITrainer/issues/25)
 
-## Escenarios E2E
+## Criterios de aceptación y escenarios E2E
 
 Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
 
@@ -63,8 +71,6 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 ## Diseño lógico propuesto
 
 **Intercambio.** Filtrar referencias y conservar identidades. Ofrecer archivo individual o de historial.
-
-[Archivo editable de draw.io con las tres vistas](HU-23.drawio)
 
 ### Secuencia
 
