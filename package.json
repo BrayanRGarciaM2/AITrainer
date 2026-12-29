@@ -1,0 +1,10 @@
+{
+  "name": "aitrainer",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "test:e2e": "playwright test",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": { "playwright": "1.62.1" }
+}

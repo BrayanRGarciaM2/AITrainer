@@ -39,3 +39,17 @@ python3 -B -m unittest discover -s tests -p 'test_*.py'
 ```
 
 El archivo HTML incluye copias de los módulos y del plan. Al cambiar los archivos independientes, actualiza también las copias incluidas antes de distribuir el HTML.
+
+### Pruebas de extremo a extremo
+
+La suite usa Playwright Test con Google Chrome instalado, Node.js 22 o posterior, npm y Python 3.10 o posterior para el conversor. El entorno de referencia usa Node 24. Los perfiles de prueba son temporales.
+
+```sh
+npm install
+npm run test:e2e
+npm run test:report
+```
+
+Para repetir, por ejemplo, los escenarios de historial, ejecuta `npm run test:e2e -- --grep HU-22`. Si el ejecutable de Python tiene otro nombre, configúralo con la variable `PYTHON`.
+
+Los fallos conservan una captura y una traza en `test-results/`. El informe HTML se guarda en `playwright-report/`. La suite completa devuelve un código distinto de cero si hay un criterio incumplido, incluidas funciones pendientes. Consulta la [validación por historia](docs/Validacion-E2E.md).
