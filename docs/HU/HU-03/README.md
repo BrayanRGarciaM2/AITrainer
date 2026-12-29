@@ -1,0 +1,85 @@
+# HU-03 · Elegir otra rutina
+
+[Índice de historias](../../Historias.md) · [Requisitos](../../Requisitos.md) · [Incidencia #3](https://github.com/BrayanRGarciaM2/AITrainer/issues/3)
+
+## Historia de usuario
+
+**Como** persona que entrena, **quiero** elegir una rutina distinta de la sugerida **para** adaptar la sesión de hoy sin perder la continuidad.
+
+**Condición previa.** Hay una recomendación y al menos otra rutina válida.
+
+**Resultado esperado.** Iniciar la opción elegida sin adelantar el ciclo.
+
+**Ruta alternativa.** Se cancela el cambio. Restablecer la sugerencia original.
+
+**Alcance.** Preparación de la sesión · CU-03 · RF-04 · RN-01, RN-02, RN-04
+
+**Historias relacionadas.** [HU-01](https://github.com/BrayanRGarciaM2/AITrainer/issues/1) · [HU-02](https://github.com/BrayanRGarciaM2/AITrainer/issues/2) · [HU-15](https://github.com/BrayanRGarciaM2/AITrainer/issues/15) · [HU-17](https://github.com/BrayanRGarciaM2/AITrainer/issues/17)
+
+## Escenarios E2E
+
+Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
+
+### Criterios de aceptación funcionales
+
+- [ ] **F01** · Permitir una elección distinta (RF-04).  
+  **Dado** · Se sugiere Superior A.  
+  **Cuando** · Selecciono Inferior B e inicio.  
+  **Entonces** · El título y los ejercicios corresponden a Inferior B.  
+  Escenario `E2E-03-F01`
+
+- [ ] **F02** · Recuperar la recomendación antes de iniciar (RF-04).  
+  **Dado** · He escogido Inferior B en lugar de Superior A.  
+  **Cuando** · Vuelvo a la sugerencia.  
+  **Entonces** · Veo Superior A y no se ha creado ninguna sesión.  
+  Escenario `E2E-03-F02`
+
+- [ ] **F03** · Avanzar desde lo efectivamente realizado (RF-04).  
+  **Dado** · Se recomendaba Superior A.  
+  **Cuando** · Elijo y guardo Superior B completa.  
+  **Entonces** · El inicio propone Inferior B.  
+  Escenario `E2E-03-F03`
+
+- [ ] **F04** · Respetar el avance de una parcial manual (RF-04).  
+  **Dado** · Elijo Superior B sin completar todas las series.  
+  **Cuando** · Guardo con la decisión de mantener.  
+  **Entonces** · Superior B queda como siguiente y conserva los resultados parciales.  
+  Escenario `E2E-03-F04`
+
+### Criterios de aceptación no funcionales
+
+- [ ] **N01** · Elegir solo con teclado (RNF-04).  
+  **Dado** · El selector está cerrado.  
+  **Cuando** · Lo abro, cambio de rutina y confirmo usando el teclado.  
+  **Entonces** · El foco se ve en cada paso y la sesión corresponde a la opción confirmada.  
+  Escenario `E2E-03-N01`
+
+- [ ] **N02** · Diferenciar sugerencia y elección sin depender del color (RNF-10).  
+  **Dado** · La opción manual difiere de la sugerencia.  
+  **Cuando** · Reviso la selección antes de iniciar.  
+  **Entonces** · Un texto identifica la rutina elegida y la acción para recuperar la recomendación.  
+  Escenario `E2E-03-N02`
+
+## Diseño lógico propuesto
+
+**Continuidad.** Distinguir rutina elegida y recomendada. Iniciar la opción elegida sin adelantar el ciclo.
+
+[Archivo editable de draw.io con las tres vistas](HU-03.drawio)
+
+### Secuencia
+
+Interacción principal y alternativa. Las flechas discontinuas representan respuestas.
+
+![Secuencia de HU-03 · Elegir otra rutina](secuencia.svg)
+
+### Componentes
+
+El componente central coordina la operación y utiliza las capacidades indicadas.
+
+![Componentes de HU-03 · Elegir otra rutina](componentes.svg)
+
+### Paquetes
+
+Las flechas indican dependencias entre grupos lógicos. La organización física queda abierta.
+
+![Paquetes de HU-03 · Elegir otra rutina](paquetes.svg)

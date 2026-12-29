@@ -1,0 +1,85 @@
+# HU-19 · Registrar una revisión de progreso
+
+[Índice de historias](../../Historias.md) · [Requisitos](../../Requisitos.md) · [Incidencia #19](https://github.com/BrayanRGarciaM2/AITrainer/issues/19)
+
+## Historia de usuario
+
+**Como** persona que entrena, **quiero** registrar medidas y sensaciones desde el punto de partida **para** tener una referencia para revisiones futuras.
+
+**Condición previa.** El usuario decide registrar una referencia o una revisión opcional.
+
+**Resultado esperado.** Guardar una revisión sin alterar el plan.
+
+**Ruta alternativa.** Faltan datos o hay valores inválidos. Señalar la corrección y mantener los datos introducidos.
+
+**Alcance.** Cierre y progreso · CU-19 · RF-28, RF-29 · RN-02, RN-11, RN-12
+
+**Historias relacionadas.** [HU-18](https://github.com/BrayanRGarciaM2/AITrainer/issues/18) · [HU-20](https://github.com/BrayanRGarciaM2/AITrainer/issues/20) · [HU-24](https://github.com/BrayanRGarciaM2/AITrainer/issues/24)
+
+## Escenarios E2E
+
+Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
+
+### Criterios de aceptación funcionales
+
+- [ ] **F01** · Permitir una referencia opcional (RF-28, RF-29).  
+  **Dado** · No hay revisiones.  
+  **Cuando** · Inicio una rutina sin completar el formulario.  
+  **Entonces** · Puedo entrenar y la referencia sigue disponible.  
+  Escenario `E2E-19-F01`
+
+- [ ] **F02** · Registrar una revisión completa (RF-29).  
+  **Dado** · Elijo una fecha válida.  
+  **Cuando** · Guardo 75 kg, 83 cm, energía 4 de 5 y una nota.  
+  **Entonces** · La revisión muestra la fecha elegida y los cuatro datos sin cambiar rutina ni cargas.  
+  Escenario `E2E-19-F02`
+
+- [ ] **F03** · Aceptar datos parciales (RF-29).  
+  **Dado** · Ya existe una revisión con medidas.  
+  **Cuando** · Guardo otra solo con una nota.  
+  **Entonces** · La nueva revisión no rellena peso, cintura ni energía con ceros o valores anteriores.  
+  Escenario `E2E-19-F03`
+
+- [ ] **F04** · Rechazar revisiones sin información útil (RF-29).  
+  **Dado** · El formulario está vacío o contiene energía fuera de 1 a 5.  
+  **Cuando** · Intento guardar.  
+  **Entonces** · No se crea una revisión ni se reinicia el contador y se explica el error.  
+  Escenario `E2E-19-F04`
+
+### Criterios de aceptación no funcionales
+
+- [ ] **N01** · Restringir las medidas al dispositivo (RNF-06).  
+  **Dado** · Uso valores sintéticos con la red monitorizada.  
+  **Cuando** · Registro y consulto una revisión sin exportarla.  
+  **Entonces** · No se transmite ninguna medida, nota o energía a servicios externos.  
+  Escenario `E2E-19-N01`
+
+- [ ] **N02** · Identificar campos, unidades y errores (RNF-04).  
+  **Dado** · Uso solo teclado y lector de pantalla.  
+  **Cuando** · Introduzco una medida inválida y corrijo el formulario.  
+  **Entonces** · Se anuncia el campo, su unidad y el error y puedo guardar sin perder los demás valores.  
+  Escenario `E2E-19-N02`
+
+## Diseño lógico propuesto
+
+**Progreso.** Validar fecha y al menos un dato o nota. Guardar una revisión sin alterar el plan.
+
+[Archivo editable de draw.io con las tres vistas](HU-19.drawio)
+
+### Secuencia
+
+Interacción principal y alternativa. Las flechas discontinuas representan respuestas.
+
+![Secuencia de HU-19 · Registrar una revisión de progreso](secuencia.svg)
+
+### Componentes
+
+El componente central coordina la operación y utiliza las capacidades indicadas.
+
+![Componentes de HU-19 · Registrar una revisión de progreso](componentes.svg)
+
+### Paquetes
+
+Las flechas indican dependencias entre grupos lógicos. La organización física queda abierta.
+
+![Paquetes de HU-19 · Registrar una revisión de progreso](paquetes.svg)

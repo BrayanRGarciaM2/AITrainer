@@ -1,0 +1,85 @@
+# HU-11 · Editar u omitir una serie
+
+[Índice de historias](../../Historias.md) · [Requisitos](../../Requisitos.md) · [Incidencia #11](https://github.com/BrayanRGarciaM2/AITrainer/issues/11)
+
+## Historia de usuario
+
+**Como** persona que entrena, **quiero** corregir u omitir una serie del borrador **para** distinguir lo realizado de lo que dejé pendiente.
+
+**Condición previa.** Hay un borrador con series previstas realizadas o pendientes.
+
+**Resultado esperado.** Actualizar resultado u omisión y recalcular avance.
+
+**Ruta alternativa.** Sesión terminada. Mostrar el registro en modo de consulta.
+
+**Alcance.** Ejercicios y tiempos · CU-11 · RF-13 · RN-05, RN-07, RN-10
+
+**Historias relacionadas.** [HU-08](https://github.com/BrayanRGarciaM2/AITrainer/issues/8) · [HU-10](https://github.com/BrayanRGarciaM2/AITrainer/issues/10) · [HU-15](https://github.com/BrayanRGarciaM2/AITrainer/issues/15) · [HU-22](https://github.com/BrayanRGarciaM2/AITrainer/issues/22)
+
+## Escenarios E2E
+
+Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
+
+### Criterios de aceptación funcionales
+
+- [ ] **F01** · Corregir la serie sin duplicarla (RF-13).  
+  **Dado** · Una serie registra diez repeticiones.  
+  **Cuando** · La edito y confirmo trece.  
+  **Entonces** · Aparece un único resultado de trece y el total de realizadas no aumenta.  
+  Escenario `E2E-11-F01`
+
+- [ ] **F02** · Conservar la omisión explícita (RF-13).  
+  **Dado** · Una serie prevista sin realizar.  
+  **Cuando** · La marco como omitida y guardo otra realizada.  
+  **Entonces** · La omitida se distingue en la copia de la sesión y carece de resultado numérico.  
+  Escenario `E2E-11-F02`
+
+- [ ] **F03** · Cambiar de opinión antes del cierre (RF-13).  
+  **Dado** · Una serie omitida en el borrador.  
+  **Cuando** · La edito y registro un resultado válido.  
+  **Entonces** · Deja de aparecer como omitida y cuenta una sola vez.  
+  Escenario `E2E-11-F03`
+
+- [ ] **F04** · Proteger sesiones cerradas (RF-13).  
+  **Dado** · Una sesión ya guardada.  
+  **Cuando** · La consulto desde el historial.  
+  **Entonces** · No puedo reescribir ni omitir series terminadas.  
+  Escenario `E2E-11-F04`
+
+### Criterios de aceptación no funcionales
+
+- [ ] **N01** · Mantener la edición al reanudar (RNF-05).  
+  **Dado** · Corrijo la primera serie y omito la segunda.  
+  **Cuando** · Recargo y continúo el borrador.  
+  **Entonces** · Se conserva el nuevo valor y el estado de la segunda serie.  
+  Escenario `E2E-11-N01`
+
+- [ ] **N02** · Evitar confundir estados (RNF-10).  
+  **Dado** · Hay una serie pendiente, una realizada y una omitida.  
+  **Cuando** · Reviso el ejercicio sin depender del color.  
+  **Entonces** · Cada estado puede identificarse y solo la realizada aumenta el progreso.  
+  Escenario `E2E-11-N02`
+
+## Diseño lógico propuesto
+
+**Entrenamiento.** Comprobar que la sesión sigue editable. Actualizar resultado u omisión y recalcular avance.
+
+[Archivo editable de draw.io con las tres vistas](HU-11.drawio)
+
+### Secuencia
+
+Interacción principal y alternativa. Las flechas discontinuas representan respuestas.
+
+![Secuencia de HU-11 · Editar u omitir una serie](secuencia.svg)
+
+### Componentes
+
+El componente central coordina la operación y utiliza las capacidades indicadas.
+
+![Componentes de HU-11 · Editar u omitir una serie](componentes.svg)
+
+### Paquetes
+
+Las flechas indican dependencias entre grupos lógicos. La organización física queda abierta.
+
+![Paquetes de HU-11 · Editar u omitir una serie](paquetes.svg)

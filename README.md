@@ -1,55 +1,30 @@
 # AITrainer
 
-AITrainer es un proyecto de entrenamiento personal desarrollado con ayuda de inteligencia artificial. El desarrollo y las pruebas se realizan en local. La app se ejecuta en el navegador sin servidor, cuenta ni servicios de IA. GitHub reúne el código, los diagramas y las [historias de usuario](https://github.com/BrayanRGarciaM2/AITrainer/issues).
+Aplicación web de entrenamiento personal para uso local, diseñada con asistencia de IA. Permite planificar rutinas, registrar sesiones de fuerza y revisar el progreso con los datos bajo control de la persona que entrena.
 
-La primera versión, **Entrenador 365**, propone la siguiente rutina según el historial de sesiones guardadas. Permite registrar series, controlar descansos y comparar el progreso.
+**Fase de definición.** En esta rama se documenta el comportamiento esperado. El lenguaje, los frameworks y la arquitectura física siguen abiertos.
 
-## Trabajar en local
+## Explorar el proyecto
 
-```sh
-git clone https://github.com/BrayanRGarciaM2/AITrainer.git
-cd AITrainer
-```
+- [Diagrama de casos de uso en PDF](docs/Casos-de-uso.pdf) y [versión editable de draw.io](docs/Casos-de-uso.drawio)
+- [29 historias de usuario](docs/Historias.md) y [tablero de GitHub](https://github.com/users/BrayanRGarciaM2/projects/3)
+- [Requisitos y reglas de negocio](docs/Requisitos.md)
+- [Matriz E2E](docs/E2E.md) con 114 criterios funcionales y 62 no funcionales
 
-Abre [Entrenador_365_Local.html](Entrenador_365_Local.html) desde una copia local. El archivo incluye los módulos de JavaScript y el plan. No hace falta un servidor para entrenar.
+## Ejemplo del calentamiento guiado
 
-La copia del repositorio incluye las cuatro rutinas con un origen de demostración y sin historial personal. Empieza por Superior A. Los respaldos de otros libros conservan su origen y pueden resultar incompatibles con el plan de demostración. Conserva por separado la copia privada de tu plan y tus respaldos.
+La [HU-29](docs/HU/HU-29/README.md) identifica los músculos que trabajan los ejercicios de la sesión elegida. Con ellos genera la guía a partir del catálogo local de calentamiento. Dos sesiones con el mismo nombre pueden requerir guías distintas.
 
-- [Guía de uso y respaldos](LEEME.md)
-- [Traslado manual a Sheets](IMPORTAR_A_SHEETS.md)
+![Secuencia de generación del calentamiento](docs/HU/HU-29/secuencia.svg)
 
-Los resultados quedan en el almacenamiento local del navegador y en las copias que decidas guardar. No publiques respaldos, enlaces privados de Sheets ni medidas personales en el repositorio o sus incidencias.
+[Componentes](docs/HU/HU-29/componentes.svg) · [Paquetes](docs/HU/HU-29/paquetes.svg) · [Descargar el archivo editable](docs/HU/HU-29/HU-29.drawio)
 
-## Producto
+## Cómo leer y editar los diagramas
 
-- [Requisitos originales v1.1](docs/Requisitos_Entrenador_365.md)
-- [29 historias de usuario con criterios de aceptación](docs/Historias.md)
-- [Diagrama general](docs/Entrenador_365_Diagrama.png) · [PDF y trazabilidad](docs/Entrenador_365_Casos_de_uso.pdf) · [Fuente editable de draw.io](docs/Entrenador_365_Casos_de_uso.drawio)
-- [Calentamiento por rutina](docs/Entrenador_365_Calentamiento.png)
+Cada historia tiene tres vistas UML de alto nivel. La secuencia se lee de arriba abajo y muestra los caminos alternativos dentro del marco «alt». Los componentes describen responsabilidades y las dependencias entre ellas. Los paquetes agrupan responsabilidades relacionadas, con flechas hacia los grupos de los que dependen. Las fronteras lógicas pueden convivir en una sola aplicación local.
 
-La versión inicial tiene dos historias de desarrollo pendientes. HU-14 (RF-33) propone reiniciar el tiempo de la sesión sin perder resultados. HU-29 añade la propuesta RF-34 para guardar y guiar el calentamiento de la rutina elegida. Falta definir sus ejercicios concretos. Las otras 27 historias recogen capacidades del prototipo que requieren validación.
+En la ficha de la historia, descarga el archivo .drawio y ábrelo en draw.io mediante **Archivo → Abrir desde → Dispositivo**. Cada vista ocupa una pestaña. Si modificas una vista, exporta también el SVG de esa pestaña con el mismo nombre para actualizar la previsualización en GitHub.
 
-## Pruebas locales
+## Alcance de las pruebas
 
-Usa Node.js y Python 3.10 o posterior. Las pruebas trabajan con registros sintéticos.
-
-```sh
-node --test tests/*.test.cjs
-python3 -B -m unittest discover -s tests -p 'test_*.py'
-```
-
-El archivo HTML incluye copias de los módulos y del plan. Al cambiar los archivos independientes, actualiza también las copias incluidas antes de distribuir el HTML.
-
-### Pruebas de extremo a extremo
-
-La suite usa Playwright Test con Google Chrome instalado, Node.js 22 o posterior, npm y Python 3.10 o posterior para el conversor. El entorno de referencia usa Node 24. Los perfiles de prueba son temporales.
-
-```sh
-npm install
-npm run test:e2e
-npm run test:report
-```
-
-Para repetir, por ejemplo, los escenarios de historial, ejecuta `npm run test:e2e -- --grep HU-22`. Si el ejecutable de Python tiene otro nombre, configúralo con la variable `PYTHON`.
-
-Los fallos conservan una captura y una traza en `test-results/`. El informe HTML se guarda en `playwright-report/`. La suite completa devuelve un código distinto de cero si hay un criterio incumplido, incluidas funciones pendientes. Consulta la [validación por historia](docs/Validacion-E2E.md).
+Los 176 escenarios están escritos como Dado, Cuando y Entonces. Están pendientes de automatización y ejecución. El [prototipo y sus pruebas](https://github.com/BrayanRGarciaM2/AITrainer/tree/reference/prototype) se conservan en la rama de referencia. Las historias se validarán sobre la nueva implementación.

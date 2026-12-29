@@ -1,0 +1,85 @@
+# HU-08 · Seguir la guía de ejercicios
+
+[Índice de historias](../../Historias.md) · [Requisitos](../../Requisitos.md) · [Incidencia #8](https://github.com/BrayanRGarciaM2/AITrainer/issues/8)
+
+## Historia de usuario
+
+**Como** persona que entrena, **quiero** recorrer los ejercicios y ver las series pendientes **para** saber dónde voy dentro de la sesión.
+
+**Condición previa.** Hay una sesión con ejercicios ordenados y series previstas.
+
+**Resultado esperado.** Mostrar ejercicio elegido y progreso actualizado.
+
+**Ruta alternativa.** Fin del recorrido. Ofrecer revisión sin guardar automáticamente.
+
+**Alcance.** Ejercicios y tiempos · CU-08 · RF-08 · RN-02, RN-07
+
+**Historias relacionadas.** [HU-02](https://github.com/BrayanRGarciaM2/AITrainer/issues/2) · [HU-09](https://github.com/BrayanRGarciaM2/AITrainer/issues/9) · [HU-10](https://github.com/BrayanRGarciaM2/AITrainer/issues/10) · [HU-11](https://github.com/BrayanRGarciaM2/AITrainer/issues/11) · [HU-16](https://github.com/BrayanRGarciaM2/AITrainer/issues/16)
+
+## Escenarios E2E
+
+Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
+
+### Criterios de aceptación funcionales
+
+- [ ] **F01** · Ubicar el ejercicio en la rutina (RF-08).  
+  **Dado** · Una sesión con cuatro ejercicios.  
+  **Cuando** · Avanzo al segundo.  
+  **Entonces** · Veo su nombre, posición 2 de 4, objetivos y series previstas.  
+  Escenario `E2E-08-F01`
+
+- [ ] **F02** · Navegar conservando los resultados (RF-08).  
+  **Dado** · Registro una de doce series previstas.  
+  **Cuando** · Avanzo, salto al cuarto ejercicio y vuelvo al primero.  
+  **Entonces** · Veo la serie registrada y el avance sigue en 1 de 12.  
+  Escenario `E2E-08-F02`
+
+- [ ] **F03** · Distinguir lados y omisiones (RF-08).  
+  **Dado** · Un ejercicio prevé dos series por lado.  
+  **Cuando** · Completo un lado y omito el otro del primer par.  
+  **Entonces** · Veo dos series por lado, cuatro registros previstos y solo uno realizado.  
+  Escenario `E2E-08-F03`
+
+- [ ] **F04** · Permitir consultas durante la sesión (RF-08).  
+  **Dado** · Hay una serie con nota.  
+  **Cuando** · Consulto la técnica, paso al resumen y regreso.  
+  **Entonces** · La nota y el ejercicio activo se conservan sin guardar la sesión.  
+  Escenario `E2E-08-F04`
+
+### Criterios de aceptación no funcionales
+
+- [ ] **N01** · Permitir navegación táctil y de escritorio (RNF-03).  
+  **Dado** · La misma rutina está disponible en móvil y escritorio.  
+  **Cuando** · Recorro los ejercicios con toque y con ratón.  
+  **Entonces** · Puedo acceder a cada ejercicio y a su progreso sin depender de pasar el puntero.  
+  Escenario `E2E-08-N01`
+
+- [ ] **N02** · Identificar el ejercicio actual con teclado (RNF-04).  
+  **Dado** · La lista contiene varios ejercicios.  
+  **Cuando** · Selecciono otro con el teclado.  
+  **Entonces** · El foco es visible y se identifica el elemento activo también sin color.  
+  Escenario `E2E-08-N02`
+
+## Diseño lógico propuesto
+
+**Entrenamiento.** Calcular avance sin duplicar registros. Mostrar ejercicio elegido y progreso actualizado.
+
+[Archivo editable de draw.io con las tres vistas](HU-08.drawio)
+
+### Secuencia
+
+Interacción principal y alternativa. Las flechas discontinuas representan respuestas.
+
+![Secuencia de HU-08 · Seguir la guía de ejercicios](secuencia.svg)
+
+### Componentes
+
+El componente central coordina la operación y utiliza las capacidades indicadas.
+
+![Componentes de HU-08 · Seguir la guía de ejercicios](componentes.svg)
+
+### Paquetes
+
+Las flechas indican dependencias entre grupos lógicos. La organización física queda abierta.
+
+![Paquetes de HU-08 · Seguir la guía de ejercicios](paquetes.svg)

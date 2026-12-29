@@ -1,0 +1,79 @@
+# HU-24 · Descargar una copia completa
+
+[Índice de historias](../../Historias.md) · [Requisitos](../../Requisitos.md) · [Incidencia #24](https://github.com/BrayanRGarciaM2/AITrainer/issues/24)
+
+## Historia de usuario
+
+**Como** persona que entrena, **quiero** descargar una copia completa **para** recuperar mi plan, mi progreso y el entrenamiento en curso en otro navegador.
+
+**Condición previa.** Existen datos locales disponibles y se solicita una copia completa.
+
+**Resultado esperado.** Iniciar la descarga del respaldo completo.
+
+**Ruta alternativa.** No se puede generar la copia. Avisar sin retirar los registros locales.
+
+**Alcance.** Historial y archivos · CU-24 · RF-22, RF-27 · RN-01, RN-08, RN-13, RN-14, RN-15
+
+**Historias relacionadas.** [HU-04](https://github.com/BrayanRGarciaM2/AITrainer/issues/4) · [HU-17](https://github.com/BrayanRGarciaM2/AITrainer/issues/17) · [HU-19](https://github.com/BrayanRGarciaM2/AITrainer/issues/19) · [HU-21](https://github.com/BrayanRGarciaM2/AITrainer/issues/21) · [HU-25](https://github.com/BrayanRGarciaM2/AITrainer/issues/25) · [HU-29](https://github.com/BrayanRGarciaM2/AITrainer/issues/29)
+
+## Escenarios E2E
+
+Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
+
+### Criterios de aceptación funcionales
+
+- [ ] **F01** · Incluir los datos necesarios para reconstruir la sesión (RF-22, RF-27).  
+  **Dado** · Hay plan con músculos por ejercicio, catálogo de calentamiento, referencias, sesiones, una parcial, revisiones, caminata y borrador reiniciado.  
+  **Cuando** · Descargo la copia completa.  
+  **Entonces** · Contiene la versión del plan, asociaciones musculares, catálogo, guía generada en curso, todos los registros, decisiones, frecuencia de revisión, borrador e inicio efectivo.  
+  Escenario `E2E-24-F01`
+
+- [ ] **F02** · Restaurar la continuidad en otro entorno (RF-22).  
+  **Dado** · Tengo una copia con una parcial que avanza y un borrador.  
+  **Cuando** · La recupero en un dispositivo vacío.  
+  **Entonces** · Veo la rutina recalculada, puedo continuar la misma sesión y se conservan sus guías y tiempos.  
+  Escenario `E2E-24-F02`
+
+- [ ] **F03** · Mantener el origen de los registros (RF-22, RF-27).  
+  **Dado** · El plan contiene resúmenes previos y sesiones locales.  
+  **Cuando** · Consulto la copia restaurada.  
+  **Entonces** · Las referencias siguen separadas y no se exportan como entrenamientos nuevos.  
+  Escenario `E2E-24-F03`
+
+### Criterios de aceptación no funcionales
+
+- [ ] **N01** · Respaldar sin conexión (RNF-02).  
+  **Dado** · Los datos están en el dispositivo.  
+  **Cuando** · Desactivo la red y solicito la copia.  
+  **Entonces** · Obtengo un archivo JSON que puedo recuperar sin conectarme.  
+  Escenario `E2E-24-N01`
+
+- [ ] **N02** · Explicar el alcance de la descarga (RNF-10).  
+  **Dado** · El navegador acepta iniciar la descarga.  
+  **Cuando** · Leo la confirmación.  
+  **Entonces** · No se afirma que se haya escrito en una carpeta concreta ni que los datos estén en Sheets.  
+  Escenario `E2E-24-N02`
+
+## Diseño lógico propuesto
+
+**Respaldo.** Construir una copia coherente con identidad y versión. Iniciar la descarga del respaldo completo.
+
+[Archivo editable de draw.io con las tres vistas](HU-24.drawio)
+
+### Secuencia
+
+Interacción principal y alternativa. Las flechas discontinuas representan respuestas.
+
+![Secuencia de HU-24 · Descargar una copia completa](secuencia.svg)
+
+### Componentes
+
+El componente central coordina la operación y utiliza las capacidades indicadas.
+
+![Componentes de HU-24 · Descargar una copia completa](componentes.svg)
+
+### Paquetes
+
+Las flechas indican dependencias entre grupos lógicos. La organización física queda abierta.
+
+![Paquetes de HU-24 · Descargar una copia completa](paquetes.svg)

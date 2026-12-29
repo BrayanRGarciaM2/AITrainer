@@ -1,0 +1,85 @@
+# HU-23 · Exportar entrenamientos
+
+[Índice de historias](../../Historias.md) · [Requisitos](../../Requisitos.md) · [Incidencia #23](https://github.com/BrayanRGarciaM2/AITrainer/issues/23)
+
+## Historia de usuario
+
+**Como** persona que entrena, **quiero** exportar sesiones individuales o el historial local **para** trasladar resultados a otra herramienta sin duplicarlos.
+
+**Condición previa.** Se ha abierto la opción de exportar sesiones locales.
+
+**Resultado esperado.** Ofrecer archivo individual o de historial.
+
+**Ruta alternativa.** No hay sesiones locales. Indicar que no hay resultados que exportar.
+
+**Alcance.** Historial y archivos · CU-23 · RF-20, RF-27 · RN-08, RN-09, RN-14
+
+**Historias relacionadas.** [HU-22](https://github.com/BrayanRGarciaM2/AITrainer/issues/22) · [HU-24](https://github.com/BrayanRGarciaM2/AITrainer/issues/24) · [HU-25](https://github.com/BrayanRGarciaM2/AITrainer/issues/25)
+
+## Escenarios E2E
+
+Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
+
+### Criterios de aceptación funcionales
+
+- [ ] **F01** · Mantener el identificador al exportar (RF-20).  
+  **Dado** · Elijo una sesión guardada con nota y RIR.  
+  **Cuando** · La descargo dos veces en JSON.  
+  **Entonces** · Ambos archivos contienen el mismo identificador y los mismos resultados que el detalle.  
+  Escenario `E2E-23-F01`
+
+- [ ] **F02** · Limitar el historial exportado (RF-20, RF-27).  
+  **Dado** · Existen dos sesiones locales, un borrador y cinco resúmenes externos.  
+  **Cuando** · Exporto el historial.  
+  **Entonces** · El archivo conserva solo las dos sesiones y las decisiones parciales correspondientes.  
+  Escenario `E2E-23-F02`
+
+- [ ] **F03** · Preparar el traslado opcional a tabla (RF-27).  
+  **Dado** · Un archivo contiene dos series medidas, omisiones, revisiones y descansos.  
+  **Cuando** · Solicito la conversión opcional a CSV.  
+  **Entonces** · El resultado tiene dos filas de datos con las unidades originales y ninguna fila inventada.  
+  Escenario `E2E-23-F03`
+
+- [ ] **F04** · Evitar una exportación vacía engañosa (RF-20).  
+  **Dado** · Solo hay referencias importadas.  
+  **Cuando** · Consulto la exportación de sesiones locales.  
+  **Entonces** · Se indica que no hay sesiones nuevas para trasladar.  
+  Escenario `E2E-23-F04`
+
+### Criterios de aceptación no funcionales
+
+- [ ] **N01** · Distinguir descarga de importación externa (RNF-10).  
+  **Dado** · Inicio una descarga desde el historial.  
+  **Cuando** · Reviso su estado.  
+  **Entonces** · El mensaje se limita a la descarga y no da por actualizada ninguna hoja externa.  
+  Escenario `E2E-23-N01`
+
+- [ ] **N02** · Exportar bajo control del usuario (RNF-06).  
+  **Dado** · Conservo una sesión local y observo el tráfico de red.  
+  **Cuando** · Descargo la sesión sin abrir servicios externos.  
+  **Entonces** · No se envían resultados ni notas y el archivo queda bajo control del usuario.  
+  Escenario `E2E-23-N02`
+
+## Diseño lógico propuesto
+
+**Intercambio.** Filtrar referencias y conservar identidades. Ofrecer archivo individual o de historial.
+
+[Archivo editable de draw.io con las tres vistas](HU-23.drawio)
+
+### Secuencia
+
+Interacción principal y alternativa. Las flechas discontinuas representan respuestas.
+
+![Secuencia de HU-23 · Exportar entrenamientos](secuencia.svg)
+
+### Componentes
+
+El componente central coordina la operación y utiliza las capacidades indicadas.
+
+![Componentes de HU-23 · Exportar entrenamientos](componentes.svg)
+
+### Paquetes
+
+Las flechas indican dependencias entre grupos lógicos. La organización física queda abierta.
+
+![Paquetes de HU-23 · Exportar entrenamientos](paquetes.svg)
