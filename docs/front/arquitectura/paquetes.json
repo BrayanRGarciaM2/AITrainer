@@ -1,0 +1,1022 @@
+{
+  "version": 1,
+  "alcance": "Frontend",
+  "plataforma": "Por definir. El modelo lógico se aplica a móvil, web o ambas.",
+  "fuente": "componentes.json",
+  "paquetes": {
+    "P01": {
+      "nombre": "Presentación",
+      "responsabilidad": "Presenta la información del entrenamiento, recoge las acciones de la persona y comunica el resultado.",
+      "criterioDePertenencia": "Agrupa vistas, controles y estados visibles. Delega las decisiones sobre el entrenamiento en Aplicación.",
+      "componentes": [
+        "C01"
+      ],
+      "dependeDe": [
+        "P02"
+      ]
+    },
+    "P02": {
+      "nombre": "Aplicación",
+      "responsabilidad": "Coordina las acciones de cada historia, solicita decisiones al dominio y gestiona los recursos locales necesarios.",
+      "criterioDePertenencia": "Agrupa los componentes que ordenan las colaboraciones de un caso de uso y devuelven su resultado a Presentación.",
+      "componentes": [
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07"
+      ],
+      "dependeDe": [
+        "P03",
+        "P04"
+      ]
+    },
+    "P03": {
+      "nombre": "Dominio",
+      "responsabilidad": "Determina las reglas del ciclo, las sesiones, el tiempo, el progreso, el intercambio de datos y la preparación muscular.",
+      "criterioDePertenencia": "Agrupa las decisiones que pueden calcularse con los datos recibidos, independientemente de la interfaz, el almacenamiento o los permisos del dispositivo.",
+      "componentes": [
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13"
+      ],
+      "dependeDe": []
+    },
+    "P04": {
+      "nombre": "Recursos locales",
+      "responsabilidad": "Proporciona almacenamiento, acceso a archivos, capacidades del dispositivo y datos del atlas corporal.",
+      "criterioDePertenencia": "Agrupa los recursos que el cliente consulta o modifica de forma local. Aísla las diferencias de acceso y permisos de cada plataforma.",
+      "componentes": [
+        "C14",
+        "C15",
+        "C16",
+        "C17"
+      ],
+      "dependeDe": []
+    }
+  },
+  "dependencias": [
+    {
+      "origen": "P01",
+      "destino": "P02",
+      "motivo": "La interfaz solicita una operación al coordinador de la historia y presenta el resultado.",
+      "pares": [
+        {
+          "origen": "C01",
+          "destino": "C02",
+          "historias": [
+            "HU-01",
+            "HU-03",
+            "HU-28"
+          ]
+        },
+        {
+          "origen": "C01",
+          "destino": "C03",
+          "historias": [
+            "HU-02",
+            "HU-04",
+            "HU-05",
+            "HU-08",
+            "HU-09",
+            "HU-10",
+            "HU-11",
+            "HU-15",
+            "HU-16",
+            "HU-17",
+            "HU-22"
+          ]
+        },
+        {
+          "origen": "C01",
+          "destino": "C04",
+          "historias": [
+            "HU-06",
+            "HU-07",
+            "HU-12",
+            "HU-13",
+            "HU-14"
+          ]
+        },
+        {
+          "origen": "C01",
+          "destino": "C05",
+          "historias": [
+            "HU-18",
+            "HU-19",
+            "HU-20",
+            "HU-21"
+          ]
+        },
+        {
+          "origen": "C01",
+          "destino": "C06",
+          "historias": [
+            "HU-23",
+            "HU-24",
+            "HU-25",
+            "HU-26",
+            "HU-27"
+          ]
+        },
+        {
+          "origen": "C01",
+          "destino": "C07",
+          "historias": [
+            "HU-29",
+            "HU-30"
+          ]
+        }
+      ]
+    },
+    {
+      "origen": "P02",
+      "destino": "P03",
+      "motivo": "Los coordinadores solicitan al dominio que valide datos, haga cálculos o aplique las reglas del entrenamiento.",
+      "pares": [
+        {
+          "origen": "C02",
+          "destino": "C08",
+          "historias": [
+            "HU-01",
+            "HU-03"
+          ]
+        },
+        {
+          "origen": "C02",
+          "destino": "C12",
+          "historias": [
+            "HU-28"
+          ]
+        },
+        {
+          "origen": "C03",
+          "destino": "C08",
+          "historias": [
+            "HU-15",
+            "HU-17"
+          ]
+        },
+        {
+          "origen": "C03",
+          "destino": "C09",
+          "historias": [
+            "HU-02",
+            "HU-08",
+            "HU-10",
+            "HU-11",
+            "HU-15",
+            "HU-16",
+            "HU-22"
+          ]
+        },
+        {
+          "origen": "C03",
+          "destino": "C10",
+          "historias": [
+            "HU-04",
+            "HU-10"
+          ]
+        },
+        {
+          "origen": "C03",
+          "destino": "C12",
+          "historias": [
+            "HU-09"
+          ]
+        },
+        {
+          "origen": "C04",
+          "destino": "C10",
+          "historias": [
+            "HU-06",
+            "HU-12",
+            "HU-13",
+            "HU-14"
+          ]
+        },
+        {
+          "origen": "C05",
+          "destino": "C11",
+          "historias": [
+            "HU-18",
+            "HU-19",
+            "HU-20",
+            "HU-21"
+          ]
+        },
+        {
+          "origen": "C06",
+          "destino": "C08",
+          "historias": [
+            "HU-25"
+          ]
+        },
+        {
+          "origen": "C06",
+          "destino": "C12",
+          "historias": [
+            "HU-23",
+            "HU-24",
+            "HU-25",
+            "HU-26"
+          ]
+        },
+        {
+          "origen": "C07",
+          "destino": "C13",
+          "historias": [
+            "HU-29",
+            "HU-30"
+          ]
+        }
+      ]
+    },
+    {
+      "origen": "P02",
+      "destino": "P04",
+      "motivo": "Los coordinadores utilizan los datos y capacidades locales que necesita cada historia.",
+      "pares": [
+        {
+          "origen": "C02",
+          "destino": "C14",
+          "historias": [
+            "HU-01",
+            "HU-03",
+            "HU-28"
+          ]
+        },
+        {
+          "origen": "C02",
+          "destino": "C16",
+          "historias": [
+            "HU-28"
+          ]
+        },
+        {
+          "origen": "C03",
+          "destino": "C14",
+          "historias": [
+            "HU-02",
+            "HU-04",
+            "HU-05",
+            "HU-08",
+            "HU-09",
+            "HU-10",
+            "HU-11",
+            "HU-15",
+            "HU-16",
+            "HU-17",
+            "HU-22"
+          ]
+        },
+        {
+          "origen": "C03",
+          "destino": "C15",
+          "historias": [
+            "HU-04",
+            "HU-09"
+          ]
+        },
+        {
+          "origen": "C03",
+          "destino": "C16",
+          "historias": [
+            "HU-05"
+          ]
+        },
+        {
+          "origen": "C04",
+          "destino": "C14",
+          "historias": [
+            "HU-06",
+            "HU-07",
+            "HU-12",
+            "HU-13",
+            "HU-14"
+          ]
+        },
+        {
+          "origen": "C04",
+          "destino": "C15",
+          "historias": [
+            "HU-06",
+            "HU-07",
+            "HU-12",
+            "HU-13",
+            "HU-14"
+          ]
+        },
+        {
+          "origen": "C05",
+          "destino": "C14",
+          "historias": [
+            "HU-18",
+            "HU-19",
+            "HU-20",
+            "HU-21"
+          ]
+        },
+        {
+          "origen": "C06",
+          "destino": "C14",
+          "historias": [
+            "HU-23",
+            "HU-24",
+            "HU-25",
+            "HU-26",
+            "HU-27"
+          ]
+        },
+        {
+          "origen": "C06",
+          "destino": "C16",
+          "historias": [
+            "HU-23",
+            "HU-24",
+            "HU-25",
+            "HU-26",
+            "HU-27"
+          ]
+        },
+        {
+          "origen": "C07",
+          "destino": "C14",
+          "historias": [
+            "HU-29",
+            "HU-30"
+          ]
+        },
+        {
+          "origen": "C07",
+          "destino": "C17",
+          "historias": [
+            "HU-30"
+          ]
+        }
+      ]
+    }
+  ],
+  "historias": {
+    "HU-01": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P03"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-02": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P03"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-03": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P03"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-04": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P03"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-05": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-06": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P03"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-07": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-08": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P03"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-09": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P03"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-10": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P03"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-11": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P03"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-12": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P03"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-13": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P03"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-14": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P03"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-15": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P03"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-16": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P03"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-17": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P03"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-18": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P03"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-19": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P03"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-20": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P03"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-21": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P03"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-22": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P03"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-23": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P03"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-24": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P03"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-25": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P03"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-26": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P03"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-27": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-28": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P03"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-29": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P03"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    },
+    "HU-30": {
+      "paquetes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "dependencias": [
+        {
+          "origen": "P01",
+          "destino": "P02"
+        },
+        {
+          "origen": "P02",
+          "destino": "P03"
+        },
+        {
+          "origen": "P02",
+          "destino": "P04"
+        }
+      ]
+    }
+  },
+  "conexionesExternas": [
+    {
+      "origen": "P02",
+      "destino": "BE-EXT",
+      "nombre": "Backend externo",
+      "estado": "futura",
+      "opcional": true,
+      "activa": false,
+      "descripcion": "Reserva conceptual para una posible integración desde Aplicación. Todas las historias actuales funcionan con recursos locales."
+    }
+  ]
+}

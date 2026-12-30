@@ -1,0 +1,97 @@
+# HU-02 · Iniciar una rutina
+
+[Índice de historias](../../Historias.md) · [Requisitos](../../Requisitos.md) · [Incidencia #2](https://github.com/BrayanRGarciaM2/AITrainer/issues/2)
+
+## Historia de usuario
+
+**Como** persona que entrena, **quiero** abrir una rutina con todos sus ejercicios cargados **para** empezar a entrenar sin preparar cada serie a mano.
+
+## Caso de uso CU-02
+
+![Caso de uso de HU-02 · Iniciar una rutina](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-02.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
+**Condición previa.** Existe una rutina elegida y no hay otro borrador activo.
+
+**Resultado esperado.** Guardar copia en el borrador y abrir la sesión.
+
+**Ruta alternativa.** Plantilla incompleta. Explicar el problema sin iniciar la sesión.
+
+**Alcance.** Preparación de la sesión · CU-02 · RF-01, RF-06 · RN-02, RN-07, RN-08
+
+**Historias relacionadas.** [HU-01](https://github.com/BrayanRGarciaM2/AITrainer/issues/1) · [HU-03](https://github.com/BrayanRGarciaM2/AITrainer/issues/3) · [HU-04](https://github.com/BrayanRGarciaM2/AITrainer/issues/4) · [HU-28](https://github.com/BrayanRGarciaM2/AITrainer/issues/28) · [HU-29](https://github.com/BrayanRGarciaM2/AITrainer/issues/29)
+
+## Criterios de aceptación y escenarios E2E
+
+Cada criterio define un escenario pendiente de automatizar. Las variantes se comprueban por separado con datos de prueba.
+
+### Criterios de aceptación funcionales
+
+- [ ] **F01** · Cargar la rutina completa en una sola acción (RF-01).  
+  **Dado** · Superior A con cuatro ejercicios y doce registros previstos.  
+  **Cuando** · Inicio la rutina.  
+  **Entonces** · Veo cuatro ejercicios en orden y doce registros con objetivos, cargas, unidades y descansos del plan.  
+  Escenario `E2E-02-F01`
+
+- [ ] **F02** · Distinguir plantilla y entrenamiento (RF-06).  
+  **Dado** · Una sesión terminada de Superior A.  
+  **Cuando** · Inicio y guardo otra Superior A con idénticos resultados.  
+  **Entonces** · Las dos tienen identificadores diferentes y conservan la referencia a la misma plantilla.  
+  Escenario `E2E-02-F02`
+
+- [ ] **F03** · Fijar el plan de la sesión (RF-06).  
+  **Dado** · Un borrador creado con la versión A.  
+  **Cuando** · Actualizo el plan a B y retomo.  
+  **Entonces** · El borrador conserva los ejercicios, la técnica y las referencias de A.  
+  Escenario `E2E-02-F03`
+
+- [ ] **F04** · Rechazar una rutina incompleta (RF-01).  
+  **Dado** · Un plan con una rutina sin ejercicios.  
+  **Cuando** · Intento usarla.  
+  **Entonces** · Se explica qué falta y no aparece un borrador vacío.  
+  Escenario `E2E-02-F04`
+
+### Criterios de aceptación no funcionales
+
+- [ ] **N01** · Iniciar sin instalar herramientas de desarrollo (RNF-01).  
+  **Dado** · La aplicación y el plan están disponibles en un dispositivo compatible.  
+  **Cuando** · Inicio la primera sesión sin instalar paquetes ni iniciar sesión en servicios externos.  
+  **Entonces** · Puedo recorrer la rutina completa.  
+  Escenario `E2E-02-N01`
+
+- [ ] **N02** · Advertir de un borrador sin guardar (RNF-05).  
+  **Dado** · El dispositivo no tiene espacio disponible.  
+  **Cuando** · Inicio la rutina.  
+  **Entonces** · Se indica el fallo y al volver al inicio no se anuncia una copia persistida inexistente.  
+  Escenario `E2E-02-N02`
+
+## Diseño lógico del frontend
+
+[Catálogo de componentes](../../arquitectura/README.md) · [Definición JSON](../../arquitectura/componentes.json)
+
+**Coordinación.** C03 · Gestión de sesiones.
+
+**Componentes participantes.** C01 · Interfaz de usuario, C09 · Reglas de sesión, C14 · Almacén local.
+
+[Vista general del frontend](../../README.md) · [Catálogo de paquetes](../../arquitectura/paquetes.json)
+
+### Componentes
+
+Las flechas apuntan a las dependencias de cada componente.
+
+![Componentes de HU-02 · Iniciar una rutina](componentes.svg)
+
+### Secuencia
+
+Las líneas de vida usan los mismos identificadores del catálogo. El flujo se lee de arriba abajo.
+
+![Secuencia de HU-02 · Iniciar una rutina](secuencia.svg)
+
+### Paquetes
+
+Los paquetes agrupan los componentes por responsabilidad.
+
+![Paquetes de HU-02 · Iniciar una rutina](paquetes.svg)

@@ -13,4 +13,5 @@ respaldos/
 node_modules/
 test-results/
 playwright-report/
-!docs/arquitectura/componentes.json
+!docs/front/arquitectura/componentes.json
+!docs/front/arquitectura/paquetes.json
