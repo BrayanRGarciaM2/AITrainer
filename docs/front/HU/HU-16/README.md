@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** revisar el resumen y la fecha antes de guardar **para** corregir cualquier error a tiempo.
 
+## Interfaz móvil y web
+
+**Revisar resultados y fecha** desde [HU-08 · Guía del ejercicio](../../HU/HU-08/README.md).
+
+| [Móvil · 1 toque](mobile.png) | [Web · 1 clic](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-16 en móvil. Revisar el resumen y la fecha">](mobile.png) | [<img src="web.png" width="620" alt="HU-16 en web. Revisar el resumen y la fecha">](web.png) |
+
+**Recorrido** · Revisar sesión
+
+**Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+El resumen agrupa cantidades y fecha. Volver al ejercicio permite corregir antes de guardar.
+
 ## Caso de uso CU-16
 
 ![Use case · HU-16 · Review the summary and date](caso-de-uso.svg)

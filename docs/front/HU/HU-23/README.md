@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** exportar sesiones individuales o el historial local **para** trasladar resultados a otra herramienta sin duplicarlos.
 
+## Interfaz móvil y web
+
+**Exportar la sesión seleccionada** desde [HU-22 · Historial](../../HU/HU-22/README.md).
+
+| [Móvil · 2 toques](mobile.png) | [Web · 2 clics](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-23 en móvil. Exportar entrenamientos">](mobile.png) | [<img src="web.png" width="620" alt="HU-23 en web. Exportar entrenamientos">](web.png) |
+
+**Recorrido** · Exportar entrenamientos → Descargar JSON
+
+**Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+Se distingue la sesión del historial completo. La descarga de ejemplo no confirma una transferencia a Sheets.
+
 ## Caso de uso CU-23
 
 ![Use case · HU-23 · Export workouts](caso-de-uso.svg)

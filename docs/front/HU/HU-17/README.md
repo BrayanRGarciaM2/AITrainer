@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** decidir si una sesión parcial cuenta en el ciclo **para** conservar lo realizado y elegir si repito la rutina o avanzo.
 
+## Interfaz móvil y web
+
+**Guardar una sesión parcial sin avanzar** desde [HU-16 · Resumen y fecha](../../HU/HU-16/README.md).
+
+| [Móvil · 3 toques](mobile.png) | [Web · 3 clics](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-17 en móvil. Decidir si una sesión parcial cuenta">](mobile.png) | [<img src="web.png" width="620" alt="HU-17 en web. Decidir si una sesión parcial cuenta">](web.png) |
+
+**Recorrido** · Revisar sesión parcial → Repetir esta rutina → Guardar mi decisión
+
+**Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+Ninguna decisión viene preseleccionada. Ambas opciones explican la próxima rutina antes de confirmar.
+
 ## Caso de uso CU-17
 
 ![Use case · HU-17 · Decide if a partial workout counts](caso-de-uso.svg)

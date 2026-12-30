@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** controlar el sonido y la pantalla encendida **para** seguir los avisos sin desbloquear continuamente el dispositivo.
 
+## Interfaz móvil y web
+
+**Silenciar el aviso** desde [HU-01 · Tu entrenamiento](../../HU/HU-01/README.md).
+
+| [Móvil · 3 toques](mobile.png) | [Web · 3 clics](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-07 en móvil. Ajustar el sonido y la pantalla">](mobile.png) | [<img src="web.png" width="620" alt="HU-07 en web. Ajustar el sonido y la pantalla">](web.png) |
+
+**Recorrido** · Sonido y pantalla → Aviso sonoro → Guardar preferencias
+
+**Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+Un interruptor con estado anunciado acompaña a cada preferencia. El sonido es opcional.
+
 ## Caso de uso CU-07
 
 ![Use case · HU-07 · Adjust sound and display](caso-de-uso.svg)

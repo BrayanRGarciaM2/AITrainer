@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** registrar una caminata o un día de descanso **para** llevar el control de otras actividades sin avanzar en la rutina de fuerza.
 
+## Interfaz móvil y web
+
+**Registrar un día de descanso** desde [HU-20 · Tu progreso](../../HU/HU-20/README.md).
+
+| [Móvil · 3 toques](mobile.png) | [Web · 3 clics](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-21 en móvil. Registrar un descanso o caminata">](mobile.png) | [<img src="web.png" width="620" alt="HU-21 en web. Registrar un descanso o caminata">](web.png) |
+
+**Recorrido** · Descanso o caminata → Descanso → Guardar actividad
+
+**Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+Se oculta la duración cuando no corresponde. La actividad se diferencia del ciclo de fuerza.
+
 ## Caso de uso CU-21
 
 ![Use case · HU-21 · Log a rest day or walk](caso-de-uso.svg)

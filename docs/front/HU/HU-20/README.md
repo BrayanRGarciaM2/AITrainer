@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** comparar medidas y series equivalentes **para** interpretar los cambios con el contexto de cada carga.
 
+## Interfaz móvil y web
+
+**Comparar las últimas revisiones** desde [HU-01 · Tu entrenamiento](../../HU/HU-01/README.md).
+
+| [Móvil · 1 toque](mobile.png) | [Web · 1 clic](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-20 en móvil. Comparar medidas y series">](mobile.png) | [<img src="web.png" width="620" alt="HU-20 en web. Comparar medidas y series">](web.png) |
+
+**Recorrido** · Progreso
+
+**Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+Las fechas encabezan columnas alineadas y los valores conservan unidades. No se concluye que una carga mayor sea una mejora.
+
 ## Caso de uso CU-20
 
 ![Use case · HU-20 · Compare measurements and sets](caso-de-uso.svg)

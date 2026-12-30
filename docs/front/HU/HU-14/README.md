@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** reiniciar el reloj al comenzar a entrenar **para** excluir la preparación previa sin borrar las series ni alterar los descansos.
 
+## Interfaz móvil y web
+
+**Reiniciar el total de sesión** desde [HU-13 · Tiempo de sesión](../../HU/HU-13/README.md).
+
+| [Móvil · 2 toques](mobile.png) | [Web · 2 clics](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-14 en móvil. Reiniciar el reloj de la sesión">](mobile.png) | [<img src="web.png" width="620" alt="HU-14 en web. Reiniciar el reloj de la sesión">](web.png) |
+
+**Recorrido** · Reiniciar tiempo → Reiniciar tiempo
+
+**Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+El valor anterior y el nuevo se comparan antes de confirmar. La alternativa conserva el tiempo actual.
+
 ## Caso de uso CU-14
 
 ![Use case · HU-14 · Reset the session clock](caso-de-uso.svg)

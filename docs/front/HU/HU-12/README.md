@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** controlar el descanso entre series **para** ajustar la cuenta atrás y consultar después el tiempo medido.
 
+## Interfaz móvil y web
+
+**Añadir 15 segundos al descanso activo** desde [HU-12 · Descanso entre series](../../HU/HU-12/README.md).
+
+| [Móvil · 1 toque](mobile.png) | [Web · 1 clic](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-12 en móvil. Controlar el descanso entre series">](mobile.png) | [<img src="web.png" width="620" alt="HU-12 en web. Controlar el descanso entre series">](web.png) |
+
+**Recorrido** · +15 s
+
+**Profundidad** · 0 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+La cuenta sigue visible. Pausar, ampliar y terminar usan etiquetas de texto además de iconos.
+
 ## Caso de uso CU-12
 
 ![Use case · HU-12 · Manage rest between sets](caso-de-uso.svg)

@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** descargar una copia completa **para** recuperar mi plan, mi progreso y el entrenamiento en curso en otro entorno.
 
+## Interfaz móvil y web
+
+**Solicitar una copia completa** desde [HU-27 · Datos y respaldos](../../HU/HU-27/README.md).
+
+| [Móvil · 2 toques](mobile.png) | [Web · 2 clics](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-24 en móvil. Descargar una copia completa">](mobile.png) | [<img src="web.png" width="620" alt="HU-24 en web. Descargar una copia completa">](web.png) |
+
+**Recorrido** · Copia completa → Descargar copia
+
+**Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+El contenido y el carácter privado del archivo se explican antes de la descarga.
+
 ## Caso de uso CU-24
 
 ![Use case · HU-24 · Download a full backup](caso-de-uso.svg)

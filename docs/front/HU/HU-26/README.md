@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** elegir una carpeta de respaldo **para** guardar mis cambios fuera del almacenamiento privado de la aplicación mientras uso la aplicación.
 
+## Interfaz móvil y web
+
+**Autorizar una carpeta de ejemplo** desde [HU-27 · Datos y respaldos](../../HU/HU-27/README.md).
+
+| [Móvil · 3 toques](mobile.png) | [Web · 3 clics](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-26 en móvil. Guardar en una carpeta autorizada">](mobile.png) | [<img src="web.png" width="620" alt="HU-26 en web. Guardar en una carpeta autorizada">](web.png) |
+
+**Recorrido** · Carpeta de respaldo → Elegir carpeta → Autorizar carpeta
+
+**Profundidad** · 2 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+El segundo nivel corresponde al permiso simulado. Se mantiene disponible el respaldo manual.
+
 ## Caso de uso CU-26
 
 ![Use case · HU-26 · Save to an authorized folder](caso-de-uso.svg)

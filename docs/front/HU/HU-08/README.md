@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** recorrer los ejercicios y ver las series pendientes **para** saber dónde voy dentro de la sesión.
 
+## Interfaz móvil y web
+
+**Abrir el ejercicio de la sesión** desde [HU-01 · Tu entrenamiento](../../HU/HU-01/README.md).
+
+| [Móvil · 1 toque](mobile.png) | [Web · 1 clic](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-08 en móvil. Seguir la guía de ejercicios">](mobile.png) | [<img src="web.png" width="620" alt="HU-08 en web. Seguir la guía de ejercicios">](web.png) |
+
+**Recorrido** · Sesión
+
+**Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+Se presenta primero la serie actual y luego los accesos a técnica y músculos. El avance se indica también con cifras.
+
 ## Caso de uso CU-08
 
 ![Use case · HU-08 · Follow the exercise guide](caso-de-uso.svg)

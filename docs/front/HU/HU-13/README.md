@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** ver cuánto tiempo llevo entrenando **para** organizar la sesión alrededor de una hora.
 
+## Interfaz móvil y web
+
+**Consultar el tiempo total** desde [HU-08 · Guía del ejercicio](../../HU/HU-08/README.md).
+
+| [Móvil · 1 toque](mobile.png) | [Web · 1 clic](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-13 en móvil. Consultar el tiempo total">](mobile.png) | [<img src="web.png" width="620" alt="HU-13 en web. Consultar el tiempo total">](web.png) |
+
+**Recorrido** · Tiempo de sesión
+
+**Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+El reloj total se diferencia de la cuenta de descanso. El aviso no debe interrumpir el registro.
+
 ## Caso de uso CU-13
 
 ![Use case · HU-13 · Check total workout time](caso-de-uso.svg)

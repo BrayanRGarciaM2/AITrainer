@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** consultar sesiones anteriores y sus descansos **para** revisar qué hice y qué sesiones contaron para el ciclo.
 
+## Interfaz móvil y web
+
+**Abrir el detalle de una sesión** desde [HU-01 · Tu entrenamiento](../../HU/HU-01/README.md).
+
+| [Móvil · 2 toques](mobile.png) | [Web · 2 clics](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-22 en móvil. Consultar el historial">](mobile.png) | [<img src="web.png" width="620" alt="HU-22 en web. Consultar el historial">](web.png) |
+
+**Recorrido** · Historial → Inferior B
+
+**Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+Cada registro muestra fecha, origen y estado. El detalle en modo de lectura protege los datos guardados.
+
 ## Caso de uso CU-22
 
 ![Use case · HU-22 · View workout history](caso-de-uso.svg)

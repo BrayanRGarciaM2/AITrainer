@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** elegir cada cuántas sesiones revisar mi progreso **para** recibir recordatorios basados en los entrenamientos que cuentan.
 
+## Interfaz móvil y web
+
+**Programar revisión cada cuatro sesiones** desde [HU-20 · Tu progreso](../../HU/HU-20/README.md).
+
+| [Móvil · 3 toques](mobile.png) | [Web · 3 clics](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-18 en móvil. Programar revisiones de progreso">](mobile.png) | [<img src="web.png" width="620" alt="HU-18 en web. Programar revisiones de progreso">](web.png) |
+
+**Recorrido** · Programar revisiones → 4 sesiones → Guardar frecuencia
+
+**Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+Los intervalos usan sesiones como unidad. El selector anuncia la opción elegida.
+
 ## Caso de uso CU-18
 
 ![Use case · HU-18 · Schedule progress check-ins](caso-de-uso.svg)

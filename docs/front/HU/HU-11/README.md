@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** corregir u omitir una serie del borrador **para** distinguir lo realizado de lo que dejé pendiente.
 
+## Interfaz móvil y web
+
+**Marcar una serie como omitida** desde [HU-08 · Guía del ejercicio](../../HU/HU-08/README.md).
+
+| [Móvil · 2 toques](mobile.png) | [Web · 2 clics](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-11 en móvil. Editar u omitir una serie">](mobile.png) | [<img src="web.png" width="620" alt="HU-11 en web. Editar u omitir una serie">](web.png) |
+
+**Recorrido** · Editar u omitir → Omitir esta serie
+
+**Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+Omitir y corregir son acciones distintas. Una omisión se identifica como tal y nunca se representa como cero.
+
 ## Caso de uso CU-11
 
 ![Use case · HU-11 · Edit or skip a set](caso-de-uso.svg)

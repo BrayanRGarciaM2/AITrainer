@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** saber qué rutina sigue y por qué **para** retomar el ciclo aunque hayan pasado varios días.
 
+## Interfaz móvil y web
+
+**Leer la próxima rutina** desde [HU-01 · Tu entrenamiento](../../HU/HU-01/README.md).
+
+| [Móvil · 0 toques](mobile.png) | [Web · 0 clics](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-01 en móvil. Consultar la próxima rutina">](mobile.png) | [<img src="web.png" width="620" alt="HU-01 en web. Consultar la próxima rutina">](web.png) |
+
+**Recorrido** · Leer la recomendación
+
+**Profundidad** · 0 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+La recomendación y su motivo están visibles sin abrir un menú. El orden del ciclo también se expresa con texto.
+
 ## Caso de uso CU-01
 
 ![Use case · HU-01 · View the next routine](caso-de-uso.svg)

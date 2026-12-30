@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** guardar un entrenamiento completo o parcial **para** conservar los resultados y dar continuidad al ciclo.
 
+## Interfaz móvil y web
+
+**Guardar una sesión completa revisada** desde [HU-16 · Resumen y fecha](../../HU/HU-16/README.md).
+
+| [Móvil · 2 toques](mobile.png) | [Web · 2 clics](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-15 en móvil. Guardar el entrenamiento">](mobile.png) | [<img src="web.png" width="620" alt="HU-15 en web. Guardar el entrenamiento">](web.png) |
+
+**Recorrido** · Confirmar resumen → Guardar entrenamiento
+
+**Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+Se anticipa la siguiente rutina y se distingue la confirmación de la acción de guardar.
+
 ## Caso de uso CU-15
 
 ![Use case · HU-15 · Save a workout](caso-de-uso.svg)

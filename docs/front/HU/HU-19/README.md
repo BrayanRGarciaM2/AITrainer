@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** registrar medidas y sensaciones desde el punto de partida **para** tener una referencia para revisiones futuras.
 
+## Interfaz móvil y web
+
+**Registrar una revisión con energía** desde [HU-20 · Tu progreso](../../HU/HU-20/README.md).
+
+| [Móvil · 3 toques](mobile.png) | [Web · 3 clics](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-19 en móvil. Registrar una revisión de progreso">](mobile.png) | [<img src="web.png" width="620" alt="HU-19 en web. Registrar una revisión de progreso">](web.png) |
+
+**Recorrido** · Registrar revisión → 4 → Guardar revisión
+
+**Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+Se puede registrar solo un dato. Los extremos de la escala tienen una explicación textual.
+
 ## Caso de uso CU-19
 
 ![Use case · HU-19 · Record a progress check-in](caso-de-uso.svg)

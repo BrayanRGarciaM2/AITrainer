@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** comprobar dónde se ha guardado cada copia **para** detectar fallos antes de cerrar la aplicación.
 
+## Interfaz móvil y web
+
+**Comprobar el estado del guardado** desde [HU-01 · Tu entrenamiento](../../HU/HU-01/README.md).
+
+| [Móvil · 1 toque](mobile.png) | [Web · 1 clic](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-27 en móvil. Comprobar el estado del guardado">](mobile.png) | [<img src="web.png" width="620" alt="HU-27 en web. Comprobar el estado del guardado">](web.png) |
+
+**Recorrido** · Datos
+
+**Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+Cada destino tiene un estado textual independiente. El fallo de una vista permite reintentar sin repetir el guardado local.
+
 ## Caso de uso CU-27
 
 ![Use case · HU-27 · Check save status](caso-de-uso.svg)

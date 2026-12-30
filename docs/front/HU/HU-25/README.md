@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** combinar un respaldo con los datos actuales **para** recuperar información sin sobrescribir ni duplicar sesiones.
 
+## Interfaz móvil y web
+
+**Combinar un archivo de ejemplo ya seleccionado** desde [HU-27 · Datos y respaldos](../../HU/HU-27/README.md).
+
+| [Móvil · 2 toques](mobile.png) | [Web · 2 clics](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-25 en móvil. Importar y combinar datos">](mobile.png) | [<img src="web.png" width="620" alt="HU-25 en web. Importar y combinar datos">](web.png) |
+
+**Recorrido** · Importar respaldo → Combinar datos
+
+**Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+La vista previa diferencia nuevos, repetidos y conflictos. El ejemplo de conflicto muestra cómo se detiene la operación.
+
 ## Caso de uso CU-25
 
 ![Use case · HU-25 · Import and merge data](caso-de-uso.svg)

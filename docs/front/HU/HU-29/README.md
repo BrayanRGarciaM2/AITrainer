@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** que la aplicación identifique los músculos que voy a trabajar y genere un calentamiento con los ejercicios guardados **para** prepararme para los ejercicios de la sesión que elegí.
 
+## Interfaz móvil y web
+
+**Comenzar el calentamiento según los músculos** desde [HU-02 · Preparar sesión](../../HU/HU-02/README.md).
+
+| [Móvil · 1 toque](mobile.png) | [Web · 1 clic](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-29 en móvil. Hacer el calentamiento guiado">](mobile.png) | [<img src="web.png" width="620" alt="HU-29 en web. Hacer el calentamiento guiado">](web.png) |
+
+**Recorrido** · Calentamiento guiado
+
+**Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+El calentamiento parte de los músculos previstos en la rutina elegida. Se muestra un paso cada vez, con posición, cantidad y control de avance. El temporizador es opcional.
+
 ## Caso de uso CU-29
 
 ![Use case · HU-29 · Follow a guided warm-up](caso-de-uso.svg)

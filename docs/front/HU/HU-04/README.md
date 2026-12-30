@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** reanudar la sesión después de cerrar la aplicación **para** continuar desde el ejercicio en que me quedé.
 
+## Interfaz móvil y web
+
+**Continuar una sesión pendiente** desde [HU-01 · Tu entrenamiento](../../HU/HU-01/README.md).
+
+| [Móvil · 2 toques](mobile.png) | [Web · 2 clics](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-04 en móvil. Retomar un borrador">](mobile.png) | [<img src="web.png" width="620" alt="HU-04 en web. Retomar un borrador">](web.png) |
+
+**Recorrido** · Retomar un borrador → Continuar sesión
+
+**Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+Mostrar la última posición y el estado de la pausa antes de continuar reduce el esfuerzo de recordar.
+
 ## Caso de uso CU-04
 
 ![Use case · HU-04 · Resume a draft](caso-de-uso.svg)

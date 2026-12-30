@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** cargar una nueva versión del plan **para** cambiar mis próximas rutinas sin reescribir el pasado.
 
+## Interfaz móvil y web
+
+**Activar una versión compatible ya seleccionada** desde [HU-27 · Datos y respaldos](../../HU/HU-27/README.md).
+
+| [Móvil · 2 toques](mobile.png) | [Web · 2 clics](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-28 en móvil. Actualizar el plan desde JSON">](mobile.png) | [<img src="web.png" width="620" alt="HU-28 en web. Actualizar el plan desde JSON">](web.png) |
+
+**Recorrido** · Actualizar plan → Activar nueva versión
+
+**Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+Se comparan ambas versiones y se destaca qué ocurrirá con el borrador y las sesiones anteriores.
+
 ## Caso de uso CU-28
 
 ![Use case · HU-28 · Update the plan from JSON](caso-de-uso.svg)

@@ -1,5 +1,7 @@
 # Historias de usuario
 
+[Diseño móvil y web · 60 vistas y métricas de interacción](ux/README.md)
+
 [Frontend](README.md) · [Casos de uso](Casos-de-uso.pdf) · [Requisitos](Requisitos.md) · [Matriz E2E](E2E.md)
 
 El número de la historia coincide con el del caso de uso y la incidencia de GitHub. Cada ficha incluye la necesidad, el valor para quien entrena, las condiciones, las alternativas, los criterios y los cuatro diagramas editables.

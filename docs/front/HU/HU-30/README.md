@@ -6,7 +6,22 @@
 
 **Como** persona que entrena, **quiero** ver en un mapa corporal qué músculos trabaja cada ejercicio y cuáles incluye la rutina completa **para** saber qué zonas voy a entrenar y con qué movimientos.
 
-## Propuesta visual
+## Interfaz móvil y web
+
+**Consultar los músculos de la rutina** desde [HU-08 · Guía del ejercicio](../../HU/HU-08/README.md).
+
+| [Móvil · 2 toques](mobile.png) | [Web · 2 clics](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-30 en móvil. Consultar el mapa muscular">](mobile.png) | [<img src="web.png" width="620" alt="HU-30 en web. Consultar el mapa muscular">](web.png) |
+
+**Recorrido** · Músculos → Rutina
+
+**Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+Las figuras incluyen una lista textual seleccionable. El cambio de alcance mantiene visibles el título y la opción activa.
+
+<details>
+<summary>Referencia anatómica inicial y modos del mapa</summary>
 
 ![Press de pecho en suelo. Pecho señalado en la vista frontal y tríceps en la vista posterior](mapa-muscular.png)
 
@@ -16,6 +31,8 @@ Maqueta estática con datos de Superior A del plan de ejemplo. El resaltado iden
 | --- | --- |
 | **Ejercicio** | Los músculos del ejercicio seleccionado. Al pasar del press al remo cambian tanto las zonas como los nombres. |
 | **Rutina** | Todos los músculos de los ejercicios de fuerza de la sesión elegida, sin duplicados. Seleccionar un músculo muestra qué ejercicios lo trabajan. |
+
+</details>
 
 ## Caso de uso CU-30
 

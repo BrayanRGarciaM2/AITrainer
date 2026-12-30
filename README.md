@@ -1,5 +1,7 @@
 # AITrainer
 
+[Diseño móvil y web · 60 vistas y métricas de interacción](docs/front/ux/README.md)
+
 Aplicación de entrenamiento personal para uso local, diseñada con asistencia de IA. Permite planificar rutinas, registrar sesiones de fuerza y revisar el progreso con los datos bajo control de la persona que entrena.
 
 **Fase de definición.** En esta rama se documenta el comportamiento esperado. La documentación actual se limita al frontend. La elección entre móvil, web o ambas plataformas sigue abierta, al igual que el lenguaje y las herramientas.

@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** temporizar el calentamiento o indicar que ya lo hice **para** pasar a las series de fuerza cuando esté listo.
 
+## Interfaz móvil y web
+
+**Iniciar la cuenta de seis minutos** desde [HU-02 · Preparar sesión](../../HU/HU-02/README.md).
+
+| [Móvil · 2 toques](mobile.png) | [Web · 2 clics](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-06 en móvil. Temporizar el calentamiento">](mobile.png) | [<img src="web.png" width="620" alt="HU-06 en web. Temporizar el calentamiento">](web.png) |
+
+**Recorrido** · Solo temporizador → Iniciar cuenta
+
+**Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+El valor inicial se ve en cifras. Elegir ocho minutos añade una activación. Se puede omitir el temporizador.
+
 ## Caso de uso CU-06
 
 ![Use case · HU-06 · Time the warm-up](caso-de-uso.svg)

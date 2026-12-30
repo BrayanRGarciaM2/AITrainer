@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** abrir una rutina con todos sus ejercicios cargados **para** empezar a entrenar sin preparar cada serie a mano.
 
+## Interfaz móvil y web
+
+**Abrir la preparación de la rutina recomendada** desde [HU-01 · Tu entrenamiento](../../HU/HU-01/README.md).
+
+| [Móvil · 1 toque](mobile.png) | [Web · 1 clic](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-02 en móvil. Iniciar una rutina">](mobile.png) | [<img src="web.png" width="620" alt="HU-02 en web. Iniciar una rutina">](web.png) |
+
+**Recorrido** · Empezar rutina
+
+**Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+Se distinguen tres caminos de preparación. Elegir la rutina aún no avanza el ciclo.
+
 ## Caso de uso CU-02
 
 ![Use case · HU-02 · Start a routine](caso-de-uso.svg)

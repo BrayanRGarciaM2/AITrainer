@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** consultar las instrucciones del ejercicio actual **para** repasar la técnica sin perder mi registro.
 
+## Interfaz móvil y web
+
+**Consultar la ejecución** desde [HU-08 · Guía del ejercicio](../../HU/HU-08/README.md).
+
+| [Móvil · 1 toque](mobile.png) | [Web · 1 clic](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-09 en móvil. Consultar la técnica">](mobile.png) | [<img src="web.png" width="620" alt="HU-09 en web. Consultar la técnica">](web.png) |
+
+**Recorrido** · Técnica
+
+**Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+Las instrucciones acompañan a la ilustración. Las comprobaciones secundarias se despliegan bajo demanda.
+
 ## Caso de uso CU-09
 
 ![Use case · HU-09 · View exercise technique](caso-de-uso.svg)

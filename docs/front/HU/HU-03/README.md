@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** elegir una rutina distinta de la sugerida **para** adaptar la sesión de hoy sin perder la continuidad.
 
+## Interfaz móvil y web
+
+**Sustituir la recomendación** desde [HU-01 · Tu entrenamiento](../../HU/HU-01/README.md).
+
+| [Móvil · 3 toques](mobile.png) | [Web · 3 clics](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-03 en móvil. Elegir otra rutina">](mobile.png) | [<img src="web.png" width="620" alt="HU-03 en web. Elegir otra rutina">](web.png) |
+
+**Recorrido** · Cambiar → Inferior A → Usar Inferior A
+
+**Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+Una selección visible y reversible evita iniciar una rutina por error. Se conserva la sugerencia original.
+
 ## Caso de uso CU-03
 
 ![Use case · HU-03 · Choose a different routine](caso-de-uso.svg)

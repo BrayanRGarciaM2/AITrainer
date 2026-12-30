@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** descargar una copia antes de descartar el borrador **para** conservar lo registrado y poder iniciar otra sesión.
 
+## Interfaz móvil y web
+
+**Respaldar y descartar** desde [HU-04 · Sesión sin terminar](../../HU/HU-04/README.md).
+
+| [Móvil · 2 toques](mobile.png) | [Web · 2 clics](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-05 en móvil. Respaldar y descartar el borrador">](mobile.png) | [<img src="web.png" width="620" alt="HU-05 en web. Respaldar y descartar el borrador">](web.png) |
+
+**Recorrido** · Respaldar y descartar → Respaldar y descartar en la confirmación
+
+**Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+La segunda acción es deliberada. Se explica el riesgo y se conserva una salida segura con texto explícito.
+
 ## Caso de uso CU-05
 
 ![Use case · HU-05 · Back up and discard a draft](caso-de-uso.svg)

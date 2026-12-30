@@ -1,5 +1,7 @@
 # Frontend de AITrainer
 
+[Diseño móvil y web · 60 vistas y métricas de interacción](ux/README.md)
+
 Este diseño describe el cliente local. La elección de móvil, web o ambas plataformas queda abierta. Las vistas de presentación y el acceso a las capacidades del dispositivo se adaptarán al entorno elegido. Las reglas del entrenamiento son las mismas.
 
 Los diagramas y las pestañas de draw.io están en inglés. Las historias y sus criterios de aceptación permanecen en español. La [tabla de paquetes](arquitectura/Paquetes.md#nombres-canónicos) recoge los nombres completos del diseño.

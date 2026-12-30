@@ -6,6 +6,20 @@
 
 **Como** persona que entrena, **quiero** anotar la carga y el resultado real de cada serie **para** conservar un registro fiel de mi esfuerzo.
 
+## Interfaz móvil y web
+
+**Confirmar una serie con valores de ejemplo** desde [HU-08 · Guía del ejercicio](../../HU/HU-08/README.md).
+
+| [Móvil · 2 toques](mobile.png) | [Web · 2 clics](web.png) |
+| --- | --- |
+| [<img src="mobile.png" width="184" alt="HU-10 en móvil. Registrar una serie">](mobile.png) | [<img src="web.png" width="620" alt="HU-10 en web. Registrar una serie">](web.png) |
+
+**Recorrido** · Registrar serie → Guardar e iniciar descanso
+
+**Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
+
+Peso y resultado aparecen primero, con unidades explícitas. Las repeticiones en reserva (RIR) y la nota se muestran bajo demanda. Cambiar ambos valores añade dos selecciones de campo.
+
 ## Caso de uso CU-10
 
 ![Use case · HU-10 · Log a set](caso-de-uso.svg)
