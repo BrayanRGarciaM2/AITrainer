@@ -2,7 +2,7 @@
 
 [Historias de usuario](Historias.md) · [Matriz de aceptación](E2E.md) · [Casos de uso](Casos-de-uso.pdf)
 
-Esta versión recoge los requisitos de Entrenador 365 y la ampliación de calentamiento. Conserva los identificadores originales. RF-34 y RN-16 describen la generación por músculos. El formato del programa, las herramientas de desarrollo y el modo de almacenamiento quedan por decidir.
+Esta versión recoge los requisitos de Entrenador 365 y las ampliaciones de calentamiento y mapa muscular. Conserva los identificadores originales. RF-34 y RN-16 describen la generación por músculos. RF-35 y RN-17 definen cómo visualizar esos mismos datos. El formato del programa, las herramientas de desarrollo y el modo de almacenamiento quedan por decidir.
 
 El ciclo de referencia sigue Superior A → Inferior A → Superior B → Inferior B y vuelve a Superior A. Las fechas de realización se expresan como YYYY-MM-DD, los instantes en ISO 8601 y las fechas visibles en la zona America/Bogota. RIR significa repeticiones en reserva.
 
@@ -46,13 +46,14 @@ Los formatos JSON y CSV corresponden al intercambio de archivos. El traslado a S
 | RF-32 | Permitir ajustes opcionales de sonido y pantalla encendida. | [07](HU/HU-07/README.md) |
 | RF-33 | Permitir reiniciar el tiempo total de entrenamiento durante una sesión en curso y todavía sin guardar. | [14](HU/HU-14/README.md) |
 | RF-34 | Identificar los músculos trabajados por los ejercicios de la sesión elegida y generar una guía a partir de los ejercicios de calentamiento guardados para esos músculos. | [29](HU/HU-29/README.md) |
+| RF-35 | Mostrar un mapa frontal y posterior de los músculos del ejercicio y de la rutina elegida, con una lista equivalente y acceso a los ejercicios de cada zona. | [30](HU/HU-30/README.md) |
 
 ## Reglas de negocio
 
 | Código | Definición | Historias |
 | --- | --- | --- |
 | RN-01 | La próxima rutina se calcula desde las sesiones válidas. El estado exportado es una referencia calculada, no una instrucción que prevalece sobre el historial. | [01](HU/HU-01/README.md) · [03](HU/HU-03/README.md) · [15](HU/HU-15/README.md) · [17](HU/HU-17/README.md) · [24](HU/HU-24/README.md) · [25](HU/HU-25/README.md) |
-| RN-02 | Empezar un entrenamiento, consultar el resumen, exportar un archivo, descansar o revisar progreso no avanza por sí solo la secuencia. | [01](HU/HU-01/README.md) · [02](HU/HU-02/README.md) · [03](HU/HU-03/README.md) · [04](HU/HU-04/README.md) · [05](HU/HU-05/README.md) · [06](HU/HU-06/README.md) · [07](HU/HU-07/README.md) · [08](HU/HU-08/README.md) · [09](HU/HU-09/README.md) · [12](HU/HU-12/README.md) · [13](HU/HU-13/README.md) · [14](HU/HU-14/README.md) · [15](HU/HU-15/README.md) · [16](HU/HU-16/README.md) · [17](HU/HU-17/README.md) · [18](HU/HU-18/README.md) · [19](HU/HU-19/README.md) · [21](HU/HU-21/README.md) · [29](HU/HU-29/README.md) |
+| RN-02 | Empezar un entrenamiento, consultar el resumen, exportar un archivo, descansar o revisar progreso no avanza por sí solo la secuencia. | [01](HU/HU-01/README.md) · [02](HU/HU-02/README.md) · [03](HU/HU-03/README.md) · [04](HU/HU-04/README.md) · [05](HU/HU-05/README.md) · [06](HU/HU-06/README.md) · [07](HU/HU-07/README.md) · [08](HU/HU-08/README.md) · [09](HU/HU-09/README.md) · [12](HU/HU-12/README.md) · [13](HU/HU-13/README.md) · [14](HU/HU-14/README.md) · [15](HU/HU-15/README.md) · [16](HU/HU-16/README.md) · [17](HU/HU-17/README.md) · [18](HU/HU-18/README.md) · [19](HU/HU-19/README.md) · [21](HU/HU-21/README.md) · [29](HU/HU-29/README.md) · [30](HU/HU-30/README.md) |
 | RN-03 | La fecha de realización ordena el historial. La hora de finalización permite ordenar registros del mismo día cuando existe. No se inventan horas para resúmenes que sólo tienen fecha. | [01](HU/HU-01/README.md) · [16](HU/HU-16/README.md) · [22](HU/HU-22/README.md) |
 | RN-04 | Una sesión parcial sólo cuenta para avanzar si existe una decisión explícita. Los resultados se conservan tanto si se decide avanzar como si se mantiene la rutina. | [01](HU/HU-01/README.md) · [03](HU/HU-03/README.md) · [15](HU/HU-15/README.md) · [17](HU/HU-17/README.md) · [18](HU/HU-18/README.md) · [22](HU/HU-22/README.md) |
 | RN-05 | Se necesitan resultados positivos para las series realizadas. El peso corporal se representa con cero kg de carga externa. Un resultado ausente no se transforma en cero. | [10](HU/HU-10/README.md) · [11](HU/HU-11/README.md) · [20](HU/HU-20/README.md) |
@@ -66,17 +67,18 @@ Los formatos JSON y CSV corresponden al intercambio de archivos. El traslado a S
 | RN-13 | Los archivos de diferentes libros de origen no se fusionan automáticamente en el respaldo completo. La recomendación sólo utiliza sesiones compatibles con el origen y el ciclo activos. | [01](HU/HU-01/README.md) · [20](HU/HU-20/README.md) · [24](HU/HU-24/README.md) · [25](HU/HU-25/README.md) · [26](HU/HU-26/README.md) · [28](HU/HU-28/README.md) |
 | RN-14 | «Guardado en el navegador», «guardado en carpeta», «exportado» e «importado en Sheets» representan estados distintos. La app sólo confirma las operaciones que realmente ejecuta. | [05](HU/HU-05/README.md) · [23](HU/HU-23/README.md) · [24](HU/HU-24/README.md) · [26](HU/HU-26/README.md) · [27](HU/HU-27/README.md) |
 | RN-15 | Reiniciar el reloj total sólo cambia la base de cálculo de la duración de la sesión en curso y su aviso de una hora. No crea otra sesión, no avanza la rutina y no modifica resultados, descansos ni entrenamientos guardados. | [04](HU/HU-04/README.md) · [06](HU/HU-06/README.md) · [12](HU/HU-12/README.md) · [13](HU/HU-13/README.md) · [14](HU/HU-14/README.md) · [16](HU/HU-16/README.md) · [24](HU/HU-24/README.md) |
-| RN-16 | La sesión elegida determina los músculos objetivo. El catálogo local aporta los ejercicios de calentamiento. El nombre de la rutina no determina la guía. La propuesta elimina duplicados y verifica que todos los músculos estén cubiertos. | [29](HU/HU-29/README.md) |
+| RN-16 | La sesión elegida determina los músculos objetivo. El catálogo local aporta los ejercicios de calentamiento. El nombre de la rutina no determina la guía. La propuesta elimina duplicados y verifica que todos los músculos estén cubiertos. | [29](HU/HU-29/README.md) · [30](HU/HU-30/README.md) |
+| RN-17 | El mapa muestra los músculos previstos por la versión del plan de la sesión. Una zona repetida aparece una sola vez y conserva sus ejercicios de origen. Las asociaciones ausentes se indican sin estimar activación, intensidad ni trabajo realizado. | [30](HU/HU-30/README.md) |
 
 ## Requisitos no funcionales
 
 | Código | Definición | Historias |
 | --- | --- | --- |
 | RNF-01 | Portabilidad y uso sin instalar herramientas de desarrollo | [02](HU/HU-02/README.md) |
-| RNF-02 | Funcionamiento local sin conexión | [01](HU/HU-01/README.md) · [06](HU/HU-06/README.md) · [09](HU/HU-09/README.md) · [20](HU/HU-20/README.md) · [24](HU/HU-24/README.md) · [29](HU/HU-29/README.md) |
-| RNF-03 | Adaptación a dispositivos y capacidades disponibles | [07](HU/HU-07/README.md) · [08](HU/HU-08/README.md) · [29](HU/HU-29/README.md) |
-| RNF-04 | Accesibilidad por teclado, foco visible y mensajes comprensibles | [03](HU/HU-03/README.md) · [07](HU/HU-07/README.md) · [08](HU/HU-08/README.md) · [09](HU/HU-09/README.md) · [16](HU/HU-16/README.md) · [18](HU/HU-18/README.md) · [19](HU/HU-19/README.md) · [27](HU/HU-27/README.md) |
-| RNF-05 | Integridad de registros, recuperación y tolerancia a fallos | [02](HU/HU-02/README.md) · [04](HU/HU-04/README.md) · [05](HU/HU-05/README.md) · [10](HU/HU-10/README.md) · [11](HU/HU-11/README.md) · [14](HU/HU-14/README.md) · [15](HU/HU-15/README.md) · [17](HU/HU-17/README.md) · [21](HU/HU-21/README.md) · [22](HU/HU-22/README.md) · [25](HU/HU-25/README.md) · [26](HU/HU-26/README.md) · [29](HU/HU-29/README.md) |
+| RNF-02 | Funcionamiento local sin conexión | [01](HU/HU-01/README.md) · [06](HU/HU-06/README.md) · [09](HU/HU-09/README.md) · [20](HU/HU-20/README.md) · [24](HU/HU-24/README.md) · [29](HU/HU-29/README.md) · [30](HU/HU-30/README.md) |
+| RNF-03 | Adaptación a dispositivos y capacidades disponibles | [07](HU/HU-07/README.md) · [08](HU/HU-08/README.md) · [29](HU/HU-29/README.md) · [30](HU/HU-30/README.md) |
+| RNF-04 | Accesibilidad por teclado, foco visible y mensajes comprensibles | [03](HU/HU-03/README.md) · [07](HU/HU-07/README.md) · [08](HU/HU-08/README.md) · [09](HU/HU-09/README.md) · [16](HU/HU-16/README.md) · [18](HU/HU-18/README.md) · [19](HU/HU-19/README.md) · [27](HU/HU-27/README.md) · [30](HU/HU-30/README.md) |
+| RNF-05 | Integridad de registros, recuperación y tolerancia a fallos | [02](HU/HU-02/README.md) · [04](HU/HU-04/README.md) · [05](HU/HU-05/README.md) · [10](HU/HU-10/README.md) · [11](HU/HU-11/README.md) · [14](HU/HU-14/README.md) · [15](HU/HU-15/README.md) · [17](HU/HU-17/README.md) · [21](HU/HU-21/README.md) · [22](HU/HU-22/README.md) · [25](HU/HU-25/README.md) · [26](HU/HU-26/README.md) · [29](HU/HU-29/README.md) · [30](HU/HU-30/README.md) |
 | RNF-06 | Privacidad y control de los datos locales | [19](HU/HU-19/README.md) · [21](HU/HU-21/README.md) · [23](HU/HU-23/README.md) |
 | RNF-07 | Acceso explícito y limitado a carpetas | [26](HU/HU-26/README.md) |
 | RNF-08 | Compatibilidad de versiones e identidades de origen | [04](HU/HU-04/README.md) · [12](HU/HU-12/README.md) · [14](HU/HU-14/README.md) · [25](HU/HU-25/README.md) · [28](HU/HU-28/README.md) |

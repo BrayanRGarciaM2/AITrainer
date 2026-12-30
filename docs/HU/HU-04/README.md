@@ -70,22 +70,26 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 ## Diseño lógico propuesto
 
-**Entrenamiento.** Reconstruir la posición y resolver temporizadores. Retomar la misma sesión.
+[Catálogo de componentes](../../arquitectura/README.md) · [Definición JSON](../../arquitectura/componentes.json)
 
-### Secuencia
+**Coordinación.** C03 · Gestión de sesiones.
 
-Interacción principal y alternativa. Las flechas discontinuas representan respuestas.
-
-![Secuencia de HU-04 · Retomar un borrador](secuencia.svg)
+**Componentes participantes.** C01 · Interfaz de usuario, C10 · Reglas de tiempo, C14 · Almacén local, C15 · Servicios del dispositivo.
 
 ### Componentes
 
-El componente central coordina la operación y utiliza las capacidades indicadas.
+Las flechas apuntan a las dependencias de cada componente.
 
 ![Componentes de HU-04 · Retomar un borrador](componentes.svg)
 
+### Secuencia
+
+Las líneas de vida usan los mismos identificadores del catálogo. El flujo se lee de arriba abajo.
+
+![Secuencia de HU-04 · Retomar un borrador](secuencia.svg)
+
 ### Paquetes
 
-Las flechas indican dependencias entre grupos lógicos. La organización física queda abierta.
+Los paquetes agrupan los componentes por responsabilidad.
 
 ![Paquetes de HU-04 · Retomar un borrador](paquetes.svg)

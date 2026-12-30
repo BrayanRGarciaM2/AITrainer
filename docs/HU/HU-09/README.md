@@ -22,7 +22,7 @@
 
 **Alcance.** Ejercicios y tiempos · CU-09 · RF-09 · RN-02
 
-**Historias relacionadas.** [HU-08](https://github.com/BrayanRGarciaM2/AITrainer/issues/8) · [HU-28](https://github.com/BrayanRGarciaM2/AITrainer/issues/28)
+**Historias relacionadas.** [HU-08](https://github.com/BrayanRGarciaM2/AITrainer/issues/8) · [HU-28](https://github.com/BrayanRGarciaM2/AITrainer/issues/28) · [HU-30](https://github.com/BrayanRGarciaM2/AITrainer/issues/30)
 
 ## Criterios de aceptación y escenarios E2E
 
@@ -70,22 +70,26 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 ## Diseño lógico propuesto
 
-**Planificación.** Identificar secciones disponibles y validar referencia. Presentar la técnica sin modificar la serie.
+[Catálogo de componentes](../../arquitectura/README.md) · [Definición JSON](../../arquitectura/componentes.json)
 
-### Secuencia
+**Coordinación.** C03 · Gestión de sesiones.
 
-Interacción principal y alternativa. Las flechas discontinuas representan respuestas.
-
-![Secuencia de HU-09 · Consultar la técnica](secuencia.svg)
+**Componentes participantes.** C01 · Interfaz de usuario, C12 · Reglas de intercambio, C14 · Almacén local, C15 · Servicios del dispositivo.
 
 ### Componentes
 
-El componente central coordina la operación y utiliza las capacidades indicadas.
+Las flechas apuntan a las dependencias de cada componente.
 
 ![Componentes de HU-09 · Consultar la técnica](componentes.svg)
 
+### Secuencia
+
+Las líneas de vida usan los mismos identificadores del catálogo. El flujo se lee de arriba abajo.
+
+![Secuencia de HU-09 · Consultar la técnica](secuencia.svg)
+
 ### Paquetes
 
-Las flechas indican dependencias entre grupos lógicos. La organización física queda abierta.
+Los paquetes agrupan los componentes por responsabilidad.
 
 ![Paquetes de HU-09 · Consultar la técnica](paquetes.svg)

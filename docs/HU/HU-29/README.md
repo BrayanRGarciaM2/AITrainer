@@ -32,7 +32,7 @@
 
 **Alcance.** Preparación de la sesión · CU-29 · RF-34 · RN-02, RN-16
 
-**Historias relacionadas.** [HU-02](https://github.com/BrayanRGarciaM2/AITrainer/issues/2) · [HU-03](https://github.com/BrayanRGarciaM2/AITrainer/issues/3) · [HU-04](https://github.com/BrayanRGarciaM2/AITrainer/issues/4) · [HU-06](https://github.com/BrayanRGarciaM2/AITrainer/issues/6) · [HU-08](https://github.com/BrayanRGarciaM2/AITrainer/issues/8) · [HU-24](https://github.com/BrayanRGarciaM2/AITrainer/issues/24) · [HU-28](https://github.com/BrayanRGarciaM2/AITrainer/issues/28)
+**Historias relacionadas.** [HU-02](https://github.com/BrayanRGarciaM2/AITrainer/issues/2) · [HU-03](https://github.com/BrayanRGarciaM2/AITrainer/issues/3) · [HU-04](https://github.com/BrayanRGarciaM2/AITrainer/issues/4) · [HU-06](https://github.com/BrayanRGarciaM2/AITrainer/issues/6) · [HU-08](https://github.com/BrayanRGarciaM2/AITrainer/issues/8) · [HU-24](https://github.com/BrayanRGarciaM2/AITrainer/issues/24) · [HU-28](https://github.com/BrayanRGarciaM2/AITrainer/issues/28) · [HU-30](https://github.com/BrayanRGarciaM2/AITrainer/issues/30)
 
 ## Criterios de aceptación y escenarios E2E
 
@@ -104,22 +104,26 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 ## Diseño lógico propuesto
 
-**Planificación.** Reunir los músculos de la sesión sin duplicarlos. Generar la guía con el catálogo local y conservarla en el borrador.
+[Catálogo de componentes](../../arquitectura/README.md) · [Definición JSON](../../arquitectura/componentes.json)
 
-### Secuencia
+**Coordinación.** C07 · Preparación muscular.
 
-Interacción principal y alternativa. Las flechas discontinuas representan respuestas.
-
-![Secuencia de HU-29 · Hacer el calentamiento guiado](secuencia.svg)
+**Componentes participantes.** C01 · Interfaz de usuario, C13 · Modelo muscular, C14 · Almacén local.
 
 ### Componentes
 
-El componente central coordina la operación y utiliza las capacidades indicadas.
+Las flechas apuntan a las dependencias de cada componente.
 
 ![Componentes de HU-29 · Hacer el calentamiento guiado](componentes.svg)
 
+### Secuencia
+
+Las líneas de vida usan los mismos identificadores del catálogo. El flujo se lee de arriba abajo.
+
+![Secuencia de HU-29 · Hacer el calentamiento guiado](secuencia.svg)
+
 ### Paquetes
 
-Las flechas indican dependencias entre grupos lógicos. La organización física queda abierta.
+Los paquetes agrupan los componentes por responsabilidad.
 
 ![Paquetes de HU-29 · Hacer el calentamiento guiado](paquetes.svg)

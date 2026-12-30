@@ -70,22 +70,26 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 ## Diseño lógico propuesto
 
-**Entrenamiento.** Validar el cierre y determinar si la rutina cuenta. Guardar sesión, retirar borrador y actualizar ciclo.
+[Catálogo de componentes](../../arquitectura/README.md) · [Definición JSON](../../arquitectura/componentes.json)
 
-### Secuencia
+**Coordinación.** C03 · Gestión de sesiones.
 
-Interacción principal y alternativa. Las flechas discontinuas representan respuestas.
-
-![Secuencia de HU-15 · Guardar el entrenamiento](secuencia.svg)
+**Componentes participantes.** C01 · Interfaz de usuario, C08 · Reglas del ciclo, C09 · Reglas de sesión, C14 · Almacén local.
 
 ### Componentes
 
-El componente central coordina la operación y utiliza las capacidades indicadas.
+Las flechas apuntan a las dependencias de cada componente.
 
 ![Componentes de HU-15 · Guardar el entrenamiento](componentes.svg)
 
+### Secuencia
+
+Las líneas de vida usan los mismos identificadores del catálogo. El flujo se lee de arriba abajo.
+
+![Secuencia de HU-15 · Guardar el entrenamiento](secuencia.svg)
+
 ### Paquetes
 
-Las flechas indican dependencias entre grupos lógicos. La organización física queda abierta.
+Los paquetes agrupan los componentes por responsabilidad.
 
 ![Paquetes de HU-15 · Guardar el entrenamiento](paquetes.svg)

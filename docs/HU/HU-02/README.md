@@ -70,22 +70,26 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 ## Diseño lógico propuesto
 
-**Entrenamiento.** Comprobar la rutina y crear una identidad independiente. Guardar copia en el borrador y abrir la sesión.
+[Catálogo de componentes](../../arquitectura/README.md) · [Definición JSON](../../arquitectura/componentes.json)
 
-### Secuencia
+**Coordinación.** C03 · Gestión de sesiones.
 
-Interacción principal y alternativa. Las flechas discontinuas representan respuestas.
-
-![Secuencia de HU-02 · Iniciar una rutina](secuencia.svg)
+**Componentes participantes.** C01 · Interfaz de usuario, C09 · Reglas de sesión, C14 · Almacén local.
 
 ### Componentes
 
-El componente central coordina la operación y utiliza las capacidades indicadas.
+Las flechas apuntan a las dependencias de cada componente.
 
 ![Componentes de HU-02 · Iniciar una rutina](componentes.svg)
 
+### Secuencia
+
+Las líneas de vida usan los mismos identificadores del catálogo. El flujo se lee de arriba abajo.
+
+![Secuencia de HU-02 · Iniciar una rutina](secuencia.svg)
+
 ### Paquetes
 
-Las flechas indican dependencias entre grupos lógicos. La organización física queda abierta.
+Los paquetes agrupan los componentes por responsabilidad.
 
 ![Paquetes de HU-02 · Iniciar una rutina](paquetes.svg)

@@ -22,7 +22,7 @@
 
 **Alcance.** Ejercicios y tiempos · CU-08 · RF-08 · RN-02, RN-07
 
-**Historias relacionadas.** [HU-02](https://github.com/BrayanRGarciaM2/AITrainer/issues/2) · [HU-09](https://github.com/BrayanRGarciaM2/AITrainer/issues/9) · [HU-10](https://github.com/BrayanRGarciaM2/AITrainer/issues/10) · [HU-11](https://github.com/BrayanRGarciaM2/AITrainer/issues/11) · [HU-16](https://github.com/BrayanRGarciaM2/AITrainer/issues/16)
+**Historias relacionadas.** [HU-02](https://github.com/BrayanRGarciaM2/AITrainer/issues/2) · [HU-09](https://github.com/BrayanRGarciaM2/AITrainer/issues/9) · [HU-10](https://github.com/BrayanRGarciaM2/AITrainer/issues/10) · [HU-11](https://github.com/BrayanRGarciaM2/AITrainer/issues/11) · [HU-16](https://github.com/BrayanRGarciaM2/AITrainer/issues/16) · [HU-30](https://github.com/BrayanRGarciaM2/AITrainer/issues/30)
 
 ## Criterios de aceptación y escenarios E2E
 
@@ -70,22 +70,26 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 ## Diseño lógico propuesto
 
-**Entrenamiento.** Calcular avance sin duplicar registros. Mostrar ejercicio elegido y progreso actualizado.
+[Catálogo de componentes](../../arquitectura/README.md) · [Definición JSON](../../arquitectura/componentes.json)
 
-### Secuencia
+**Coordinación.** C03 · Gestión de sesiones.
 
-Interacción principal y alternativa. Las flechas discontinuas representan respuestas.
-
-![Secuencia de HU-08 · Seguir la guía de ejercicios](secuencia.svg)
+**Componentes participantes.** C01 · Interfaz de usuario, C09 · Reglas de sesión, C14 · Almacén local.
 
 ### Componentes
 
-El componente central coordina la operación y utiliza las capacidades indicadas.
+Las flechas apuntan a las dependencias de cada componente.
 
 ![Componentes de HU-08 · Seguir la guía de ejercicios](componentes.svg)
 
+### Secuencia
+
+Las líneas de vida usan los mismos identificadores del catálogo. El flujo se lee de arriba abajo.
+
+![Secuencia de HU-08 · Seguir la guía de ejercicios](secuencia.svg)
+
 ### Paquetes
 
-Las flechas indican dependencias entre grupos lógicos. La organización física queda abierta.
+Los paquetes agrupan los componentes por responsabilidad.
 
 ![Paquetes de HU-08 · Seguir la guía de ejercicios](paquetes.svg)

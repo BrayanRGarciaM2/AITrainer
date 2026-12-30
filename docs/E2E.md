@@ -2,7 +2,7 @@
 
 [Historias de usuario](Historias.md) · [Requisitos](Requisitos.md)
 
-**Estado inicial.** 176 escenarios especificados. Sin automatizar y sin ejecutar. Los enlaces de escenario llevan a la ficha con las condiciones, las acciones y las comprobaciones. F identifica un criterio funcional y N uno no funcional.
+**Estado inicial.** 186 escenarios especificados. Sin automatizar y sin ejecutar. Los enlaces de escenario llevan a la ficha con las condiciones, las acciones y las comprobaciones. F identifica un criterio funcional y N uno no funcional.
 
 ## Cómo verificar una historia
 
@@ -193,3 +193,13 @@ Un fallo requiere una ejecución que produzca un resultado contrario al esperado
 | HU-29 | N02 | RNF-02 | Generar sin conexión | [E2E-29-N02](HU/HU-29/README.md#criterios-de-aceptación-y-escenarios-e2e) |
 | HU-29 | N03 | RNF-03 | Facilitar el seguimiento en móvil | [E2E-29-N03](HU/HU-29/README.md#criterios-de-aceptación-y-escenarios-e2e) |
 | HU-29 | N04 | RNF-11 | Obtener resultados reproducibles | [E2E-29-N04](HU/HU-29/README.md#criterios-de-aceptación-y-escenarios-e2e) |
+| HU-30 | F01 | RF-35 | Mostrar la vista anterior y posterior del ejercicio | [E2E-30-F01](HU/HU-30/README.md#criterios-de-aceptación-y-escenarios-e2e) |
+| HU-30 | F02 | RF-35 | Actualizar el mapa al cambiar de ejercicio | [E2E-30-F02](HU/HU-30/README.md#criterios-de-aceptación-y-escenarios-e2e) |
+| HU-30 | F03 | RF-35 | Resumir la rutina elegida sin repetir músculos | [E2E-30-F03](HU/HU-30/README.md#criterios-de-aceptación-y-escenarios-e2e) |
+| HU-30 | F04 | RF-35 | Explicar por qué se destaca una zona | [E2E-30-F04](HU/HU-30/README.md#criterios-de-aceptación-y-escenarios-e2e) |
+| HU-30 | F05 | RF-35 | Distinguir información parcial y ausente | [E2E-30-F05](HU/HU-30/README.md#criterios-de-aceptación-y-escenarios-e2e) |
+| HU-30 | F06 | RF-35 | Respetar el plan de la sesión al reanudar | [E2E-30-F06](HU/HU-30/README.md#criterios-de-aceptación-y-escenarios-e2e) |
+| HU-30 | N01 | RNF-02 | Consultar el mapa sin conexión | [E2E-30-N01](HU/HU-30/README.md#criterios-de-aceptación-y-escenarios-e2e) |
+| HU-30 | N02 | RNF-04 | Ofrecer una alternativa accesible al color y al toque | [E2E-30-N02](HU/HU-30/README.md#criterios-de-aceptación-y-escenarios-e2e) |
+| HU-30 | N03 | RNF-03 | Mantener las etiquetas legibles en móvil | [E2E-30-N03](HU/HU-30/README.md#criterios-de-aceptación-y-escenarios-e2e) |
+| HU-30 | N04 | RNF-05 | Consultar sin alterar la sesión | [E2E-30-N04](HU/HU-30/README.md#criterios-de-aceptación-y-escenarios-e2e) |

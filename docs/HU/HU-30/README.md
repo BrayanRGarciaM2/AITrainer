@@ -1,0 +1,130 @@
+# HU-30 · Consultar el mapa muscular
+
+[Índice de historias](../../Historias.md) · [Requisitos](../../Requisitos.md) · [Incidencia #30](https://github.com/BrayanRGarciaM2/AITrainer/issues/30)
+
+## Historia de usuario
+
+**Como** persona que entrena, **quiero** ver en un mapa corporal qué músculos trabaja cada ejercicio y cuáles incluye la rutina completa **para** saber qué zonas voy a entrenar y con qué movimientos.
+
+## Propuesta visual
+
+![Press de pecho en suelo. Pecho señalado en la vista frontal y tríceps en la vista posterior](mapa-muscular.png)
+
+Maqueta estática con datos de Superior A del plan de ejemplo. El resaltado identifica los músculos previstos en el plan. No mide la activación, la intensidad ni el trabajo completado.
+
+| Modo | Qué se muestra |
+| --- | --- |
+| **Ejercicio** | Los músculos del ejercicio seleccionado. Al pasar del press al remo cambian tanto las zonas como los nombres. |
+| **Rutina** | Todos los músculos de los ejercicios de fuerza de la sesión elegida, sin duplicados. Seleccionar un músculo muestra qué ejercicios lo trabajan. |
+
+## Caso de uso CU-30
+
+![Caso de uso de HU-30 · Consultar el mapa muscular](caso-de-uso.svg)
+
+[Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-30.drawio)
+
+[Ver criterios funcionales](README.md#criterios-de-aceptación-funcionales) · [Ver criterios no funcionales](README.md#criterios-de-aceptación-no-funcionales)
+
+**Condición previa.** Hay una rutina elegida o una sesión en curso con su propia copia del plan.
+
+**Resultado esperado.** La persona puede identificar las zonas en las caras anterior y posterior del cuerpo, consultar sus nombres y volver al mismo punto del entrenamiento.
+
+**Ruta alternativa.** Si un músculo no tiene representación gráfica, su nombre permanece en la lista. Si falta la asociación de un ejercicio, se identifica el dato faltante sin deducirlo del nombre de la rutina.
+
+**Alcance.** Ejercicios y tiempos · CU-30 · RF-35 · RN-02, RN-16, RN-17
+
+**Historias relacionadas.** [HU-02](https://github.com/BrayanRGarciaM2/AITrainer/issues/2) · [HU-08](https://github.com/BrayanRGarciaM2/AITrainer/issues/8) · [HU-09](https://github.com/BrayanRGarciaM2/AITrainer/issues/9) · [HU-28](https://github.com/BrayanRGarciaM2/AITrainer/issues/28) · [HU-29](https://github.com/BrayanRGarciaM2/AITrainer/issues/29)
+
+## Criterios de aceptación y escenarios E2E
+
+Cada criterio define un escenario pendiente de automatización y ejecución. Las variantes se prueban por separado.
+
+### Criterios de aceptación funcionales
+
+- [ ] **F01** · Mostrar la vista anterior y posterior del ejercicio (RF-35).  
+  **Dado** · El plan asocia el press de pecho en suelo con pecho y tríceps.  
+  **Cuando** · Abro el mapa en modo Ejercicio.  
+  **Entonces** · Veo pecho señalado por delante y tríceps por detrás. Ambos nombres aparecen en texto y las demás zonas quedan neutras.  
+  Escenario `E2E-30-F01`
+
+- [ ] **F02** · Actualizar el mapa al cambiar de ejercicio (RF-35).  
+  **Dado** · Estoy viendo el press de pecho en suelo.  
+  **Cuando** · Paso al remo unilateral apoyado, asociado a espalda y bíceps.  
+  **Entonces** · El título, las zonas y la lista cambian a espalda y bíceps. Desaparecen las marcas de pecho y tríceps.  
+  Escenario `E2E-30-F02`
+
+- [ ] **F03** · Resumir la rutina elegida sin repetir músculos (RF-35).  
+  **Dado** · Elijo Superior A del ejemplo con press, remo, elevaciones laterales y curl.  
+  **Cuando** · Selecciono Rutina.  
+  **Entonces** · Aparecen una sola vez pecho, tríceps, espalda, bíceps y deltoides lateral. El conjunto coincide con los músculos que usa HU-29 para preparar el calentamiento.  
+  Escenario `E2E-30-F03`
+
+- [ ] **F04** · Explicar por qué se destaca una zona (RF-35).  
+  **Dado** · En Superior A, tanto el remo como el curl trabajan bíceps según el plan.  
+  **Cuando** · Selecciono bíceps en la figura o en la lista.  
+  **Entonces** · Veo Remo unilateral apoyado y Curl unilateral de bíceps, sin repeticiones por serie ni ejercicios ajenos.  
+  Escenario `E2E-30-F04`
+
+- [ ] **F05** · Distinguir información parcial y ausente (RF-35).  
+  **Dado** · Pruebo una rutina con un ejercicio sin músculos, otro con un nombre sin zona gráfica y otra rutina sin asociaciones.  
+  **Cuando** · Abro cada mapa.  
+  **Entonces** · Conservo las zonas conocidas, el nombre sin correspondencia en la lista y el aviso del ejercicio incompleto. Si faltan todos los datos, se muestran las figuras neutras y un mensaje de información no disponible.  
+  Escenario `E2E-30-F05`
+
+- [ ] **F06** · Respetar el plan de la sesión al reanudar (RF-35).  
+  **Dado** · El borrador utiliza la versión A y el plan actual B cambió los músculos de un ejercicio.  
+  **Cuando** · Retomo la sesión y consulto su mapa.  
+  **Entonces** · El mapa y el calentamiento utilizan A. Una sesión nueva utiliza B.  
+  Escenario `E2E-30-F06`
+
+### Criterios de aceptación no funcionales
+
+- [ ] **N01** · Consultar el mapa sin conexión (RNF-02).  
+  **Dado** · El plan y las figuras están disponibles en el dispositivo.  
+  **Cuando** · Desactivo la red y alterno entre Ejercicio y Rutina.  
+  **Entonces** · Veo las dos figuras, los nombres y los ejercicios asociados sin descargar recursos externos.  
+  Escenario `E2E-30-N01`
+
+- [ ] **N02** · Ofrecer una alternativa accesible al color y al toque (RNF-04).  
+  **Dado** · Navego con teclado y lector de pantalla sin distinguir los colores.  
+  **Cuando** · Cambio de vista y selecciono un músculo desde la lista.  
+  **Entonces** · Se anuncian el modo, el músculo y los ejercicios asociados. El foco permanece visible y al cerrar vuelve al control de origen.  
+  Escenario `E2E-30-N02`
+
+- [ ] **N03** · Mantener las etiquetas legibles en móvil (RNF-03).  
+  **Dado** · La pantalla tiene 360 píxeles de ancho y el plan contiene nombres largos.  
+  **Cuando** · Recorro las dos vistas con el dedo.  
+  **Entonces** · Puedo leer cada nombre y seleccionar cada zona desde la lista sin desplazamiento horizontal, textos superpuestos ni acciones que exijan pasar el puntero.  
+  Escenario `E2E-30-N03`
+
+- [ ] **N04** · Consultar sin alterar la sesión (RNF-05).  
+  **Dado** · He registrado una serie y queda un descanso activo.  
+  **Cuando** · Abro el mapa, cambio de modo, selecciono una zona y vuelvo.  
+  **Entonces** · Se conservan el ejercicio, la serie, el borrador y la hora de vencimiento del descanso. El ciclo permanece en el mismo paso.  
+  Escenario `E2E-30-N04`
+
+## Diseño lógico propuesto
+
+[Catálogo de componentes](../../arquitectura/README.md) · [Definición JSON](../../arquitectura/componentes.json)
+
+**Coordinación.** C07 · Preparación muscular.
+
+**Componentes participantes.** C01 · Interfaz de usuario, C13 · Modelo muscular, C14 · Almacén local, C17 · Atlas corporal.
+
+### Componentes
+
+Las flechas apuntan a las dependencias de cada componente.
+
+![Componentes de HU-30 · Consultar el mapa muscular](componentes.svg)
+
+### Secuencia
+
+Las líneas de vida usan los mismos identificadores del catálogo. El flujo se lee de arriba abajo.
+
+![Secuencia de HU-30 · Consultar el mapa muscular](secuencia.svg)
+
+### Paquetes
+
+Los paquetes agrupan los componentes por responsabilidad.
+
+![Paquetes de HU-30 · Consultar el mapa muscular](paquetes.svg)
