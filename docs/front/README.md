@@ -1,6 +1,6 @@
 # Frontend de AITrainer
 
-[Diseño móvil y web · 60 vistas y métricas de interacción](ux/README.md)
+[Diseño móvil y web · 60 vistas y métricas de interacción](ux/README.md) · [Evaluación de tecnologías de frontend](Tecnologias.md)
 
 Este diseño describe el cliente local. La elección de móvil, web o ambas plataformas queda abierta. Las vistas de presentación y el acceso a las capacidades del dispositivo se adaptarán al entorno elegido. Las reglas del entrenamiento son las mismas.
 
