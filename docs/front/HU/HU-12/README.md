@@ -8,7 +8,7 @@
 
 ## Caso de uso CU-12
 
-![Caso de uso de HU-12 · Controlar el descanso entre series](caso-de-uso.svg)
+![Use case · HU-12 · Manage rest between sets](caso-de-uso.svg)
 
 [Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-12.drawio)
 
@@ -78,9 +78,9 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 [Catálogo de componentes](../../arquitectura/README.md) · [Definición JSON](../../arquitectura/componentes.json)
 
-**Coordinación.** C04 · Gestión del tiempo.
+**Coordinación.** C04 · Time Management.
 
-**Componentes participantes.** C01 · Interfaz de usuario, C10 · Reglas de tiempo, C14 · Almacén local, C15 · Servicios del dispositivo.
+**Componentes participantes.** C01 · User Interface, C10 · Timing Rules, C14 · Local Storage, C15 · Device Services.
 
 [Vista general del frontend](../../README.md) · [Catálogo de paquetes](../../arquitectura/paquetes.json)
 
@@ -88,16 +88,16 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 Las flechas apuntan a las dependencias de cada componente.
 
-![Componentes de HU-12 · Controlar el descanso entre series](componentes.svg)
+![Components · HU-12 · Manage rest between sets](componentes.svg)
 
 ### Secuencia
 
 Las líneas de vida usan los mismos identificadores del catálogo. El flujo se lee de arriba abajo.
 
-![Secuencia de HU-12 · Controlar el descanso entre series](secuencia.svg)
+![Sequence · HU-12 · Manage rest between sets](secuencia.svg)
 
 ### Paquetes
 
 Los paquetes agrupan los componentes por responsabilidad.
 
-![Paquetes de HU-12 · Controlar el descanso entre series](paquetes.svg)
+![Packages · HU-12 · Manage rest between sets](paquetes.svg)

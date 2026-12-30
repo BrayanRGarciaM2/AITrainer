@@ -8,7 +8,7 @@
 
 ## Caso de uso CU-27
 
-![Caso de uso de HU-27 · Comprobar el estado del guardado](caso-de-uso.svg)
+![Use case · HU-27 · Check save status](caso-de-uso.svg)
 
 [Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-27.drawio)
 
@@ -72,9 +72,9 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 [Catálogo de componentes](../../arquitectura/README.md) · [Definición JSON](../../arquitectura/componentes.json)
 
-**Coordinación.** C06 · Gestión de respaldos.
+**Coordinación.** C06 · Backup Management.
 
-**Componentes participantes.** C01 · Interfaz de usuario, C14 · Almacén local, C16 · Archivos locales.
+**Componentes participantes.** C01 · User Interface, C14 · Local Storage, C16 · Local Files.
 
 [Vista general del frontend](../../README.md) · [Catálogo de paquetes](../../arquitectura/paquetes.json)
 
@@ -82,16 +82,16 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 Las flechas apuntan a las dependencias de cada componente.
 
-![Componentes de HU-27 · Comprobar el estado del guardado](componentes.svg)
+![Components · HU-27 · Check save status](componentes.svg)
 
 ### Secuencia
 
 Las líneas de vida usan los mismos identificadores del catálogo. El flujo se lee de arriba abajo.
 
-![Secuencia de HU-27 · Comprobar el estado del guardado](secuencia.svg)
+![Sequence · HU-27 · Check save status](secuencia.svg)
 
 ### Paquetes
 
 Los paquetes agrupan los componentes por responsabilidad.
 
-![Paquetes de HU-27 · Comprobar el estado del guardado](paquetes.svg)
+![Packages · HU-27 · Check save status](paquetes.svg)

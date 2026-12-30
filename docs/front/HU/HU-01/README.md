@@ -8,7 +8,7 @@
 
 ## Caso de uso CU-01
 
-![Caso de uso de HU-01 · Consultar la próxima rutina](caso-de-uso.svg)
+![Use case · HU-01 · View the next routine](caso-de-uso.svg)
 
 [Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-01.drawio)
 
@@ -72,9 +72,9 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 [Catálogo de componentes](../../arquitectura/README.md) · [Definición JSON](../../arquitectura/componentes.json)
 
-**Coordinación.** C02 · Gestión de rutinas.
+**Coordinación.** C02 · Routine Management.
 
-**Componentes participantes.** C01 · Interfaz de usuario, C08 · Reglas del ciclo, C14 · Almacén local.
+**Componentes participantes.** C01 · User Interface, C08 · Cycle Rules, C14 · Local Storage.
 
 [Vista general del frontend](../../README.md) · [Catálogo de paquetes](../../arquitectura/paquetes.json)
 
@@ -82,16 +82,16 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 Las flechas apuntan a las dependencias de cada componente.
 
-![Componentes de HU-01 · Consultar la próxima rutina](componentes.svg)
+![Components · HU-01 · View the next routine](componentes.svg)
 
 ### Secuencia
 
 Las líneas de vida usan los mismos identificadores del catálogo. El flujo se lee de arriba abajo.
 
-![Secuencia de HU-01 · Consultar la próxima rutina](secuencia.svg)
+![Sequence · HU-01 · View the next routine](secuencia.svg)
 
 ### Paquetes
 
 Los paquetes agrupan los componentes por responsabilidad.
 
-![Paquetes de HU-01 · Consultar la próxima rutina](paquetes.svg)
+![Packages · HU-01 · View the next routine](paquetes.svg)

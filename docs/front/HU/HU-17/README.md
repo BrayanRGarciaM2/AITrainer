@@ -8,7 +8,7 @@
 
 ## Caso de uso CU-17
 
-![Caso de uso de HU-17 · Decidir si una sesión parcial cuenta](caso-de-uso.svg)
+![Use case · HU-17 · Decide if a partial workout counts](caso-de-uso.svg)
 
 [Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-17.drawio)
 
@@ -72,9 +72,9 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 [Catálogo de componentes](../../arquitectura/README.md) · [Definición JSON](../../arquitectura/componentes.json)
 
-**Coordinación.** C03 · Gestión de sesiones.
+**Coordinación.** C03 · Session Management.
 
-**Componentes participantes.** C01 · Interfaz de usuario, C08 · Reglas del ciclo, C14 · Almacén local.
+**Componentes participantes.** C01 · User Interface, C08 · Cycle Rules, C14 · Local Storage.
 
 [Vista general del frontend](../../README.md) · [Catálogo de paquetes](../../arquitectura/paquetes.json)
 
@@ -82,16 +82,16 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 Las flechas apuntan a las dependencias de cada componente.
 
-![Componentes de HU-17 · Decidir si una sesión parcial cuenta](componentes.svg)
+![Components · HU-17 · Decide if a partial workout counts](componentes.svg)
 
 ### Secuencia
 
 Las líneas de vida usan los mismos identificadores del catálogo. El flujo se lee de arriba abajo.
 
-![Secuencia de HU-17 · Decidir si una sesión parcial cuenta](secuencia.svg)
+![Sequence · HU-17 · Decide if a partial workout counts](secuencia.svg)
 
 ### Paquetes
 
 Los paquetes agrupan los componentes por responsabilidad.
 
-![Paquetes de HU-17 · Decidir si una sesión parcial cuenta](paquetes.svg)
+![Packages · HU-17 · Decide if a partial workout counts](paquetes.svg)

@@ -2,6 +2,8 @@
 
 Este diseño describe el cliente local. La elección de móvil, web o ambas plataformas queda abierta. Las vistas de presentación y el acceso a las capacidades del dispositivo se adaptarán al entorno elegido. Las reglas del entrenamiento son las mismas.
 
+Los diagramas y las pestañas de draw.io están en inglés. Las historias y sus criterios de aceptación permanecen en español. La [tabla de paquetes](arquitectura/Paquetes.md#nombres-canónicos) recoge los nombres completos del diseño.
+
 ## Diagramas generales
 
 | Vista | Diagrama | Edición | Catálogo |
@@ -16,10 +18,10 @@ Este diseño describe el cliente local. La elección de móvil, web o ambas plat
 
 ## Cómo interpretar el alcance
 
-- **P01 · Presentación** recoge las acciones y comunica los resultados. La navegación concreta se decidirá al elegir la plataforma.
-- **P02 · Aplicación** coordina los casos de uso. Es el único paquete con una reserva para una eventual integración externa.
-- **P03 · Dominio** resuelve las reglas con los datos que recibe. El ciclo, los tiempos y las asociaciones musculares son independientes de la plataforma.
-- **P04 · Recursos locales** concentra el almacenamiento, los archivos, el atlas y los servicios del dispositivo. El comportamiento depende de las capacidades y permisos disponibles.
+- **P01 · `aitrainer.front.presentation`** recoge las acciones y comunica los resultados. La navegación concreta se decidirá al elegir la plataforma.
+- **P02 · `aitrainer.front.application`** coordina los casos de uso. Es el único paquete con una reserva para una eventual integración externa.
+- **P03 · `aitrainer.front.domain`** resuelve las reglas con los datos que recibe. El ciclo, los tiempos y las asociaciones musculares son independientes de la plataforma.
+- **P04 · `aitrainer.front.local`** concentra el almacenamiento, los archivos, el atlas y los servicios del dispositivo. El comportamiento depende de las capacidades y permisos disponibles.
 
 **BE-EXT** es un destino externo opcional e inactivo. La línea de puntos ámbar de las vistas generales indica la frontera prevista. Ninguna historia actual depende de esa conexión. Los diagramas de secuencia describen solo el funcionamiento local. No se han definido servicios, contratos ni almacenamiento remoto.
 

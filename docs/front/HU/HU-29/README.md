@@ -8,7 +8,7 @@
 
 ## Caso de uso CU-29
 
-![Caso de uso de HU-29 · Hacer el calentamiento guiado](caso-de-uso.svg)
+![Use case · HU-29 · Follow a guided warm-up](caso-de-uso.svg)
 
 [Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-29.drawio)
 
@@ -106,9 +106,9 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 [Catálogo de componentes](../../arquitectura/README.md) · [Definición JSON](../../arquitectura/componentes.json)
 
-**Coordinación.** C07 · Preparación muscular.
+**Coordinación.** C07 · Muscle Preparation.
 
-**Componentes participantes.** C01 · Interfaz de usuario, C13 · Modelo muscular, C14 · Almacén local.
+**Componentes participantes.** C01 · User Interface, C13 · Muscle Model, C14 · Local Storage.
 
 [Vista general del frontend](../../README.md) · [Catálogo de paquetes](../../arquitectura/paquetes.json)
 
@@ -116,16 +116,16 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 Las flechas apuntan a las dependencias de cada componente.
 
-![Componentes de HU-29 · Hacer el calentamiento guiado](componentes.svg)
+![Components · HU-29 · Follow a guided warm-up](componentes.svg)
 
 ### Secuencia
 
 Las líneas de vida usan los mismos identificadores del catálogo. El flujo se lee de arriba abajo.
 
-![Secuencia de HU-29 · Hacer el calentamiento guiado](secuencia.svg)
+![Sequence · HU-29 · Follow a guided warm-up](secuencia.svg)
 
 ### Paquetes
 
 Los paquetes agrupan los componentes por responsabilidad.
 
-![Paquetes de HU-29 · Hacer el calentamiento guiado](paquetes.svg)
+![Packages · HU-29 · Follow a guided warm-up](paquetes.svg)

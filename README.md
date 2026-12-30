@@ -37,7 +37,7 @@ La [HU-29](docs/front/HU/HU-29/README.md) identifica los músculos que trabajan 
 
 ## Cómo leer y editar los diagramas
 
-Cada historia tiene cuatro vistas UML de alto nivel. El caso de uso muestra el objetivo de la persona que entrena. La flecha «include» apunta a una acción necesaria y «extend» al caso que se amplía bajo una condición. La secuencia muestra los intercambios del flujo principal de arriba abajo y explica la alternativa al pie. Los componentes describen responsabilidades y las dependencias entre ellas. Los paquetes agrupan responsabilidades relacionadas, con flechas hacia los grupos de los que dependen. Las fronteras lógicas pueden convivir en una sola aplicación local.
+Cada historia tiene cuatro vistas UML de alto nivel en inglés. Los identificadores enlazan los diagramas con las historias en español. El caso de uso muestra el objetivo de la persona que entrena. La flecha «include» apunta a una acción necesaria y «extend» al caso que se amplía bajo una condición. La secuencia muestra los intercambios del flujo principal de arriba abajo y explica la alternativa al pie. Los componentes describen responsabilidades y las dependencias entre ellas. Los paquetes agrupan responsabilidades relacionadas, con flechas hacia los grupos de los que dependen. Las fronteras lógicas pueden convivir en una sola aplicación local.
 
 En la ficha de la historia, descarga el archivo .drawio y ábrelo en draw.io mediante **Archivo → Abrir desde → Dispositivo**. Cada vista ocupa una pestaña. Si modificas una vista, exporta también el SVG de esa pestaña con el mismo nombre para actualizar la previsualización en GitHub.
 

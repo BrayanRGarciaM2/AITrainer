@@ -1,11 +1,11 @@
 {
-  "version": 1,
+  "version": 2,
   "alcance": "Frontend",
   "plataforma": "Por definir. El modelo lógico se aplica a móvil, web o ambas.",
   "fuente": "componentes.json",
   "paquetes": {
     "P01": {
-      "nombre": "Presentación",
+      "nombre": "aitrainer.front.presentation",
       "responsabilidad": "Presenta la información del entrenamiento, recoge las acciones de la persona y comunica el resultado.",
       "criterioDePertenencia": "Agrupa vistas, controles y estados visibles. Delega las decisiones sobre el entrenamiento en Aplicación.",
       "componentes": [
@@ -13,10 +13,11 @@
       ],
       "dependeDe": [
         "P02"
-      ]
+      ],
+      "nombreEs": "Presentación"
     },
     "P02": {
-      "nombre": "Aplicación",
+      "nombre": "aitrainer.front.application",
       "responsabilidad": "Coordina las acciones de cada historia, solicita decisiones al dominio y gestiona los recursos locales necesarios.",
       "criterioDePertenencia": "Agrupa los componentes que ordenan las colaboraciones de un caso de uso y devuelven su resultado a Presentación.",
       "componentes": [
@@ -30,10 +31,11 @@
       "dependeDe": [
         "P03",
         "P04"
-      ]
+      ],
+      "nombreEs": "Aplicación"
     },
     "P03": {
-      "nombre": "Dominio",
+      "nombre": "aitrainer.front.domain",
       "responsabilidad": "Determina las reglas del ciclo, las sesiones, el tiempo, el progreso, el intercambio de datos y la preparación muscular.",
       "criterioDePertenencia": "Agrupa las decisiones que pueden calcularse con los datos recibidos, independientemente de la interfaz, el almacenamiento o los permisos del dispositivo.",
       "componentes": [
@@ -44,10 +46,11 @@
         "C12",
         "C13"
       ],
-      "dependeDe": []
+      "dependeDe": [],
+      "nombreEs": "Dominio"
     },
     "P04": {
-      "nombre": "Recursos locales",
+      "nombre": "aitrainer.front.local",
       "responsabilidad": "Proporciona almacenamiento, acceso a archivos, capacidades del dispositivo y datos del atlas corporal.",
       "criterioDePertenencia": "Agrupa los recursos que el cliente consulta o modifica de forma local. Aísla las diferencias de acceso y permisos de cada plataforma.",
       "componentes": [
@@ -56,7 +59,8 @@
         "C16",
         "C17"
       ],
-      "dependeDe": []
+      "dependeDe": [],
+      "nombreEs": "Recursos locales"
     }
   },
   "dependencias": [
@@ -1018,5 +1022,6 @@
       "activa": false,
       "descripcion": "Reserva conceptual para una posible integración desde Aplicación. Todas las historias actuales funcionan con recursos locales."
     }
-  ]
+  ],
+  "idiomaDiagramas": "en"
 }

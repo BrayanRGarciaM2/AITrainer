@@ -8,7 +8,7 @@
 
 ## Caso de uso CU-02
 
-![Caso de uso de HU-02 · Iniciar una rutina](caso-de-uso.svg)
+![Use case · HU-02 · Start a routine](caso-de-uso.svg)
 
 [Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-02.drawio)
 
@@ -72,9 +72,9 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 [Catálogo de componentes](../../arquitectura/README.md) · [Definición JSON](../../arquitectura/componentes.json)
 
-**Coordinación.** C03 · Gestión de sesiones.
+**Coordinación.** C03 · Session Management.
 
-**Componentes participantes.** C01 · Interfaz de usuario, C09 · Reglas de sesión, C14 · Almacén local.
+**Componentes participantes.** C01 · User Interface, C09 · Session Rules, C14 · Local Storage.
 
 [Vista general del frontend](../../README.md) · [Catálogo de paquetes](../../arquitectura/paquetes.json)
 
@@ -82,16 +82,16 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 Las flechas apuntan a las dependencias de cada componente.
 
-![Componentes de HU-02 · Iniciar una rutina](componentes.svg)
+![Components · HU-02 · Start a routine](componentes.svg)
 
 ### Secuencia
 
 Las líneas de vida usan los mismos identificadores del catálogo. El flujo se lee de arriba abajo.
 
-![Secuencia de HU-02 · Iniciar una rutina](secuencia.svg)
+![Sequence · HU-02 · Start a routine](secuencia.svg)
 
 ### Paquetes
 
 Los paquetes agrupan los componentes por responsabilidad.
 
-![Paquetes de HU-02 · Iniciar una rutina](paquetes.svg)
+![Packages · HU-02 · Start a routine](paquetes.svg)

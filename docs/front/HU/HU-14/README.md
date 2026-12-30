@@ -8,7 +8,7 @@
 
 ## Caso de uso CU-14
 
-![Caso de uso de HU-14 · Reiniciar el reloj de la sesión](caso-de-uso.svg)
+![Use case · HU-14 · Reset the session clock](caso-de-uso.svg)
 
 [Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-14.drawio)
 
@@ -72,9 +72,9 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 [Catálogo de componentes](../../arquitectura/README.md) · [Definición JSON](../../arquitectura/componentes.json)
 
-**Coordinación.** C04 · Gestión del tiempo.
+**Coordinación.** C04 · Time Management.
 
-**Componentes participantes.** C01 · Interfaz de usuario, C10 · Reglas de tiempo, C14 · Almacén local, C15 · Servicios del dispositivo.
+**Componentes participantes.** C01 · User Interface, C10 · Timing Rules, C14 · Local Storage, C15 · Device Services.
 
 [Vista general del frontend](../../README.md) · [Catálogo de paquetes](../../arquitectura/paquetes.json)
 
@@ -82,16 +82,16 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 Las flechas apuntan a las dependencias de cada componente.
 
-![Componentes de HU-14 · Reiniciar el reloj de la sesión](componentes.svg)
+![Components · HU-14 · Reset the session clock](componentes.svg)
 
 ### Secuencia
 
 Las líneas de vida usan los mismos identificadores del catálogo. El flujo se lee de arriba abajo.
 
-![Secuencia de HU-14 · Reiniciar el reloj de la sesión](secuencia.svg)
+![Sequence · HU-14 · Reset the session clock](secuencia.svg)
 
 ### Paquetes
 
 Los paquetes agrupan los componentes por responsabilidad.
 
-![Paquetes de HU-14 · Reiniciar el reloj de la sesión](paquetes.svg)
+![Packages · HU-14 · Reset the session clock](paquetes.svg)

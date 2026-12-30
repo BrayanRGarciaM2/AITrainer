@@ -8,7 +8,7 @@
 
 ## Caso de uso CU-19
 
-![Caso de uso de HU-19 · Registrar una revisión de progreso](caso-de-uso.svg)
+![Use case · HU-19 · Record a progress check-in](caso-de-uso.svg)
 
 [Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-19.drawio)
 
@@ -72,9 +72,9 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 [Catálogo de componentes](../../arquitectura/README.md) · [Definición JSON](../../arquitectura/componentes.json)
 
-**Coordinación.** C05 · Seguimiento del progreso.
+**Coordinación.** C05 · Progress Tracking.
 
-**Componentes participantes.** C01 · Interfaz de usuario, C11 · Reglas de progreso, C14 · Almacén local.
+**Componentes participantes.** C01 · User Interface, C11 · Progress Rules, C14 · Local Storage.
 
 [Vista general del frontend](../../README.md) · [Catálogo de paquetes](../../arquitectura/paquetes.json)
 
@@ -82,16 +82,16 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 Las flechas apuntan a las dependencias de cada componente.
 
-![Componentes de HU-19 · Registrar una revisión de progreso](componentes.svg)
+![Components · HU-19 · Record a progress check-in](componentes.svg)
 
 ### Secuencia
 
 Las líneas de vida usan los mismos identificadores del catálogo. El flujo se lee de arriba abajo.
 
-![Secuencia de HU-19 · Registrar una revisión de progreso](secuencia.svg)
+![Sequence · HU-19 · Record a progress check-in](secuencia.svg)
 
 ### Paquetes
 
 Los paquetes agrupan los componentes por responsabilidad.
 
-![Paquetes de HU-19 · Registrar una revisión de progreso](paquetes.svg)
+![Packages · HU-19 · Record a progress check-in](paquetes.svg)

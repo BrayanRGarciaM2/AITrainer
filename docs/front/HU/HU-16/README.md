@@ -8,7 +8,7 @@
 
 ## Caso de uso CU-16
 
-![Caso de uso de HU-16 · Revisar el resumen y la fecha](caso-de-uso.svg)
+![Use case · HU-16 · Review the summary and date](caso-de-uso.svg)
 
 [Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-16.drawio)
 
@@ -66,9 +66,9 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 [Catálogo de componentes](../../arquitectura/README.md) · [Definición JSON](../../arquitectura/componentes.json)
 
-**Coordinación.** C03 · Gestión de sesiones.
+**Coordinación.** C03 · Session Management.
 
-**Componentes participantes.** C01 · Interfaz de usuario, C09 · Reglas de sesión, C14 · Almacén local.
+**Componentes participantes.** C01 · User Interface, C09 · Session Rules, C14 · Local Storage.
 
 [Vista general del frontend](../../README.md) · [Catálogo de paquetes](../../arquitectura/paquetes.json)
 
@@ -76,16 +76,16 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 Las flechas apuntan a las dependencias de cada componente.
 
-![Componentes de HU-16 · Revisar el resumen y la fecha](componentes.svg)
+![Components · HU-16 · Review the summary and date](componentes.svg)
 
 ### Secuencia
 
 Las líneas de vida usan los mismos identificadores del catálogo. El flujo se lee de arriba abajo.
 
-![Secuencia de HU-16 · Revisar el resumen y la fecha](secuencia.svg)
+![Sequence · HU-16 · Review the summary and date](secuencia.svg)
 
 ### Paquetes
 
 Los paquetes agrupan los componentes por responsabilidad.
 
-![Paquetes de HU-16 · Revisar el resumen y la fecha](paquetes.svg)
+![Packages · HU-16 · Review the summary and date](paquetes.svg)

@@ -19,7 +19,7 @@ Maqueta estática con datos de Superior A del plan de ejemplo. El resaltado iden
 
 ## Caso de uso CU-30
 
-![Caso de uso de HU-30 · Consultar el mapa muscular](caso-de-uso.svg)
+![Use case · HU-30 · View the muscle map](caso-de-uso.svg)
 
 [Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-30.drawio)
 
@@ -107,9 +107,9 @@ Cada criterio define un escenario pendiente de automatización y ejecución. Las
 
 [Catálogo de componentes](../../arquitectura/README.md) · [Definición JSON](../../arquitectura/componentes.json)
 
-**Coordinación.** C07 · Preparación muscular.
+**Coordinación.** C07 · Muscle Preparation.
 
-**Componentes participantes.** C01 · Interfaz de usuario, C13 · Modelo muscular, C14 · Almacén local, C17 · Atlas corporal.
+**Componentes participantes.** C01 · User Interface, C13 · Muscle Model, C14 · Local Storage, C17 · Anatomical Atlas.
 
 [Vista general del frontend](../../README.md) · [Catálogo de paquetes](../../arquitectura/paquetes.json)
 
@@ -117,16 +117,16 @@ Cada criterio define un escenario pendiente de automatización y ejecución. Las
 
 Las flechas apuntan a las dependencias de cada componente.
 
-![Componentes de HU-30 · Consultar el mapa muscular](componentes.svg)
+![Components · HU-30 · View the muscle map](componentes.svg)
 
 ### Secuencia
 
 Las líneas de vida usan los mismos identificadores del catálogo. El flujo se lee de arriba abajo.
 
-![Secuencia de HU-30 · Consultar el mapa muscular](secuencia.svg)
+![Sequence · HU-30 · View the muscle map](secuencia.svg)
 
 ### Paquetes
 
 Los paquetes agrupan los componentes por responsabilidad.
 
-![Paquetes de HU-30 · Consultar el mapa muscular](paquetes.svg)
+![Packages · HU-30 · View the muscle map](paquetes.svg)

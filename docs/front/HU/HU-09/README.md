@@ -8,7 +8,7 @@
 
 ## Caso de uso CU-09
 
-![Caso de uso de HU-09 · Consultar la técnica](caso-de-uso.svg)
+![Use case · HU-09 · View exercise technique](caso-de-uso.svg)
 
 [Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-09.drawio)
 
@@ -72,9 +72,9 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 [Catálogo de componentes](../../arquitectura/README.md) · [Definición JSON](../../arquitectura/componentes.json)
 
-**Coordinación.** C03 · Gestión de sesiones.
+**Coordinación.** C03 · Session Management.
 
-**Componentes participantes.** C01 · Interfaz de usuario, C12 · Reglas de intercambio, C14 · Almacén local, C15 · Servicios del dispositivo.
+**Componentes participantes.** C01 · User Interface, C12 · Data Exchange Rules, C14 · Local Storage, C15 · Device Services.
 
 [Vista general del frontend](../../README.md) · [Catálogo de paquetes](../../arquitectura/paquetes.json)
 
@@ -82,16 +82,16 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 Las flechas apuntan a las dependencias de cada componente.
 
-![Componentes de HU-09 · Consultar la técnica](componentes.svg)
+![Components · HU-09 · View exercise technique](componentes.svg)
 
 ### Secuencia
 
 Las líneas de vida usan los mismos identificadores del catálogo. El flujo se lee de arriba abajo.
 
-![Secuencia de HU-09 · Consultar la técnica](secuencia.svg)
+![Sequence · HU-09 · View exercise technique](secuencia.svg)
 
 ### Paquetes
 
 Los paquetes agrupan los componentes por responsabilidad.
 
-![Paquetes de HU-09 · Consultar la técnica](paquetes.svg)
+![Packages · HU-09 · View exercise technique](paquetes.svg)

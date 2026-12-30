@@ -8,7 +8,7 @@
 
 ## Caso de uso CU-28
 
-![Caso de uso de HU-28 · Actualizar el plan desde JSON](caso-de-uso.svg)
+![Use case · HU-28 · Update the plan from JSON](caso-de-uso.svg)
 
 [Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-28.drawio)
 
@@ -66,9 +66,9 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 [Catálogo de componentes](../../arquitectura/README.md) · [Definición JSON](../../arquitectura/componentes.json)
 
-**Coordinación.** C02 · Gestión de rutinas.
+**Coordinación.** C02 · Routine Management.
 
-**Componentes participantes.** C01 · Interfaz de usuario, C12 · Reglas de intercambio, C14 · Almacén local, C16 · Archivos locales.
+**Componentes participantes.** C01 · User Interface, C12 · Data Exchange Rules, C14 · Local Storage, C16 · Local Files.
 
 [Vista general del frontend](../../README.md) · [Catálogo de paquetes](../../arquitectura/paquetes.json)
 
@@ -76,16 +76,16 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 Las flechas apuntan a las dependencias de cada componente.
 
-![Componentes de HU-28 · Actualizar el plan desde JSON](componentes.svg)
+![Components · HU-28 · Update the plan from JSON](componentes.svg)
 
 ### Secuencia
 
 Las líneas de vida usan los mismos identificadores del catálogo. El flujo se lee de arriba abajo.
 
-![Secuencia de HU-28 · Actualizar el plan desde JSON](secuencia.svg)
+![Sequence · HU-28 · Update the plan from JSON](secuencia.svg)
 
 ### Paquetes
 
 Los paquetes agrupan los componentes por responsabilidad.
 
-![Paquetes de HU-28 · Actualizar el plan desde JSON](paquetes.svg)
+![Packages · HU-28 · Update the plan from JSON](paquetes.svg)

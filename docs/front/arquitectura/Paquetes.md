@@ -8,31 +8,42 @@ Los cuatro paquetes agrupan los 17 componentes por responsabilidad. La misma dis
 
 ![Los cuatro paquetes del frontend y sus conexiones](paquetes.svg)
 
+## Nombres canónicos
+
+El campo `nombre` de cada paquete es su nombre completo en los diagramas. Cada identificador P01–P04 se conserva para la trazabilidad. El prefijo `aitrainer.front` identifica al cliente. Estos nombres definen la arquitectura lógica y aún no corresponden a paquetes instalados ni a rutas de código.
+
+| ID | Nombre del paquete | Responsabilidad |
+| --- | --- | --- |
+| P01 | `aitrainer.front.presentation` | Presentación |
+| P02 | `aitrainer.front.application` | Aplicación |
+| P03 | `aitrainer.front.domain` | Dominio |
+| P04 | `aitrainer.front.local` | Recursos locales |
+
 ## Pertenencia
 
-### P01 · Presentación
+### P01 · `aitrainer.front.presentation`
 
 Presenta la información del entrenamiento, recoge las acciones de la persona y comunica el resultado. Agrupa vistas, controles y estados visibles. Delega las decisiones sobre el entrenamiento en Aplicación.
 
-**C01** Interfaz de usuario
+**C01** User Interface
 
-### P02 · Aplicación
+### P02 · `aitrainer.front.application`
 
 Coordina las acciones de cada historia, solicita decisiones al dominio y gestiona los recursos locales necesarios. Agrupa los componentes que ordenan las colaboraciones de un caso de uso y devuelven su resultado a Presentación.
 
-**C02** Gestión de rutinas · **C03** Gestión de sesiones · **C04** Gestión del tiempo · **C05** Seguimiento del progreso · **C06** Gestión de respaldos · **C07** Preparación muscular
+**C02** Routine Management · **C03** Session Management · **C04** Time Management · **C05** Progress Tracking · **C06** Backup Management · **C07** Muscle Preparation
 
-### P03 · Dominio
+### P03 · `aitrainer.front.domain`
 
 Determina las reglas del ciclo, las sesiones, el tiempo, el progreso, el intercambio de datos y la preparación muscular. Agrupa las decisiones que pueden calcularse con los datos recibidos, independientemente de la interfaz, el almacenamiento o los permisos del dispositivo.
 
-**C08** Reglas del ciclo · **C09** Reglas de sesión · **C10** Reglas de tiempo · **C11** Reglas de progreso · **C12** Reglas de intercambio · **C13** Modelo muscular
+**C08** Cycle Rules · **C09** Session Rules · **C10** Timing Rules · **C11** Progress Rules · **C12** Data Exchange Rules · **C13** Muscle Model
 
-### P04 · Recursos locales
+### P04 · `aitrainer.front.local`
 
 Proporciona almacenamiento, acceso a archivos, capacidades del dispositivo y datos del atlas corporal. Agrupa los recursos que el cliente consulta o modifica de forma local. Aísla las diferencias de acceso y permisos de cada plataforma.
 
-**C14** Almacén local · **C15** Servicios del dispositivo · **C16** Archivos locales · **C17** Atlas corporal
+**C14** Local Storage · **C15** Device Services · **C16** Local Files · **C17** Anatomical Atlas
 
 ## Dependencias del frontend
 

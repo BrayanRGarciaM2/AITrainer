@@ -8,7 +8,7 @@
 
 ## Caso de uso CU-24
 
-![Caso de uso de HU-24 · Descargar una copia completa](caso-de-uso.svg)
+![Use case · HU-24 · Download a full backup](caso-de-uso.svg)
 
 [Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-24.drawio)
 
@@ -66,9 +66,9 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 [Catálogo de componentes](../../arquitectura/README.md) · [Definición JSON](../../arquitectura/componentes.json)
 
-**Coordinación.** C06 · Gestión de respaldos.
+**Coordinación.** C06 · Backup Management.
 
-**Componentes participantes.** C01 · Interfaz de usuario, C12 · Reglas de intercambio, C14 · Almacén local, C16 · Archivos locales.
+**Componentes participantes.** C01 · User Interface, C12 · Data Exchange Rules, C14 · Local Storage, C16 · Local Files.
 
 [Vista general del frontend](../../README.md) · [Catálogo de paquetes](../../arquitectura/paquetes.json)
 
@@ -76,16 +76,16 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 Las flechas apuntan a las dependencias de cada componente.
 
-![Componentes de HU-24 · Descargar una copia completa](componentes.svg)
+![Components · HU-24 · Download a full backup](componentes.svg)
 
 ### Secuencia
 
 Las líneas de vida usan los mismos identificadores del catálogo. El flujo se lee de arriba abajo.
 
-![Secuencia de HU-24 · Descargar una copia completa](secuencia.svg)
+![Sequence · HU-24 · Download a full backup](secuencia.svg)
 
 ### Paquetes
 
 Los paquetes agrupan los componentes por responsabilidad.
 
-![Paquetes de HU-24 · Descargar una copia completa](paquetes.svg)
+![Packages · HU-24 · Download a full backup](paquetes.svg)

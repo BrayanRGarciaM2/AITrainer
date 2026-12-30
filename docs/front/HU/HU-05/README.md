@@ -8,7 +8,7 @@
 
 ## Caso de uso CU-05
 
-![Caso de uso de HU-05 · Respaldar y descartar el borrador](caso-de-uso.svg)
+![Use case · HU-05 · Back up and discard a draft](caso-de-uso.svg)
 
 [Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-05.drawio)
 
@@ -72,9 +72,9 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 [Catálogo de componentes](../../arquitectura/README.md) · [Definición JSON](../../arquitectura/componentes.json)
 
-**Coordinación.** C03 · Gestión de sesiones.
+**Coordinación.** C03 · Session Management.
 
-**Componentes participantes.** C01 · Interfaz de usuario, C14 · Almacén local, C16 · Archivos locales.
+**Componentes participantes.** C01 · User Interface, C14 · Local Storage, C16 · Local Files.
 
 [Vista general del frontend](../../README.md) · [Catálogo de paquetes](../../arquitectura/paquetes.json)
 
@@ -82,16 +82,16 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 Las flechas apuntan a las dependencias de cada componente.
 
-![Componentes de HU-05 · Respaldar y descartar el borrador](componentes.svg)
+![Components · HU-05 · Back up and discard a draft](componentes.svg)
 
 ### Secuencia
 
 Las líneas de vida usan los mismos identificadores del catálogo. El flujo se lee de arriba abajo.
 
-![Secuencia de HU-05 · Respaldar y descartar el borrador](secuencia.svg)
+![Sequence · HU-05 · Back up and discard a draft](secuencia.svg)
 
 ### Paquetes
 
 Los paquetes agrupan los componentes por responsabilidad.
 
-![Paquetes de HU-05 · Respaldar y descartar el borrador](paquetes.svg)
+![Packages · HU-05 · Back up and discard a draft](paquetes.svg)

@@ -1,20 +1,20 @@
 {
-  "version": 2,
+  "version": 3,
   "alcance": "Frontend",
   "plataforma": "Por definir. El modelo lógico se aplica a móvil, web o ambas.",
   "catalogoDePaquetes": "paquetes.json",
   "paquetes": {
-    "P01": "Presentación",
-    "P02": "Aplicación",
-    "P03": "Dominio",
-    "P04": "Recursos locales"
+    "P01": "aitrainer.front.presentation",
+    "P02": "aitrainer.front.application",
+    "P03": "aitrainer.front.domain",
+    "P04": "aitrainer.front.local"
   },
   "componentes": {
     "C01": {
-      "nombre": "Interfaz de usuario",
+      "nombre": "User Interface",
       "paquete": "P01",
       "responsabilidad": "Presenta las vistas, recoge acciones y comunica resultados.",
-      "capacidad": "Interacción con la persona",
+      "capacidad": "User interaction",
       "dependeDe": [
         "C02",
         "C03",
@@ -22,25 +22,27 @@
         "C05",
         "C06",
         "C07"
-      ]
+      ],
+      "nombreEs": "Interfaz de usuario"
     },
     "C02": {
-      "nombre": "Gestión de rutinas",
+      "nombre": "Routine Management",
       "paquete": "P02",
       "responsabilidad": "Coordina la recomendación, la elección y la actualización del plan.",
-      "capacidad": "Rutinas y plan vigente",
+      "capacidad": "Routines and active plan",
       "dependeDe": [
         "C08",
         "C12",
         "C14",
         "C16"
-      ]
+      ],
+      "nombreEs": "Gestión de rutinas"
     },
     "C03": {
-      "nombre": "Gestión de sesiones",
+      "nombre": "Session Management",
       "paquete": "P02",
       "responsabilidad": "Coordina borradores, ejercicios, series, cierre y consulta del historial.",
-      "capacidad": "Sesión e historial",
+      "capacidad": "Workouts and history",
       "dependeDe": [
         "C08",
         "C09",
@@ -49,973 +51,1019 @@
         "C14",
         "C15",
         "C16"
-      ]
+      ],
+      "nombreEs": "Gestión de sesiones"
     },
     "C04": {
-      "nombre": "Gestión del tiempo",
+      "nombre": "Time Management",
       "paquete": "P02",
       "responsabilidad": "Coordina las cuentas, las preferencias del dispositivo y los avisos.",
-      "capacidad": "Temporizadores y avisos",
+      "capacidad": "Timers and alerts",
       "dependeDe": [
         "C10",
         "C14",
         "C15"
-      ]
+      ],
+      "nombreEs": "Gestión del tiempo"
     },
     "C05": {
-      "nombre": "Seguimiento del progreso",
+      "nombre": "Progress Tracking",
       "paquete": "P02",
       "responsabilidad": "Coordina revisiones, comparaciones y actividad complementaria.",
-      "capacidad": "Revisiones y actividad",
+      "capacidad": "Check-ins and activities",
       "dependeDe": [
         "C11",
         "C14"
-      ]
+      ],
+      "nombreEs": "Seguimiento del progreso"
     },
     "C06": {
-      "nombre": "Gestión de respaldos",
+      "nombre": "Backup Management",
       "paquete": "P02",
       "responsabilidad": "Coordina exportación, restauración, carpetas y estados de guardado.",
-      "capacidad": "Copias y recuperación",
+      "capacidad": "Backup and recovery",
       "dependeDe": [
         "C08",
         "C12",
         "C14",
         "C16"
-      ]
+      ],
+      "nombreEs": "Gestión de respaldos"
     },
     "C07": {
-      "nombre": "Preparación muscular",
+      "nombre": "Muscle Preparation",
       "paquete": "P02",
       "responsabilidad": "Coordina el mapa corporal y la guía de calentamiento de la sesión.",
-      "capacidad": "Mapa y calentamiento",
+      "capacidad": "Muscle map and warm-up",
       "dependeDe": [
         "C13",
         "C14",
         "C17"
-      ]
+      ],
+      "nombreEs": "Preparación muscular"
     },
     "C08": {
-      "nombre": "Reglas del ciclo",
+      "nombre": "Cycle Rules",
       "paquete": "P03",
       "responsabilidad": "Determina el paso del ciclo a partir de las sesiones válidas y la decisión de avance.",
-      "capacidad": "Continuidad del ciclo",
-      "dependeDe": []
+      "capacidad": "Routine progression",
+      "dependeDe": [],
+      "nombreEs": "Reglas del ciclo"
     },
     "C09": {
-      "nombre": "Reglas de sesión",
+      "nombre": "Session Rules",
       "paquete": "P03",
       "responsabilidad": "Valida rutinas, series, ediciones y cierre. Distingue borradores y registros históricos.",
-      "capacidad": "Validez de la sesión",
-      "dependeDe": []
+      "capacidad": "Workout validation",
+      "dependeDe": [],
+      "nombreEs": "Reglas de sesión"
     },
     "C10": {
-      "nombre": "Reglas de tiempo",
+      "nombre": "Timing Rules",
       "paquete": "P03",
       "responsabilidad": "Calcula duración, pausas, vencimientos y umbrales a partir de los instantes recibidos.",
-      "capacidad": "Cálculo de intervalos",
-      "dependeDe": []
+      "capacidad": "Interval calculations",
+      "dependeDe": [],
+      "nombreEs": "Reglas de tiempo"
     },
     "C11": {
-      "nombre": "Reglas de progreso",
+      "nombre": "Progress Rules",
       "paquete": "P03",
       "responsabilidad": "Calcula avisos de revisión, valida actividades y determina qué observaciones son comparables.",
-      "capacidad": "Criterios de progreso",
-      "dependeDe": []
+      "capacidad": "Progress assessment",
+      "dependeDe": [],
+      "nombreEs": "Reglas de progreso"
     },
     "C12": {
-      "nombre": "Reglas de intercambio",
+      "nombre": "Data Exchange Rules",
       "paquete": "P03",
       "responsabilidad": "Valida contenido externo, versiones, origen, enlaces y conflictos entre registros.",
-      "capacidad": "Compatibilidad de datos",
-      "dependeDe": []
+      "capacidad": "Data compatibility",
+      "dependeDe": [],
+      "nombreEs": "Reglas de intercambio"
     },
     "C13": {
-      "nombre": "Modelo muscular",
+      "nombre": "Muscle Model",
       "paquete": "P03",
       "responsabilidad": "Relaciona ejercicios y músculos, agrupa sin duplicar y selecciona pasos de calentamiento según su cobertura.",
-      "capacidad": "Músculos por ejercicio",
-      "dependeDe": []
+      "capacidad": "Muscles by exercise",
+      "dependeDe": [],
+      "nombreEs": "Modelo muscular"
     },
     "C14": {
-      "nombre": "Almacén local",
+      "nombre": "Local Storage",
       "paquete": "P04",
       "responsabilidad": "Conserva planes, sesiones, preferencias, progreso y resultados de guardado en el dispositivo.",
-      "capacidad": "Lectura y persistencia local",
-      "dependeDe": []
+      "capacidad": "On-device persistence",
+      "dependeDe": [],
+      "nombreEs": "Almacén local"
     },
     "C15": {
-      "nombre": "Servicios del dispositivo",
+      "nombre": "Device Services",
       "paquete": "P04",
       "responsabilidad": "Ofrece hora, permisos de pantalla, sonido y apertura voluntaria de enlaces.",
-      "capacidad": "Hora y capacidades locales",
-      "dependeDe": []
+      "capacidad": "Clock and device features",
+      "dependeDe": [],
+      "nombreEs": "Servicios del dispositivo"
     },
     "C16": {
-      "nombre": "Archivos locales",
+      "nombre": "Local Files",
       "paquete": "P04",
       "responsabilidad": "Lee o escribe archivos autorizados, inicia descargas y devuelve el resultado de cada operación.",
-      "capacidad": "Archivos y permisos",
-      "dependeDe": []
+      "capacidad": "File access and permissions",
+      "dependeDe": [],
+      "nombreEs": "Archivos locales"
     },
     "C17": {
-      "nombre": "Atlas corporal",
+      "nombre": "Anatomical Atlas",
       "paquete": "P04",
       "responsabilidad": "Relaciona cada músculo reconocido con regiones frontales o posteriores y sus etiquetas accesibles.",
-      "capacidad": "Regiones y etiquetas",
-      "dependeDe": []
+      "capacidad": "Body regions and labels",
+      "dependeDe": [],
+      "nombreEs": "Atlas corporal"
     }
   },
   "historias": {
     "HU-01": {
-      "titulo": "Consultar la próxima rutina",
+      "titulo": "View the next routine",
       "interfaz": "C01",
       "coordinador": "C02",
-      "accion": "Calcular sugerencia",
+      "accion": "Get recommendation",
       "colaboraciones": [
         {
           "componente": "C14",
-          "solicitud": "Leer ciclo y sesiones guardadas",
-          "respuesta": "Historial y plan vigente"
+          "solicitud": "Read cycle and saved workouts",
+          "respuesta": "History and current plan"
         },
         {
           "componente": "C08",
-          "solicitud": "Resolver el siguiente paso",
-          "respuesta": "Rutina, motivo y próximos pasos"
+          "solicitud": "Determine next step",
+          "respuesta": "Routine, reason and preview"
         }
       ],
-      "resultado": "Mostrar propuesta y pasos siguientes",
+      "resultado": "Show the next routine and cycle preview",
       "alternativa": {
-        "condicion": "Sin historial válido",
-        "respuesta": "Ofrecer el primer paso del ciclo"
-      }
+        "condicion": "No valid workout history",
+        "respuesta": "Offer the first routine in the cycle"
+      },
+      "tituloEs": "Consultar la próxima rutina"
     },
     "HU-02": {
-      "titulo": "Iniciar una rutina",
+      "titulo": "Start a routine",
       "interfaz": "C01",
       "coordinador": "C03",
-      "accion": "Abrir rutina elegida",
+      "accion": "Open selected routine",
       "colaboraciones": [
         {
           "componente": "C14",
-          "solicitud": "Consultar plantilla y versión",
-          "respuesta": "Rutina elegida"
+          "solicitud": "Read template and version",
+          "respuesta": "Selected routine"
         },
         {
           "componente": "C09",
-          "solicitud": "Validar ejercicios y series",
-          "respuesta": "Plantilla válida"
+          "solicitud": "Check exercises and sets",
+          "respuesta": "Valid template"
         },
         {
           "componente": "C14",
-          "solicitud": "Guardar identidad y copia",
-          "respuesta": "Borrador creado"
+          "solicitud": "Save ID and plan snapshot",
+          "respuesta": "Draft created"
         }
       ],
-      "resultado": "Mostrar ejercicios y opción de calentamiento",
+      "resultado": "Show exercises and warm-up options",
       "alternativa": {
-        "condicion": "Plantilla incompleta",
-        "respuesta": "Explicar el problema sin iniciar la sesión"
-      }
+        "condicion": "Incomplete routine template",
+        "respuesta": "Explain what is missing and leave the session unopened"
+      },
+      "tituloEs": "Iniciar una rutina"
     },
     "HU-03": {
-      "titulo": "Elegir otra rutina",
+      "titulo": "Choose a different routine",
       "interfaz": "C01",
       "coordinador": "C02",
-      "accion": "Confirmar elección",
+      "accion": "Confirm selection",
       "colaboraciones": [
         {
           "componente": "C14",
-          "solicitud": "Consultar el plan vigente",
-          "respuesta": "Opciones disponibles"
+          "solicitud": "Read active plan",
+          "respuesta": "Available routines"
         },
         {
           "componente": "C08",
-          "solicitud": "Evaluar elección manual",
-          "respuesta": "Selección sin avance"
+          "solicitud": "Check manual choice",
+          "respuesta": "Cycle unchanged"
         },
         {
           "componente": "C14",
-          "solicitud": "Conservar elección previa al inicio",
-          "respuesta": "Opción elegida"
+          "solicitud": "Store pre-session choice",
+          "respuesta": "Selected option"
         }
       ],
-      "resultado": "Mostrar la elección para iniciar",
+      "resultado": "Show the selected routine",
       "alternativa": {
-        "condicion": "Se cancela el cambio",
-        "respuesta": "Restablecer la sugerencia original"
-      }
+        "condicion": "The user cancels the change",
+        "respuesta": "Restore the original recommendation"
+      },
+      "tituloEs": "Elegir otra rutina"
     },
     "HU-04": {
-      "titulo": "Retomar un borrador",
+      "titulo": "Resume a draft",
       "interfaz": "C01",
       "coordinador": "C03",
-      "accion": "Recuperar sesión",
+      "accion": "Restore session",
       "colaboraciones": [
         {
           "componente": "C14",
-          "solicitud": "Recuperar el borrador",
-          "respuesta": "Sesión y tiempos"
+          "solicitud": "Restore draft",
+          "respuesta": "Session and timer data"
         },
         {
           "componente": "C15",
-          "solicitud": "Consultar la hora",
-          "respuesta": "Instante actual"
+          "solicitud": "Read clock",
+          "respuesta": "Current time"
         },
         {
           "componente": "C10",
-          "solicitud": "Reconstruir las cuentas",
-          "respuesta": "Tiempos recuperados"
+          "solicitud": "Rebuild timers",
+          "respuesta": "Restored timers"
         }
       ],
-      "resultado": "Mostrar ejercicio o resumen recuperado",
+      "resultado": "Show the saved exercise or summary",
       "alternativa": {
-        "condicion": "Borrador incompatible",
-        "respuesta": "Avisar y conservar el original sin sustituirlo"
-      }
+        "condicion": "Incompatible draft",
+        "respuesta": "Warn the user and keep the original draft intact"
+      },
+      "tituloEs": "Retomar un borrador"
     },
     "HU-05": {
-      "titulo": "Respaldar y descartar el borrador",
+      "titulo": "Back up and discard a draft",
       "interfaz": "C01",
       "coordinador": "C03",
-      "accion": "Confirmar descarte",
+      "accion": "Confirm discard",
       "colaboraciones": [
         {
           "componente": "C14",
-          "solicitud": "Reunir copia y borrador",
-          "respuesta": "Datos disponibles"
+          "solicitud": "Collect draft and history",
+          "respuesta": "Backup data"
         },
         {
           "componente": "C16",
-          "solicitud": "Iniciar la descarga",
-          "respuesta": "Descarga iniciada"
+          "solicitud": "Start download",
+          "respuesta": "Download started"
         },
         {
           "componente": "C14",
-          "solicitud": "Retirar el borrador confirmado",
-          "respuesta": "Descarte registrado"
+          "solicitud": "Remove confirmed draft",
+          "respuesta": "Draft discarded"
         }
       ],
-      "resultado": "Informar de descarga iniciada y descarte",
+      "resultado": "Report download start and draft removal",
       "alternativa": {
-        "condicion": "Descarga no iniciada",
-        "respuesta": "Mantener la sesión recuperable y mostrar el error"
-      }
+        "condicion": "The download cannot start",
+        "respuesta": "Keep the session available and show the error"
+      },
+      "tituloEs": "Respaldar y descartar el borrador"
     },
     "HU-06": {
-      "titulo": "Temporizar el calentamiento",
+      "titulo": "Time the warm-up",
       "interfaz": "C01",
       "coordinador": "C04",
-      "accion": "Elegir duración",
+      "accion": "Choose duration",
       "colaboraciones": [
         {
           "componente": "C15",
-          "solicitud": "Consultar el reloj",
-          "respuesta": "Inicio de la cuenta"
+          "solicitud": "Read clock",
+          "respuesta": "Start time"
         },
         {
           "componente": "C10",
-          "solicitud": "Calcular fin de la cuenta",
-          "respuesta": "Vencimiento previsto"
+          "solicitud": "Calculate end time",
+          "respuesta": "Scheduled end"
         },
         {
           "componente": "C14",
-          "solicitud": "Guardar cuenta de calentamiento",
-          "respuesta": "Cuenta disponible"
+          "solicitud": "Save warm-up timer",
+          "respuesta": "Timer available"
         }
       ],
-      "resultado": "Presentar primer ejercicio de fuerza",
+      "resultado": "Show the first strength exercise",
       "alternativa": {
-        "condicion": "Ya se calentó",
-        "respuesta": "Pasar al ejercicio sin iniciar un intervalo"
-      }
+        "condicion": "The user has already warmed up",
+        "respuesta": "Go to the first exercise without starting a timer"
+      },
+      "tituloEs": "Temporizar el calentamiento"
     },
     "HU-07": {
-      "titulo": "Ajustar el sonido y la pantalla",
+      "titulo": "Adjust sound and display",
       "interfaz": "C01",
       "coordinador": "C04",
-      "accion": "Aplicar cambios",
+      "accion": "Apply preferences",
       "colaboraciones": [
         {
           "componente": "C15",
-          "solicitud": "Consultar permisos y avisos",
-          "respuesta": "Capacidades actuales"
+          "solicitud": "Check permissions and alerts",
+          "respuesta": "Available features"
         },
         {
           "componente": "C14",
-          "solicitud": "Guardar preferencias",
-          "respuesta": "Opciones guardadas"
+          "solicitud": "Save preferences",
+          "respuesta": "Settings saved"
         }
       ],
-      "resultado": "Indicar opciones activas",
+      "resultado": "Show active preferences",
       "alternativa": {
-        "condicion": "Permiso rechazado",
-        "respuesta": "Informar de la limitación y permitir el registro"
-      }
+        "condicion": "The device denies permission",
+        "respuesta": "Explain the limitation and let the user keep logging sets"
+      },
+      "tituloEs": "Ajustar el sonido y la pantalla"
     },
     "HU-08": {
-      "titulo": "Seguir la guía de ejercicios",
+      "titulo": "Follow the exercise guide",
       "interfaz": "C01",
       "coordinador": "C03",
-      "accion": "Cambiar de ejercicio",
+      "accion": "Switch exercises",
       "colaboraciones": [
         {
           "componente": "C14",
-          "solicitud": "Consultar posición y resultados",
-          "respuesta": "Ejercicio y series"
+          "solicitud": "Read position and results",
+          "respuesta": "Exercise and sets"
         },
         {
           "componente": "C09",
-          "solicitud": "Calcular avance",
-          "respuesta": "Progreso por ejercicio"
+          "solicitud": "Calculate progress",
+          "respuesta": "Progress by exercise"
         },
         {
           "componente": "C14",
-          "solicitud": "Guardar nueva posición",
-          "respuesta": "Borrador actualizado"
+          "solicitud": "Save position",
+          "respuesta": "Draft updated"
         }
       ],
-      "resultado": "Mostrar ejercicio y registros realizados",
+      "resultado": "Show exercise and completed sets",
       "alternativa": {
-        "condicion": "Fin del recorrido",
-        "respuesta": "Ofrecer revisión sin guardar automáticamente"
-      }
+        "condicion": "End of the routine",
+        "respuesta": "Offer to review the session before saving it"
+      },
+      "tituloEs": "Seguir la guía de ejercicios"
     },
     "HU-09": {
-      "titulo": "Consultar la técnica",
+      "titulo": "View exercise technique",
       "interfaz": "C01",
       "coordinador": "C03",
-      "accion": "Consultar la ficha",
+      "accion": "Open instructions",
       "colaboraciones": [
         {
           "componente": "C14",
-          "solicitud": "Consultar la técnica",
-          "respuesta": "Ficha de la sesión"
+          "solicitud": "Read exercise instructions",
+          "respuesta": "Local guide"
         },
         {
           "componente": "C12",
-          "solicitud": "Validar el enlace elegido",
-          "respuesta": "Referencia válida"
+          "solicitud": "Check selected link",
+          "respuesta": "Safe link"
         },
         {
           "componente": "C15",
-          "solicitud": "Abrir enlace solicitado",
-          "respuesta": "Apertura solicitada"
+          "solicitud": "Open requested link",
+          "respuesta": "Open request sent"
         }
       ],
-      "resultado": "Mostrar guía y conservar el registro",
+      "resultado": "Show instructions and keep the current entry",
       "alternativa": {
-        "condicion": "Enlace ausente o no seguro",
-        "respuesta": "Mantener la guía local sin ofrecer navegación insegura"
-      }
+        "condicion": "Missing or unsafe link",
+        "respuesta": "Keep the local guide available and hide the unsafe link"
+      },
+      "tituloEs": "Consultar la técnica"
     },
     "HU-10": {
-      "titulo": "Registrar una serie",
+      "titulo": "Log a set",
       "interfaz": "C01",
       "coordinador": "C03",
-      "accion": "Enviar registro real",
+      "accion": "Submit result",
       "colaboraciones": [
         {
           "componente": "C14",
-          "solicitud": "Consultar la serie prevista",
-          "respuesta": "Unidad, carga y lado"
+          "solicitud": "Read planned set",
+          "respuesta": "Unit, load and side"
         },
         {
           "componente": "C09",
-          "solicitud": "Validar el resultado",
-          "respuesta": "Serie válida"
+          "solicitud": "Validate result",
+          "respuesta": "Valid set"
         },
         {
           "componente": "C10",
-          "solicitud": "Resolver descanso previsto",
-          "respuesta": "Duración programada"
+          "solicitud": "Determine rest time",
+          "respuesta": "Planned duration"
         },
         {
           "componente": "C14",
-          "solicitud": "Guardar serie e inicio de descanso",
-          "respuesta": "Registro confirmado"
+          "solicitud": "Save set and rest start time",
+          "respuesta": "Entry saved"
         }
       ],
-      "resultado": "Actualizar progreso y descanso",
+      "resultado": "Update progress and rest timer",
       "alternativa": {
-        "condicion": "Resultado inválido",
-        "respuesta": "Señalar el dato y conservar la edición sin iniciar descanso"
-      }
+        "condicion": "Invalid result",
+        "respuesta": "Identify the invalid field, keep the entry and leave the rest timer stopped"
+      },
+      "tituloEs": "Registrar una serie"
     },
     "HU-11": {
-      "titulo": "Editar u omitir una serie",
+      "titulo": "Edit or skip a set",
       "interfaz": "C01",
       "coordinador": "C03",
-      "accion": "Corregir u omitir",
+      "accion": "Edit or skip",
       "colaboraciones": [
         {
           "componente": "C14",
-          "solicitud": "Consultar la serie",
-          "respuesta": "Estado del borrador"
+          "solicitud": "Read set",
+          "respuesta": "Draft status"
         },
         {
           "componente": "C09",
-          "solicitud": "Validar edición u omisión",
-          "respuesta": "Resultado actualizado"
+          "solicitud": "Check edit or skip",
+          "respuesta": "Updated result"
         },
         {
           "componente": "C14",
-          "solicitud": "Sustituir el registro",
-          "respuesta": "Borrador actualizado"
+          "solicitud": "Replace entry",
+          "respuesta": "Draft updated"
         }
       ],
-      "resultado": "Mostrar corrección u omisión",
+      "resultado": "Show the updated or skipped set",
       "alternativa": {
-        "condicion": "Sesión terminada",
-        "respuesta": "Mostrar el registro en modo de consulta"
-      }
+        "condicion": "The session has ended",
+        "respuesta": "Show the saved result in read-only mode"
+      },
+      "tituloEs": "Editar u omitir una serie"
     },
     "HU-12": {
-      "titulo": "Controlar el descanso entre series",
+      "titulo": "Manage rest between sets",
       "interfaz": "C01",
       "coordinador": "C04",
-      "accion": "Actualizar la cuenta",
+      "accion": "Update timer",
       "colaboraciones": [
         {
           "componente": "C14",
-          "solicitud": "Consultar intervalo y serie",
-          "respuesta": "Cuenta vigente"
+          "solicitud": "Read interval and set",
+          "respuesta": "Active timer"
         },
         {
           "componente": "C15",
-          "solicitud": "Consultar hora",
-          "respuesta": "Instante de control"
+          "solicitud": "Read clock",
+          "respuesta": "Current time"
         },
         {
           "componente": "C10",
-          "solicitud": "Calcular tiempo y cierre",
-          "respuesta": "Actividad, pausas y motivo"
+          "solicitud": "Calculate interval and end",
+          "respuesta": "Active time, pauses and reason"
         },
         {
           "componente": "C14",
-          "solicitud": "Guardar intervalo",
-          "respuesta": "Descanso registrado"
+          "solicitud": "Save interval",
+          "respuesta": "Rest logged"
         }
       ],
-      "resultado": "Mostrar motivo de cierre y duración",
+      "resultado": "Show duration and reason for ending",
       "alternativa": {
-        "condicion": "La vista vuelve tras el vencimiento",
-        "respuesta": "Cerrar en la hora prevista sin contar la demora"
-      }
+        "condicion": "The app resumes after the timer expired",
+        "respuesta": "Close the interval at its scheduled end time and exclude the delay"
+      },
+      "tituloEs": "Controlar el descanso entre series"
     },
     "HU-13": {
-      "titulo": "Consultar el tiempo total",
+      "titulo": "Check total workout time",
       "interfaz": "C01",
       "coordinador": "C04",
-      "accion": "Actualizar duración",
+      "accion": "Refresh elapsed time",
       "colaboraciones": [
         {
           "componente": "C14",
-          "solicitud": "Consultar inicio efectivo",
-          "respuesta": "Base de la sesión"
+          "solicitud": "Read effective start time",
+          "respuesta": "Session start"
         },
         {
           "componente": "C15",
-          "solicitud": "Consultar hora",
-          "respuesta": "Instante actual"
+          "solicitud": "Read clock",
+          "respuesta": "Current time"
         },
         {
           "componente": "C10",
-          "solicitud": "Calcular duración y aviso",
-          "respuesta": "Duración y umbral"
+          "solicitud": "Calculate duration and alert",
+          "respuesta": "Elapsed time and threshold"
         }
       ],
-      "resultado": "Mostrar tiempo y aviso cuando corresponda",
+      "resultado": "Show elapsed time and any alert",
       "alternativa": {
-        "condicion": "Se alcanza una hora",
-        "respuesta": "Mostrar el aviso sin finalizar la sesión"
-      }
+        "condicion": "One hour has elapsed",
+        "respuesta": "Show an alert and keep the session running"
+      },
+      "tituloEs": "Consultar el tiempo total"
     },
     "HU-14": {
-      "titulo": "Reiniciar el reloj de la sesión",
+      "titulo": "Reset the session clock",
       "interfaz": "C01",
       "coordinador": "C04",
-      "accion": "Reiniciar el reloj total",
+      "accion": "Reset workout time",
       "colaboraciones": [
         {
           "componente": "C14",
-          "solicitud": "Consultar la sesión",
-          "respuesta": "Estado y tiempos"
+          "solicitud": "Read session",
+          "respuesta": "Status and times"
         },
         {
           "componente": "C15",
-          "solicitud": "Consultar hora",
-          "respuesta": "Nueva base temporal"
+          "solicitud": "Read clock",
+          "respuesta": "New start time"
         },
         {
           "componente": "C10",
-          "solicitud": "Recalcular aviso",
-          "respuesta": "Nuevo vencimiento"
+          "solicitud": "Recalculate alert",
+          "respuesta": "New alert time"
         },
         {
           "componente": "C14",
-          "solicitud": "Guardar el nuevo inicio",
-          "respuesta": "Borrador actualizado"
+          "solicitud": "Save new start time",
+          "respuesta": "Draft updated"
         }
       ],
-      "resultado": "Mostrar 00:00 sin alterar el descanso",
+      "resultado": "Show 00:00 and keep the rest timer running",
       "alternativa": {
-        "condicion": "Se está revisando o la sesión ya se guardó",
-        "respuesta": "Impedir el reinicio desde esa vista"
-      }
+        "condicion": "The session is under review or already saved",
+        "respuesta": "Disable reset in this view"
+      },
+      "tituloEs": "Reiniciar el reloj de la sesión"
     },
     "HU-15": {
-      "titulo": "Guardar el entrenamiento",
+      "titulo": "Save a workout",
       "interfaz": "C01",
       "coordinador": "C03",
-      "accion": "Confirmar guardado",
+      "accion": "Confirm save",
       "colaboraciones": [
         {
           "componente": "C14",
-          "solicitud": "Consultar resumen y decisión",
-          "respuesta": "Resultados y fecha"
+          "solicitud": "Read summary and choice",
+          "respuesta": "Results and date"
         },
         {
           "componente": "C09",
-          "solicitud": "Validar cierre",
-          "respuesta": "Sesión válida"
+          "solicitud": "Validate workout",
+          "respuesta": "Valid session"
         },
         {
           "componente": "C08",
-          "solicitud": "Resolver avance",
-          "respuesta": "Próximo paso"
+          "solicitud": "Determine progression",
+          "respuesta": "Next step"
         },
         {
           "componente": "C14",
-          "solicitud": "Guardar y retirar borrador",
-          "respuesta": "Cierre confirmado"
+          "solicitud": "Save workout and clear draft",
+          "respuesta": "Workout saved"
         }
       ],
-      "resultado": "Confirmar guardado y siguiente paso",
+      "resultado": "Confirm save and show the next routine",
       "alternativa": {
-        "condicion": "Sin resultados o falta una decisión",
-        "respuesta": "Conservar el borrador y explicar qué se requiere"
-      }
+        "condicion": "Missing results or progression decision",
+        "respuesta": "Keep the draft and explain what is required"
+      },
+      "tituloEs": "Guardar el entrenamiento"
     },
     "HU-16": {
-      "titulo": "Revisar el resumen y la fecha",
+      "titulo": "Review the summary and date",
       "interfaz": "C01",
       "coordinador": "C03",
-      "accion": "Preparar resumen",
+      "accion": "Prepare summary",
       "colaboraciones": [
         {
           "componente": "C14",
-          "solicitud": "Reunir resultados y tiempo",
-          "respuesta": "Datos del borrador"
+          "solicitud": "Collect results and duration",
+          "respuesta": "Draft data"
         },
         {
           "componente": "C09",
-          "solicitud": "Revisar fecha y registros",
-          "respuesta": "Resumen validado"
+          "solicitud": "Check date and entries",
+          "respuesta": "Valid summary"
         }
       ],
-      "resultado": "Presentar resumen y habilitar confirmación",
+      "resultado": "Show the summary for confirmation",
       "alternativa": {
-        "condicion": "Se solicita volver al entrenamiento",
-        "respuesta": "Reabrir el mismo borrador sin avanzar el ciclo"
-      }
+        "condicion": "The user returns to the workout",
+        "respuesta": "Reopen the same draft and leave the cycle unchanged"
+      },
+      "tituloEs": "Revisar el resumen y la fecha"
     },
     "HU-17": {
-      "titulo": "Decidir si una sesión parcial cuenta",
+      "titulo": "Decide if a partial workout counts",
       "interfaz": "C01",
       "coordinador": "C03",
-      "accion": "Registrar elección",
+      "accion": "Record decision",
       "colaboraciones": [
         {
           "componente": "C14",
-          "solicitud": "Consultar las series",
-          "respuesta": "Sesión parcial"
+          "solicitud": "Read sets",
+          "respuesta": "Partial session"
         },
         {
           "componente": "C08",
-          "solicitud": "Evaluar decisión explícita",
-          "respuesta": "Efecto sobre el ciclo"
+          "solicitud": "Evaluate explicit choice",
+          "respuesta": "Effect on the cycle"
         },
         {
           "componente": "C14",
-          "solicitud": "Conservar la decisión",
-          "respuesta": "Borrador actualizado"
+          "solicitud": "Save decision",
+          "respuesta": "Draft updated"
         }
       ],
-      "resultado": "Mostrar si avanzará al confirmar",
+      "resultado": "Show the effect on the cycle",
       "alternativa": {
-        "condicion": "No se elige una opción",
-        "respuesta": "Solicitar la decisión antes de guardar"
-      }
+        "condicion": "No option selected",
+        "respuesta": "Ask for a decision before saving"
+      },
+      "tituloEs": "Decidir si una sesión parcial cuenta"
     },
     "HU-18": {
-      "titulo": "Programar revisiones de progreso",
+      "titulo": "Schedule progress check-ins",
       "interfaz": "C01",
       "coordinador": "C05",
-      "accion": "Calcular próximo aviso",
+      "accion": "Calculate next reminder",
       "colaboraciones": [
         {
           "componente": "C14",
-          "solicitud": "Leer sesiones y revisiones",
-          "respuesta": "Registros compatibles"
+          "solicitud": "Read sessions and check-ins",
+          "respuesta": "Matching records"
         },
         {
           "componente": "C11",
-          "solicitud": "Calcular la próxima revisión",
-          "respuesta": "Frecuencia y contador"
+          "solicitud": "Calculate next check-in",
+          "respuesta": "Frequency and count"
         },
         {
           "componente": "C14",
-          "solicitud": "Guardar la frecuencia",
-          "respuesta": "Preferencia registrada"
+          "solicitud": "Save frequency",
+          "respuesta": "Preference saved"
         }
       ],
-      "resultado": "Mostrar contador y aviso cuando corresponda",
+      "resultado": "Show the count and any reminder",
       "alternativa": {
-        "condicion": "Aún no hay referencia",
-        "respuesta": "Ofrecer un punto de partida opcional"
-      }
+        "condicion": "No baseline yet",
+        "respuesta": "Offer to record an optional baseline"
+      },
+      "tituloEs": "Programar revisiones de progreso"
     },
     "HU-19": {
-      "titulo": "Registrar una revisión de progreso",
+      "titulo": "Record a progress check-in",
       "interfaz": "C01",
       "coordinador": "C05",
-      "accion": "Confirmar revisión",
+      "accion": "Confirm check-in",
       "colaboraciones": [
         {
           "componente": "C14",
-          "solicitud": "Leer última revisión",
-          "respuesta": "Referencia disponible"
+          "solicitud": "Read latest check-in",
+          "respuesta": "Available baseline"
         },
         {
           "componente": "C11",
-          "solicitud": "Validar fecha y datos",
-          "respuesta": "Revisión válida"
+          "solicitud": "Validate date and data",
+          "respuesta": "Valid check-in"
         },
         {
           "componente": "C14",
-          "solicitud": "Registrar revisión",
-          "respuesta": "Referencia actualizada"
+          "solicitud": "Record check-in",
+          "respuesta": "Baseline updated"
         }
       ],
-      "resultado": "Confirmar fecha y nueva referencia",
+      "resultado": "Confirm the date and new baseline",
       "alternativa": {
-        "condicion": "Faltan datos o hay valores inválidos",
-        "respuesta": "Señalar la corrección y mantener los datos introducidos"
-      }
+        "condicion": "Missing or invalid data",
+        "respuesta": "Highlight the correction and keep the entered values"
+      },
+      "tituloEs": "Registrar una revisión de progreso"
     },
     "HU-20": {
-      "titulo": "Comparar medidas y series",
+      "titulo": "Compare measurements and sets",
       "interfaz": "C01",
       "coordinador": "C05",
-      "accion": "Solicitar comparación",
+      "accion": "Compare records",
       "colaboraciones": [
         {
           "componente": "C14",
-          "solicitud": "Consultar series y medidas",
-          "respuesta": "Datos disponibles"
+          "solicitud": "Read sets and measurements",
+          "respuesta": "Available data"
         },
         {
           "componente": "C11",
-          "solicitud": "Comparar pares equivalentes",
-          "respuesta": "Diferencias con unidades"
+          "solicitud": "Compare matching pairs",
+          "respuesta": "Differences with units"
         }
       ],
-      "resultado": "Presentar valores y diferencias",
+      "resultado": "Show values and differences",
       "alternativa": {
-        "condicion": "Faltan observaciones compatibles",
-        "respuesta": "Mostrar ausencia de comparación sin estimar valores"
-      }
+        "condicion": "No comparable observations",
+        "respuesta": "Explain why a comparison is unavailable and leave missing values blank"
+      },
+      "tituloEs": "Comparar medidas y series"
     },
     "HU-21": {
-      "titulo": "Registrar un descanso o caminata",
+      "titulo": "Log a rest day or walk",
       "interfaz": "C01",
       "coordinador": "C05",
-      "accion": "Guardar actividad",
+      "accion": "Save activity",
       "colaboraciones": [
         {
           "componente": "C11",
-          "solicitud": "Validar fecha y actividad",
-          "respuesta": "Registro independiente"
+          "solicitud": "Validate date and activity",
+          "respuesta": "Independent entry"
         },
         {
           "componente": "C14",
-          "solicitud": "Guardar la actividad",
-          "respuesta": "Registro confirmado"
+          "solicitud": "Save activity",
+          "respuesta": "Activity recorded"
         }
       ],
-      "resultado": "Mostrar actividad con sus datos reales",
+      "resultado": "Show the recorded activity",
       "alternativa": {
-        "condicion": "Falta una fecha válida",
-        "respuesta": "Solicitar corrección sin crear actividad"
-      }
+        "condicion": "Missing or invalid date",
+        "respuesta": "Request a valid date before creating the activity"
+      },
+      "tituloEs": "Registrar un descanso o caminata"
     },
     "HU-22": {
-      "titulo": "Consultar el historial",
+      "titulo": "View workout history",
       "interfaz": "C01",
       "coordinador": "C03",
-      "accion": "Abrir sesión elegida",
+      "accion": "Open saved workout",
       "colaboraciones": [
         {
           "componente": "C14",
-          "solicitud": "Consultar la sesión elegida",
-          "respuesta": "Resumen o sesión local"
+          "solicitud": "Read selected workout",
+          "respuesta": "Summary or local session"
         },
         {
           "componente": "C09",
-          "solicitud": "Distinguir el detalle disponible",
-          "respuesta": "Resultados y descansos"
+          "solicitud": "Identify available details",
+          "respuesta": "Results and rest periods"
         }
       ],
-      "resultado": "Mostrar resultados, decisión e intervalos",
+      "resultado": "Show results, progression and rest intervals",
       "alternativa": {
-        "condicion": "Solo existe un resumen externo",
-        "respuesta": "Presentar los datos de referencia sin inventar series"
-      }
+        "condicion": "Only an external summary exists",
+        "respuesta": "Show the available summary and leave set details blank"
+      },
+      "tituloEs": "Consultar el historial"
     },
     "HU-23": {
-      "titulo": "Exportar entrenamientos",
+      "titulo": "Export workouts",
       "interfaz": "C01",
       "coordinador": "C06",
-      "accion": "Elegir alcance y formato",
+      "accion": "Choose scope and format",
       "colaboraciones": [
         {
           "componente": "C14",
-          "solicitud": "Consultar historial local",
-          "respuesta": "Sesiones guardadas"
+          "solicitud": "Read local history",
+          "respuesta": "Saved workouts"
         },
         {
           "componente": "C12",
-          "solicitud": "Seleccionar registros exportables",
-          "respuesta": "Datos con identidad"
+          "solicitud": "Select eligible records",
+          "respuesta": "Records with IDs"
         },
         {
           "componente": "C16",
-          "solicitud": "Ofrecer archivo",
-          "respuesta": "Descarga iniciada"
+          "solicitud": "Offer file",
+          "respuesta": "Download started"
         }
       ],
-      "resultado": "Indicar descarga sin confirmar traslado externo",
+      "resultado": "Report the download status only",
       "alternativa": {
-        "condicion": "No hay sesiones locales",
-        "respuesta": "Indicar que no hay resultados que exportar"
-      }
+        "condicion": "No local workouts",
+        "respuesta": "Explain that there are no results to export"
+      },
+      "tituloEs": "Exportar entrenamientos"
     },
     "HU-24": {
-      "titulo": "Descargar una copia completa",
+      "titulo": "Download a full backup",
       "interfaz": "C01",
       "coordinador": "C06",
-      "accion": "Solicitar copia completa",
+      "accion": "Request full backup",
       "colaboraciones": [
         {
           "componente": "C14",
-          "solicitud": "Reunir todos los datos",
-          "respuesta": "Copia del estado actual"
+          "solicitud": "Collect all data",
+          "respuesta": "Current snapshot"
         },
         {
           "componente": "C12",
-          "solicitud": "Comprobar versión y origen",
-          "respuesta": "Respaldo coherente"
+          "solicitud": "Verify version and source",
+          "respuesta": "Consistent backup"
         },
         {
           "componente": "C16",
-          "solicitud": "Ofrecer copia completa",
-          "respuesta": "Descarga iniciada"
+          "solicitud": "Offer full backup",
+          "respuesta": "Download started"
         }
       ],
-      "resultado": "Informar de descarga iniciada",
+      "resultado": "Report that the download has started",
       "alternativa": {
-        "condicion": "No se puede generar la copia",
-        "respuesta": "Avisar sin retirar los registros locales"
-      }
+        "condicion": "Backup creation fails",
+        "respuesta": "Show an error and preserve all local records"
+      },
+      "tituloEs": "Descargar una copia completa"
     },
     "HU-25": {
-      "titulo": "Importar y combinar datos",
+      "titulo": "Import and merge data",
       "interfaz": "C01",
       "coordinador": "C06",
-      "accion": "Combinar la copia",
+      "accion": "Merge backup",
       "colaboraciones": [
         {
           "componente": "C16",
-          "solicitud": "Leer archivo elegido",
-          "respuesta": "Datos de origen"
+          "solicitud": "Read selected file",
+          "respuesta": "Source records"
         },
         {
           "componente": "C14",
-          "solicitud": "Consultar estado actual",
-          "respuesta": "Registros locales"
+          "solicitud": "Read current state",
+          "respuesta": "Local records"
         },
         {
           "componente": "C12",
-          "solicitud": "Comprobar conflictos",
-          "respuesta": "Combinación compatible"
+          "solicitud": "Check for conflicts",
+          "respuesta": "Compatible merge"
         },
         {
           "componente": "C08",
-          "solicitud": "Recalcular continuidad",
-          "respuesta": "Próximo paso"
+          "solicitud": "Recalculate cycle",
+          "respuesta": "Next step"
         },
         {
           "componente": "C14",
-          "solicitud": "Guardar el conjunto validado",
-          "respuesta": "Restauración confirmada"
+          "solicitud": "Save validated records",
+          "respuesta": "Restore confirmed"
         }
       ],
-      "resultado": "Mostrar incorporaciones y duplicados",
+      "resultado": "Show additions and duplicates",
       "alternativa": {
-        "condicion": "Hay un conflicto de identidad u origen",
-        "respuesta": "Detener la operación sin modificar el estado previo"
-      }
+        "condicion": "Record ID or source conflict",
+        "respuesta": "Stop the import and preserve the previous state"
+      },
+      "tituloEs": "Importar y combinar datos"
     },
     "HU-26": {
-      "titulo": "Guardar en una carpeta autorizada",
+      "titulo": "Save to an authorized folder",
       "interfaz": "C01",
       "coordinador": "C06",
-      "accion": "Conectar o guardar",
+      "accion": "Connect or save",
       "colaboraciones": [
         {
           "componente": "C16",
-          "solicitud": "Solicitar permiso y leer copia",
-          "respuesta": "Contenido autorizado"
+          "solicitud": "Request access and read backup",
+          "respuesta": "Authorized data"
         },
         {
           "componente": "C14",
-          "solicitud": "Consultar estado actual",
-          "respuesta": "Datos locales"
+          "solicitud": "Read current state",
+          "respuesta": "Local data"
         },
         {
           "componente": "C12",
-          "solicitud": "Comparar y combinar",
-          "respuesta": "Copia compatible"
+          "solicitud": "Compare and merge",
+          "respuesta": "Compatible backup"
         },
         {
           "componente": "C16",
-          "solicitud": "Verificar vigencia y escribir",
-          "respuesta": "Resultado por archivo"
+          "solicitud": "Check for changes and write",
+          "respuesta": "Result for each file"
         },
         {
           "componente": "C14",
-          "solicitud": "Conservar combinación y estado",
-          "respuesta": "Estado actualizado"
+          "solicitud": "Save merged data and status",
+          "respuesta": "Status updated"
         }
       ],
-      "resultado": "Comunicar conexión y estado de la copia",
+      "resultado": "Show connection and backup status",
       "alternativa": {
-        "condicion": "Permiso denegado o copia incompatible",
-        "respuesta": "No escribir y ofrecer descarga o reconexión"
-      }
+        "condicion": "Permission denied or incompatible backup",
+        "respuesta": "Skip the write and offer a download or reconnection"
+      },
+      "tituloEs": "Guardar en una carpeta autorizada"
     },
     "HU-27": {
-      "titulo": "Comprobar el estado del guardado",
+      "titulo": "Check save status",
       "interfaz": "C01",
       "coordinador": "C06",
-      "accion": "Consultar cada destino",
+      "accion": "Check each destination",
       "colaboraciones": [
         {
           "componente": "C14",
-          "solicitud": "Consultar guardado local",
-          "respuesta": "Resultado local"
+          "solicitud": "Check local save",
+          "respuesta": "Local result"
         },
         {
           "componente": "C16",
-          "solicitud": "Consultar última escritura",
-          "respuesta": "Estado de cada archivo"
+          "solicitud": "Read latest write status",
+          "respuesta": "Status of each file"
         }
       ],
-      "resultado": "Mostrar estados por separado",
+      "resultado": "Show each destination separately",
       "alternativa": {
-        "condicion": "Falla una escritura",
-        "respuesta": "Identificar qué se conservó y la vía de recuperación"
-      }
+        "condicion": "A write fails",
+        "respuesta": "Identify what was saved and how to recover the remaining data"
+      },
+      "tituloEs": "Comprobar el estado del guardado"
     },
     "HU-28": {
-      "titulo": "Actualizar el plan desde JSON",
+      "titulo": "Update the plan from JSON",
       "interfaz": "C01",
       "coordinador": "C02",
-      "accion": "Revisar plan candidato",
+      "accion": "Review new plan",
       "colaboraciones": [
         {
           "componente": "C16",
-          "solicitud": "Leer el plan seleccionado",
-          "respuesta": "Plan candidato"
+          "solicitud": "Read selected plan",
+          "respuesta": "Proposed plan"
         },
         {
           "componente": "C12",
-          "solicitud": "Validar versión y origen",
-          "respuesta": "Plan compatible"
+          "solicitud": "Validate version and source",
+          "respuesta": "Compatible plan"
         },
         {
           "componente": "C14",
-          "solicitud": "Activar para nuevas sesiones",
-          "respuesta": "Versión guardada"
+          "solicitud": "Activate for future sessions",
+          "respuesta": "Version saved"
         }
       ],
-      "resultado": "Confirmar versión para próximas sesiones",
+      "resultado": "Confirm the version for future sessions",
       "alternativa": {
-        "condicion": "Plan no compatible",
-        "respuesta": "Conservar versión anterior y explicar el motivo"
-      }
+        "condicion": "Incompatible plan",
+        "respuesta": "Keep the previous plan and explain why the update failed"
+      },
+      "tituloEs": "Actualizar el plan desde JSON"
     },
     "HU-29": {
-      "titulo": "Hacer el calentamiento guiado",
+      "titulo": "Follow a guided warm-up",
       "interfaz": "C01",
       "coordinador": "C07",
-      "accion": "Identificar músculos",
+      "accion": "Identify target muscles",
       "colaboraciones": [
         {
           "componente": "C14",
-          "solicitud": "Consultar sesión y catálogo",
-          "respuesta": "Ejercicios y asociaciones"
+          "solicitud": "Read session and catalog",
+          "respuesta": "Exercises and muscle links"
         },
         {
           "componente": "C13",
-          "solicitud": "Reunir músculos objetivo",
-          "respuesta": "Músculos sin duplicados"
+          "solicitud": "Collect target muscles",
+          "respuesta": "Distinct muscle groups"
         },
         {
           "componente": "C13",
-          "solicitud": "Seleccionar pasos y verificar cobertura",
-          "respuesta": "Guía ordenada"
+          "solicitud": "Select drills and check coverage",
+          "respuesta": "Ordered warm-up"
         },
         {
           "componente": "C14",
-          "solicitud": "Guardar guía y posición",
-          "respuesta": "Borrador actualizado"
+          "solicitud": "Save warm-up and position",
+          "respuesta": "Draft updated"
         }
       ],
-      "resultado": "Mostrar la guía generada",
+      "resultado": "Show the generated warm-up",
       "alternativa": {
-        "condicion": "Faltan asociaciones o cobertura",
-        "respuesta": "Indicar qué falta y ofrecer temporizador o «Ya calenté»"
-      }
+        "condicion": "Missing exercise links or incomplete coverage",
+        "respuesta": "Identify missing data and offer the timer or the “Already warmed up” option"
+      },
+      "tituloEs": "Hacer el calentamiento guiado"
     },
     "HU-30": {
-      "titulo": "Consultar el mapa muscular",
+      "titulo": "View the muscle map",
       "interfaz": "C01",
       "coordinador": "C07",
-      "accion": "Elegir ejercicio o rutina",
+      "accion": "Choose exercise or routine",
       "colaboraciones": [
         {
           "componente": "C14",
-          "solicitud": "Consultar ejercicios del plan",
-          "respuesta": "Asociaciones por ejercicio"
+          "solicitud": "Read planned exercises",
+          "respuesta": "Muscles by exercise"
         },
         {
           "componente": "C13",
-          "solicitud": "Agrupar músculos del alcance elegido",
-          "respuesta": "Músculos y ejercicios de origen"
+          "solicitud": "Group muscles for selected scope",
+          "respuesta": "Muscles and related exercises"
         },
         {
           "componente": "C17",
-          "solicitud": "Localizar zonas y etiquetas",
-          "respuesta": "Regiones y nombres disponibles"
+          "solicitud": "Find body regions and labels",
+          "respuesta": "Available regions and names"
         }
       ],
-      "resultado": "Mostrar mapa y lista",
+      "resultado": "Show the map and muscle list",
       "alternativa": {
-        "condicion": "Faltan asociaciones musculares",
-        "respuesta": "Indicar datos ausentes sin estimar músculos"
-      }
+        "condicion": "Muscle data is missing",
+        "respuesta": "Identify missing data and leave unknown muscle groups unmarked"
+      },
+      "tituloEs": "Consultar el mapa muscular"
     }
-  }
+  },
+  "idiomaDiagramas": "en"
 }

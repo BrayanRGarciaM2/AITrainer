@@ -8,7 +8,7 @@
 
 ## Caso de uso CU-15
 
-![Caso de uso de HU-15 · Guardar el entrenamiento](caso-de-uso.svg)
+![Use case · HU-15 · Save a workout](caso-de-uso.svg)
 
 [Abrir el diagrama](caso-de-uso.svg) · [Secuencia](secuencia.svg) · [Componentes](componentes.svg) · [Paquetes](paquetes.svg) · [Archivo editable de draw.io](HU-15.drawio)
 
@@ -72,9 +72,9 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 [Catálogo de componentes](../../arquitectura/README.md) · [Definición JSON](../../arquitectura/componentes.json)
 
-**Coordinación.** C03 · Gestión de sesiones.
+**Coordinación.** C03 · Session Management.
 
-**Componentes participantes.** C01 · Interfaz de usuario, C08 · Reglas del ciclo, C09 · Reglas de sesión, C14 · Almacén local.
+**Componentes participantes.** C01 · User Interface, C08 · Cycle Rules, C09 · Session Rules, C14 · Local Storage.
 
 [Vista general del frontend](../../README.md) · [Catálogo de paquetes](../../arquitectura/paquetes.json)
 
@@ -82,16 +82,16 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
 
 Las flechas apuntan a las dependencias de cada componente.
 
-![Componentes de HU-15 · Guardar el entrenamiento](componentes.svg)
+![Components · HU-15 · Save a workout](componentes.svg)
 
 ### Secuencia
 
 Las líneas de vida usan los mismos identificadores del catálogo. El flujo se lee de arriba abajo.
 
-![Secuencia de HU-15 · Guardar el entrenamiento](secuencia.svg)
+![Sequence · HU-15 · Save a workout](secuencia.svg)
 
 ### Paquetes
 
 Los paquetes agrupan los componentes por responsabilidad.
 
-![Paquetes de HU-15 · Guardar el entrenamiento](paquetes.svg)
+![Packages · HU-15 · Save a workout](paquetes.svg)
