@@ -12,7 +12,7 @@
 
 | [Móvil · 3 toques](mobile.png) | [Web · 3 clics](web.png) |
 | --- | --- |
-| [<img src="mobile.png" width="184" alt="HU-26 en móvil. Guardar en una carpeta autorizada">](mobile.png) | [<img src="web.png" width="620" alt="HU-26 en web. Guardar en una carpeta autorizada">](web.png) |
+| [<img src="mobile.png" width="184" alt="Vista móvil. Guardar en una carpeta autorizada">](mobile.png) | [<img src="web.png" width="620" alt="Vista web. Guardar en una carpeta autorizada">](web.png) |
 
 **Recorrido** · Carpeta de respaldo → Elegir carpeta → Autorizar carpeta
 
@@ -68,6 +68,12 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
   **Entonces** · Se pide reconectar y revisar los cambios y se conserva el archivo modificado externamente.  
   Escenario `E2E-26-F04`
 
+- [ ] **F05** · Entender qué carpeta se autoriza (RF-24).<br>
+  **Dado** · La carpeta de prueba es compatible, el dispositivo admite acceso y no existe una autorización previa.<br>
+  **Cuando** · Abro Carpeta de respaldo, elijo la carpeta y autorizo el acceso.<br>
+  **Entonces** · La solicitud indica qué se leerá y escribirá. Tras la autorización veo el nombre de la carpeta conectada y cómo desconectarla.<br>
+  Escenario `E2E-26-F05`
+
 ### Criterios de aceptación no funcionales
 
 - [ ] **N01** · Exigir autorización explícita y limitada (RNF-07).  
@@ -81,6 +87,24 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
   **Cuando** · Intento conectarla.  
   **Entonces** · Se avisa del problema y no se modifica ningún archivo ni el historial previo.  
   Escenario `E2E-26-N02`
+
+- [ ] **N03** · Usar lenguaje de entrenamiento en la interfaz (RNF-12).<br>
+  **Dado** · Abro la vista para guardar en una carpeta autorizada en móvil y web.<br>
+  **Cuando** · Reviso la pantalla, los estados alternativos aplicables, los avisos y los diálogos, incluidos el título, la ruta visible y los nombres accesibles.<br>
+  **Entonces** · Los textos propios de la aplicación describen acciones o datos de entrenamiento. No aparecen códigos de historias, casos, requisitos, pruebas, componentes ni paquetes, ni selectores de historias. Se conservan cantidades y posiciones reales.<br>
+  Escenario `E2E-26-N03`
+
+- [ ] **N04** · Limitar acciones y profundidad del recorrido (RNF-13).<br>
+  **Dado** · Parto de «Datos y respaldos» con los datos de F05 y los valores propuestos en la ficha.<br>
+  **Cuando** · Realizo el recorrido «Carpeta de respaldo → Elegir carpeta → Autorizar carpeta» con toque y luego con ratón, en ejecuciones independientes.<br>
+  **Entonces** · En cada formato se cumple el resultado de F05 con un máximo de 3 acciones y 2 niveles de profundidad. Se mantienen los avisos y confirmaciones requeridos.<br>
+  Escenario `E2E-26-N04`
+
+- [ ] **N05** · Mantener la jerarquía y el acceso a los controles (RNF-14).<br>
+  **Dado** · La vista de «Autorizar una carpeta de ejemplo» se presenta a 320, 390, 900 y 1366 px de ancho o su equivalente lógico.<br>
+  **Cuando** · Recorro los controles con entrada táctil o ratón y repito con teclado y lector de pantalla en los entornos compatibles.<br>
+  **Entonces** · El permiso explica su finalidad antes de aceptarlo. Si se rechaza, el foco retorna al control de carpeta y la descarga manual queda disponible. Los controles se alcanzan en orden, con nombre y foco visible. Sus áreas activas miden al menos 44 × 44 unidades lógicas, sin recortes ni desplazamiento horizontal de la página.<br>
+  Escenario `E2E-26-N05`
 
 ## Diseño lógico del frontend
 

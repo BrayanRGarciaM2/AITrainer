@@ -12,7 +12,7 @@
 
 | [Móvil · 1 toque](mobile.png) | [Web · 1 clic](web.png) |
 | --- | --- |
-| [<img src="mobile.png" width="184" alt="HU-12 en móvil. Controlar el descanso entre series">](mobile.png) | [<img src="web.png" width="620" alt="HU-12 en web. Controlar el descanso entre series">](web.png) |
+| [<img src="mobile.png" width="184" alt="Vista móvil. Controlar el descanso entre series">](mobile.png) | [<img src="web.png" width="620" alt="Vista web. Controlar el descanso entre series">](web.png) |
 
 **Recorrido** · +15 s
 
@@ -74,6 +74,12 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
   **Entonces** · No se atribuye al calentamiento ningún descanso entre series.  
   Escenario `E2E-12-F05`
 
+- [ ] **F06** · Ver el efecto de ampliar el descanso (RF-15).<br>
+  **Dado** · Quedan 90 segundos de un descanso de 120 segundos y el tiempo de prueba está congelado.<br>
+  **Cuando** · Pulso una vez +15 s.<br>
+  **Entonces** · La cuenta indica 01:45 restantes de 02:15 y sigue asociada a la misma serie sin reiniciar el intervalo.<br>
+  Escenario `E2E-12-F06`
+
 ### Criterios de aceptación no funcionales
 
 - [ ] **N01** · Medir el vencimiento tras inactividad (RNF-11, RF-17).  
@@ -87,6 +93,24 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
   **Cuando** · Lo retomo y espero el vencimiento.  
   **Entonces** · No se genera un intervalo histórico inventado.  
   Escenario `E2E-12-N02`
+
+- [ ] **N03** · Usar lenguaje de entrenamiento en la interfaz (RNF-12).<br>
+  **Dado** · Abro la vista para controlar el descanso entre series en móvil y web.<br>
+  **Cuando** · Reviso la pantalla, los estados alternativos aplicables, los avisos y los diálogos, incluidos el título, la ruta visible y los nombres accesibles.<br>
+  **Entonces** · Los textos propios de la aplicación describen acciones o datos de entrenamiento. No aparecen códigos de historias, casos, requisitos, pruebas, componentes ni paquetes, ni selectores de historias. Se conservan cantidades y posiciones reales.<br>
+  Escenario `E2E-12-N03`
+
+- [ ] **N04** · Limitar acciones y profundidad del recorrido (RNF-13).<br>
+  **Dado** · Parto de «Descanso entre series» con los datos de F06 y los valores propuestos en la ficha.<br>
+  **Cuando** · Realizo el recorrido «+15 s» con toque y luego con ratón, en ejecuciones independientes.<br>
+  **Entonces** · En cada formato se cumple el resultado de F06 con un máximo de 1 acción y 0 niveles de profundidad. Se mantienen los avisos y confirmaciones requeridos.<br>
+  Escenario `E2E-12-N04`
+
+- [ ] **N05** · Mantener la jerarquía y el acceso a los controles (RNF-14).<br>
+  **Dado** · La vista de «Añadir 15 segundos al descanso activo» se presenta a 320, 390, 900 y 1366 px de ancho o su equivalente lógico.<br>
+  **Cuando** · Recorro los controles con entrada táctil o ratón y repito con teclado y lector de pantalla en los entornos compatibles.<br>
+  **Entonces** · El control comunica que añade segundos y se anuncia el incremento una sola vez, sin desplazar el foco ni leer cada segundo. Los controles se alcanzan en orden, con nombre y foco visible. Sus áreas activas miden al menos 44 × 44 unidades lógicas, sin recortes ni desplazamiento horizontal de la página.<br>
+  Escenario `E2E-12-N05`
 
 ## Diseño lógico del frontend
 

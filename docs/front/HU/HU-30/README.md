@@ -12,7 +12,7 @@
 
 | [Móvil · 2 toques](mobile.png) | [Web · 2 clics](web.png) |
 | --- | --- |
-| [<img src="mobile.png" width="184" alt="HU-30 en móvil. Consultar el mapa muscular">](mobile.png) | [<img src="web.png" width="620" alt="HU-30 en web. Consultar el mapa muscular">](web.png) |
+| [<img src="mobile.png" width="184" alt="Vista móvil. Consultar el mapa muscular">](mobile.png) | [<img src="web.png" width="620" alt="Vista web. Consultar el mapa muscular">](web.png) |
 
 **Recorrido** · Músculos → Rutina
 
@@ -94,6 +94,12 @@ Cada criterio define un escenario pendiente de automatización y ejecución. Las
   **Entonces** · El mapa y el calentamiento utilizan A. Una sesión nueva utiliza B.  
   Escenario `E2E-30-F06`
 
+- [ ] **F07** · Cambiar del mapa del ejercicio al de la rutina (RF-35).<br>
+  **Dado** · El ejercicio elegido trabaja pecho y tríceps y otro ejercicio de la rutina añade espalda.<br>
+  **Cuando** · Abro Músculos y cambio a Rutina.<br>
+  **Entonces** · Se actualizan el título, las vistas corporales y la lista. Aparece espalda junto a pecho y tríceps y cada zona enlaza con los ejercicios que la trabajan.<br>
+  Escenario `E2E-30-F07`
+
 ### Criterios de aceptación no funcionales
 
 - [ ] **N01** · Consultar el mapa sin conexión (RNF-02).  
@@ -119,6 +125,24 @@ Cada criterio define un escenario pendiente de automatización y ejecución. Las
   **Cuando** · Abro el mapa, cambio de modo, selecciono una zona y vuelvo.  
   **Entonces** · Se conservan el ejercicio, la serie, el borrador y la hora de vencimiento del descanso. El ciclo permanece en el mismo paso.  
   Escenario `E2E-30-N04`
+
+- [ ] **N05** · Usar lenguaje de entrenamiento en la interfaz (RNF-12).<br>
+  **Dado** · Abro la vista para consultar el mapa muscular en móvil y web.<br>
+  **Cuando** · Reviso la pantalla, los estados alternativos aplicables, los avisos y los diálogos, incluidos el título, la ruta visible y los nombres accesibles.<br>
+  **Entonces** · Los textos propios de la aplicación describen acciones o datos de entrenamiento. No aparecen códigos de historias, casos, requisitos, pruebas, componentes ni paquetes, ni selectores de historias. Se conservan cantidades y posiciones reales.<br>
+  Escenario `E2E-30-N05`
+
+- [ ] **N06** · Limitar acciones y profundidad del recorrido (RNF-13).<br>
+  **Dado** · Parto de «Guía del ejercicio» con los datos de F07 y los valores propuestos en la ficha.<br>
+  **Cuando** · Realizo el recorrido «Músculos → Rutina» con toque y luego con ratón, en ejecuciones independientes.<br>
+  **Entonces** · En cada formato se cumple el resultado de F07 con un máximo de 2 acciones y 1 nivel de profundidad. Se mantienen los avisos y confirmaciones requeridos.<br>
+  Escenario `E2E-30-N06`
+
+- [ ] **N07** · Mantener la jerarquía y el acceso a los controles (RNF-14).<br>
+  **Dado** · La vista de «Consultar los músculos de la rutina» se presenta a 320, 390, 900 y 1366 px de ancho o su equivalente lógico.<br>
+  **Cuando** · Recorro los controles con entrada táctil o ratón y repito con teclado y lector de pantalla en los entornos compatibles.<br>
+  **Entonces** · El cambio de alcance mantiene el foco y anuncia la selección. La lista permite explorar los mismos músculos y ejercicios sin tocar la silueta. Los controles se alcanzan en orden, con nombre y foco visible. Sus áreas activas miden al menos 44 × 44 unidades lógicas, sin recortes ni desplazamiento horizontal de la página.<br>
+  Escenario `E2E-30-N07`
 
 ## Diseño lógico del frontend
 

@@ -12,7 +12,7 @@
 
 | [Móvil · 2 toques](mobile.png) | [Web · 2 clics](web.png) |
 | --- | --- |
-| [<img src="mobile.png" width="184" alt="HU-05 en móvil. Respaldar y descartar el borrador">](mobile.png) | [<img src="web.png" width="620" alt="HU-05 en web. Respaldar y descartar el borrador">](web.png) |
+| [<img src="mobile.png" width="184" alt="Vista móvil. Respaldar y descartar el borrador">](mobile.png) | [<img src="web.png" width="620" alt="Vista web. Respaldar y descartar el borrador">](web.png) |
 
 **Recorrido** · Respaldar y descartar → Respaldar y descartar en la confirmación
 
@@ -68,6 +68,12 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
   **Entonces** · No se añade un entrenamiento ni cambia la recomendación.  
   Escenario `E2E-05-F04`
 
+- [ ] **F05** · Reconocer el alcance del descarte (RF-21).<br>
+  **Dado** · Hay un borrador de una serie y un historial ya guardado.<br>
+  **Cuando** · Solicito respaldar y descartar, leo el aviso y confirmo con respaldo disponible.<br>
+  **Entonces** · El aviso identifica la rutina y los datos afectados. Tras el respaldo se retira solo ese borrador y se conserva el historial.<br>
+  Escenario `E2E-05-F05`
+
 ### Criterios de aceptación no funcionales
 
 - [ ] **N01** · Conservar una vía de recuperación si falla la descarga (RNF-05).  
@@ -81,6 +87,24 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
   **Cuando** · Leo la confirmación.  
   **Entonces** · Se indica que empezó la descarga sin asegurar que el archivo quedó guardado en una ruta.  
   Escenario `E2E-05-N02`
+
+- [ ] **N03** · Usar lenguaje de entrenamiento en la interfaz (RNF-12).<br>
+  **Dado** · Abro la vista para respaldar y descartar el borrador en móvil y web.<br>
+  **Cuando** · Reviso la pantalla, los estados alternativos aplicables, los avisos y los diálogos, incluidos el título, la ruta visible y los nombres accesibles.<br>
+  **Entonces** · Los textos propios de la aplicación describen acciones o datos de entrenamiento. No aparecen códigos de historias, casos, requisitos, pruebas, componentes ni paquetes, ni selectores de historias. Se conservan cantidades y posiciones reales.<br>
+  Escenario `E2E-05-N03`
+
+- [ ] **N04** · Limitar acciones y profundidad del recorrido (RNF-13).<br>
+  **Dado** · Parto de «Sesión sin terminar» con los datos de F05 y los valores propuestos en la ficha.<br>
+  **Cuando** · Realizo el recorrido «Respaldar y descartar → Respaldar y descartar en la confirmación» con toque y luego con ratón, en ejecuciones independientes.<br>
+  **Entonces** · En cada formato se cumple el resultado de F05 con un máximo de 2 acciones y 1 nivel de profundidad. Se mantienen los avisos y confirmaciones requeridos.<br>
+  Escenario `E2E-05-N04`
+
+- [ ] **N05** · Mantener la jerarquía y el acceso a los controles (RNF-14).<br>
+  **Dado** · La vista de «Respaldar y descartar» se presenta a 320, 390, 900 y 1366 px de ancho o su equivalente lógico.<br>
+  **Cuando** · Recorro los controles con entrada táctil o ratón y repito con teclado y lector de pantalla en los entornos compatibles.<br>
+  **Entonces** · El aviso identifica el riesgo con texto. Cancelar y confirmar tienen nombres inequívocos y el foco inicial no confirma el descarte al pulsar Intro. Los controles se alcanzan en orden, con nombre y foco visible. Sus áreas activas miden al menos 44 × 44 unidades lógicas, sin recortes ni desplazamiento horizontal de la página.<br>
+  Escenario `E2E-05-N05`
 
 ## Diseño lógico del frontend
 

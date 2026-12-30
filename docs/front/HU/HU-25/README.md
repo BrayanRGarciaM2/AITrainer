@@ -12,13 +12,13 @@
 
 | [Móvil · 2 toques](mobile.png) | [Web · 2 clics](web.png) |
 | --- | --- |
-| [<img src="mobile.png" width="184" alt="HU-25 en móvil. Importar y combinar datos">](mobile.png) | [<img src="web.png" width="620" alt="HU-25 en web. Importar y combinar datos">](web.png) |
+| [<img src="mobile.png" width="184" alt="Vista móvil. Importar y combinar datos">](mobile.png) | [<img src="web.png" width="620" alt="Vista web. Importar y combinar datos">](web.png) |
 
 **Recorrido** · Importar respaldo → Combinar datos
 
 **Profundidad** · 1 en ambos formatos · [Cómo se midió y otras vistas](../../ux/README.md)
 
-La vista previa diferencia nuevos, repetidos y conflictos. El ejemplo de conflicto muestra cómo se detiene la operación.
+La vista previa diferencia nuevos, repetidos y conflictos. Una ayuda explica cómo resolver conflictos antes de combinar.
 
 ## Caso de uso CU-25
 
@@ -68,6 +68,12 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
   **Entonces** · Ambas permanecen visibles con sus identidades.  
   Escenario `E2E-25-F04`
 
+- [ ] **F05** · Comprobar los recuentos de la importación (RF-23).<br>
+  **Dado** · Está seleccionada una copia compatible con cuatro registros nuevos, dos duplicados exactos y ningún conflicto.<br>
+  **Cuando** · Abro la importación, reviso la vista previa y combino los datos.<br>
+  **Entonces** · Los tres recuentos coinciden con el archivo. Se incorporan cuatro registros y se informa de los dos duplicados omitidos.<br>
+  Escenario `E2E-25-F05`
+
 ### Criterios de aceptación no funcionales
 
 - [ ] **N01** · Rechazar una versión desconocida u origen incompatible (RNF-08).  
@@ -87,6 +93,24 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
   **Cuando** · La selecciono.  
   **Entonces** · Se impide cargar contenido inseguro y los datos locales siguen utilizables.  
   Escenario `E2E-25-N03`
+
+- [ ] **N04** · Usar lenguaje de entrenamiento en la interfaz (RNF-12).<br>
+  **Dado** · Abro la vista para importar y combinar datos en móvil y web.<br>
+  **Cuando** · Reviso la pantalla, los estados alternativos aplicables, los avisos y los diálogos, incluidos el título, la ruta visible y los nombres accesibles.<br>
+  **Entonces** · Los textos propios de la aplicación describen acciones o datos de entrenamiento. No aparecen códigos de historias, casos, requisitos, pruebas, componentes ni paquetes, ni selectores de historias. Se conservan cantidades y posiciones reales.<br>
+  Escenario `E2E-25-N04`
+
+- [ ] **N05** · Limitar acciones y profundidad del recorrido (RNF-13).<br>
+  **Dado** · Parto de «Datos y respaldos» con los datos de F05 y los valores propuestos en la ficha.<br>
+  **Cuando** · Realizo el recorrido «Importar respaldo → Combinar datos» con toque y luego con ratón, en ejecuciones independientes.<br>
+  **Entonces** · En cada formato se cumple el resultado de F05 con un máximo de 2 acciones y 1 nivel de profundidad. Se mantienen los avisos y confirmaciones requeridos.<br>
+  Escenario `E2E-25-N05`
+
+- [ ] **N06** · Mantener la jerarquía y el acceso a los controles (RNF-14).<br>
+  **Dado** · La vista de «Combinar un archivo de ejemplo ya seleccionado» se presenta a 320, 390, 900 y 1366 px de ancho o su equivalente lógico.<br>
+  **Cuando** · Recorro los controles con entrada táctil o ratón y repito con teclado y lector de pantalla en los entornos compatibles.<br>
+  **Entonces** · Cada cantidad se anuncia junto a su categoría. Un conflicto se comunica con texto y deja la confirmación inactiva hasta resolverlo. Los controles se alcanzan en orden, con nombre y foco visible. Sus áreas activas miden al menos 44 × 44 unidades lógicas, sin recortes ni desplazamiento horizontal de la página.<br>
+  Escenario `E2E-25-N06`
 
 ## Diseño lógico del frontend
 

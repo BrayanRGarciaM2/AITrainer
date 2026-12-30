@@ -12,7 +12,7 @@
 
 | [Móvil · 0 toques](mobile.png) | [Web · 0 clics](web.png) |
 | --- | --- |
-| [<img src="mobile.png" width="184" alt="HU-01 en móvil. Consultar la próxima rutina">](mobile.png) | [<img src="web.png" width="620" alt="HU-01 en web. Consultar la próxima rutina">](web.png) |
+| [<img src="mobile.png" width="184" alt="Vista móvil. Consultar la próxima rutina">](mobile.png) | [<img src="web.png" width="620" alt="Vista web. Consultar la próxima rutina">](web.png) |
 
 **Recorrido** · Leer la recomendación
 
@@ -68,6 +68,12 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
   **Entonces** · Sigue correspondiendo Inferior A y la sesión antigua se conserva en el historial.  
   Escenario `E2E-01-F04`
 
+- [ ] **F05** · Identificar qué entrenar hoy (RF-03).<br>
+  **Dado** · El último entrenamiento válido fue Inferior B y el ciclo vuelve a Superior A.<br>
+  **Cuando** · Leo la pantalla Hoy sin abrir un menú.<br>
+  **Entonces** · Veo Superior A, el motivo de la recomendación y las opciones de empezar o cambiar de rutina.<br>
+  Escenario `E2E-01-F05`
+
 ### Criterios de aceptación no funcionales
 
 - [ ] **N01** · Consultar la recomendación sin conexión (RNF-02).  
@@ -81,6 +87,24 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
   **Cuando** · Consulto ambas.  
   **Entonces** · La rutina coincide y los registros con solo fecha no adquieren horas inventadas.  
   Escenario `E2E-01-N02`
+
+- [ ] **N03** · Usar lenguaje de entrenamiento en la interfaz (RNF-12).<br>
+  **Dado** · Abro la vista para consultar la próxima rutina en móvil y web.<br>
+  **Cuando** · Reviso la pantalla, los estados alternativos aplicables, los avisos y los diálogos, incluidos el título, la ruta visible y los nombres accesibles.<br>
+  **Entonces** · Los textos propios de la aplicación describen acciones o datos de entrenamiento. No aparecen códigos de historias, casos, requisitos, pruebas, componentes ni paquetes, ni selectores de historias. Se conservan cantidades y posiciones reales.<br>
+  Escenario `E2E-01-N03`
+
+- [ ] **N04** · Limitar acciones y profundidad del recorrido (RNF-13).<br>
+  **Dado** · Parto de «Tu entrenamiento» con los datos de F05 y los valores propuestos en la ficha.<br>
+  **Cuando** · Realizo el recorrido «Leer la recomendación» con toque y luego con ratón, en ejecuciones independientes.<br>
+  **Entonces** · En cada formato se cumple el resultado de F05 con un máximo de 0 acciones y 0 niveles de profundidad. Se mantienen los avisos y confirmaciones requeridos.<br>
+  Escenario `E2E-01-N04`
+
+- [ ] **N05** · Mantener la jerarquía y el acceso a los controles (RNF-14).<br>
+  **Dado** · La vista de «Leer la próxima rutina» se presenta a 320, 390, 900 y 1366 px de ancho o su equivalente lógico.<br>
+  **Cuando** · Recorro los controles con entrada táctil o ratón y repito con teclado y lector de pantalla en los entornos compatibles.<br>
+  **Entonces** · El nombre de la próxima rutina y la explicación se leen antes de la lista de ejercicios. El orden del ciclo se entiende sin las barras de color. Los controles se alcanzan en orden, con nombre y foco visible. Sus áreas activas miden al menos 44 × 44 unidades lógicas, sin recortes ni desplazamiento horizontal de la página.<br>
+  Escenario `E2E-01-N05`
 
 ## Diseño lógico del frontend
 

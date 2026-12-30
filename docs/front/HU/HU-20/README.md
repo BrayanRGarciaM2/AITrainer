@@ -12,7 +12,7 @@
 
 | [Móvil · 1 toque](mobile.png) | [Web · 1 clic](web.png) |
 | --- | --- |
-| [<img src="mobile.png" width="184" alt="HU-20 en móvil. Comparar medidas y series">](mobile.png) | [<img src="web.png" width="620" alt="HU-20 en web. Comparar medidas y series">](web.png) |
+| [<img src="mobile.png" width="184" alt="Vista móvil. Comparar medidas y series">](mobile.png) | [<img src="web.png" width="620" alt="Vista web. Comparar medidas y series">](web.png) |
 
 **Recorrido** · Progreso
 
@@ -68,6 +68,12 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
   **Entonces** · Veo ambas cargas y sus repeticiones sin una conclusión automática de mejora.  
   Escenario `E2E-20-F04`
 
+- [ ] **F05** · Interpretar dos revisiones por fecha (RF-30).<br>
+  **Dado** · Las dos últimas revisiones tienen 72 kg el 2 de mayo y 71,5 kg el 14 de mayo.<br>
+  **Cuando** · Entro en Progreso.<br>
+  **Entonces** · Veo ambas fechas con sus respectivos valores y unidades sin que la interfaz califique el cambio como mejora o deterioro.<br>
+  Escenario `E2E-20-F05`
+
 ### Criterios de aceptación no funcionales
 
 - [ ] **N01** · Distinguir ausencia de cero (RNF-10).  
@@ -81,6 +87,24 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
   **Cuando** · Desactivo la red y vuelvo a consultar.  
   **Entonces** · Obtengo los mismos pares, valores y unidades.  
   Escenario `E2E-20-N02`
+
+- [ ] **N03** · Usar lenguaje de entrenamiento en la interfaz (RNF-12).<br>
+  **Dado** · Abro la vista para comparar medidas y series en móvil y web.<br>
+  **Cuando** · Reviso la pantalla, los estados alternativos aplicables, los avisos y los diálogos, incluidos el título, la ruta visible y los nombres accesibles.<br>
+  **Entonces** · Los textos propios de la aplicación describen acciones o datos de entrenamiento. No aparecen códigos de historias, casos, requisitos, pruebas, componentes ni paquetes, ni selectores de historias. Se conservan cantidades y posiciones reales.<br>
+  Escenario `E2E-20-N03`
+
+- [ ] **N04** · Limitar acciones y profundidad del recorrido (RNF-13).<br>
+  **Dado** · Parto de «Tu entrenamiento» con los datos de F05 y los valores propuestos en la ficha.<br>
+  **Cuando** · Realizo el recorrido «Progreso» con toque y luego con ratón, en ejecuciones independientes.<br>
+  **Entonces** · En cada formato se cumple el resultado de F05 con un máximo de 1 acción y 1 nivel de profundidad. Se mantienen los avisos y confirmaciones requeridos.<br>
+  Escenario `E2E-20-N04`
+
+- [ ] **N05** · Mantener la jerarquía y el acceso a los controles (RNF-14).<br>
+  **Dado** · La vista de «Comparar las últimas revisiones» se presenta a 320, 390, 900 y 1366 px de ancho o su equivalente lógico.<br>
+  **Cuando** · Recorro los controles con entrada táctil o ratón y repito con teclado y lector de pantalla en los entornos compatibles.<br>
+  **Entonces** · Al recorrer cada dato se identifica la medida y su fecha, incluso cuando las columnas se apilan en móvil. Los controles se alcanzan en orden, con nombre y foco visible. Sus áreas activas miden al menos 44 × 44 unidades lógicas, sin recortes ni desplazamiento horizontal de la página.<br>
+  Escenario `E2E-20-N05`
 
 ## Diseño lógico del frontend
 

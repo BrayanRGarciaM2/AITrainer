@@ -45,4 +45,4 @@ En la ficha de la historia, descarga el archivo .drawio y ábrelo en draw.io med
 
 ## Alcance de las pruebas
 
-Los 186 escenarios están escritos como Dado, Cuando y Entonces. Están pendientes de automatización y ejecución. El [prototipo y sus pruebas](https://github.com/BrayanRGarciaM2/AITrainer/tree/reference/prototype) se conservan en la rama de referencia. Las historias se validarán sobre la nueva implementación.
+Los 306 escenarios están escritos como Dado, Cuando y Entonces. Están pendientes de automatización y ejecución. El [prototipo y sus pruebas](https://github.com/BrayanRGarciaM2/AITrainer/tree/reference/prototype) se conservan en la rama de referencia. Las historias se validarán sobre la nueva implementación.

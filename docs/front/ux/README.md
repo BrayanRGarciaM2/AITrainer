@@ -48,7 +48,7 @@ Las 30 historias tienen una vista móvil y otra web con datos de ejemplo. Cada f
 
 ## Decisiones comunes
 
-- **Navegación.** Hoy, Sesión, Progreso, Historial y Datos mantienen nombre y orden. La barra se encuentra abajo en móvil y en la cabecera en web. El selector de HU es una ayuda para revisar el prototipo. No interviene en los recorridos medidos.
+- **Navegación.** Hoy, Sesión, Progreso, Historial y Datos mantienen nombre y orden. La barra se encuentra abajo en móvil y en la cabecera en web. Los nombres de las pantallas y rutas describen la tarea. Las referencias internas se reservan para las fichas y la matriz E2E.
 - **Jerarquía.** Cada vista identifica la tarea y su contexto. La acción principal usa un botón sólido. El verde claro se reserva para la acción sobre fondo oscuro. Las acciones irreversibles llevan texto específico y una confirmación, con una salida segura.
 - **Carga cognitiva.** El bloque principal precede a la información secundaria en móvil. En web, la segunda columna muestra contexto, referencias y pasos siguientes. Los detalles opcionales se despliegan bajo demanda. La sesión mantiene visibles el ejercicio, la serie y el objetivo.
 - **Accesibilidad.** La selección, los estados y los avisos se describen con texto. El mapa corporal se acompaña de nombres de músculos y ejercicios. El sonido se puede desactivar. El foco visible y los mensajes de error permiten volver al campo correspondiente.
@@ -58,7 +58,9 @@ Las 30 historias tienen una vista móvil y otra web con datos de ejemplo. Cada f
 
 Se usó el prototipo local en Chrome sin conexión. Se reprodujeron los 30 recorridos con entrada táctil emulada a 390 px y con ratón a 1366 px. Los resultados son iguales en ambos formatos. Las capturas muestran páginas completas, incluida la zona que puede requerir desplazamiento.
 
-En las 120 combinaciones de vista y ancho (320, 390, 900 y 1366 px) no se detectó desplazamiento horizontal. Los botones, entradas y controles de despliegue visibles en los estados iniciales tenían texto o etiqueta y un tamaño de al menos 44 × 44 px CSS. Se comprobó con teclado el paso de HU-08 a HU-10, el foco al introducir cero repeticiones y el retorno del foco al cerrar el selector de historias con Escape.
+Se revisaron los textos, títulos, rutas, etiquetas accesibles y contenido generado por estilos de las 30 vistas y de los recorridos medidos. No aparecieron códigos de historias, casos de uso ni escenarios.
+
+En las 120 combinaciones de vista y ancho (320, 390, 900 y 1366 px) no se detectó desplazamiento horizontal. Los botones, entradas y controles de despliegue visibles en los estados iniciales tenían texto o etiqueta y un tamaño de al menos 44 × 44 px CSS. Se comprobó con teclado el paso de HU-08 a HU-10, el foco al introducir cero repeticiones y el retorno del foco al cerrar el detalle del historial con Escape.
 
 | Par de colores | Texto | Fondo | Contraste calculado |
 | --- | --- | --- | ---: |

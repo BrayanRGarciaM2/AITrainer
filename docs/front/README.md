@@ -29,4 +29,4 @@ Los diagramas y las pestañas de draw.io están en inglés. Las historias y sus 
 
 ## Historias y pruebas
 
-Las [30 historias](Historias.md) tienen su propia carpeta en [HU](HU). Cada ficha incluye el caso de uso, los componentes, los paquetes, la secuencia, el archivo editable y los criterios de aceptación. La [matriz E2E](E2E.md) reúne 186 escenarios aún sin ejecutar. Las pruebas de accesibilidad y tamaños de pantalla se aplicarán a los entornos elegidos.
+Las [30 historias](Historias.md) tienen su propia carpeta en [HU](HU). Cada ficha incluye el caso de uso, los componentes, los paquetes, la secuencia, el archivo editable y los criterios de aceptación. La [matriz E2E](E2E.md) reúne 306 escenarios aún sin ejecutar. Las pruebas de accesibilidad y tamaños de pantalla se aplicarán a los entornos elegidos.

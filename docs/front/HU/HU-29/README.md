@@ -12,7 +12,7 @@
 
 | [Móvil · 1 toque](mobile.png) | [Web · 1 clic](web.png) |
 | --- | --- |
-| [<img src="mobile.png" width="184" alt="HU-29 en móvil. Hacer el calentamiento guiado">](mobile.png) | [<img src="web.png" width="620" alt="HU-29 en web. Hacer el calentamiento guiado">](web.png) |
+| [<img src="mobile.png" width="184" alt="Vista móvil. Hacer el calentamiento guiado">](mobile.png) | [<img src="web.png" width="620" alt="Vista web. Hacer el calentamiento guiado">](web.png) |
 
 **Recorrido** · Calentamiento guiado
 
@@ -90,6 +90,12 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
   **Entonces** · Llego al primer ejercicio de fuerza sin series realizadas, descansos añadidos ni avance del ciclo.  
   Escenario `E2E-29-F06`
 
+- [ ] **F07** · Relacionar el primer paso con los músculos previstos (RF-34).<br>
+  **Dado** · La rutina elegida contiene pecho y tríceps y hay calentamientos guardados que cubren ambos.<br>
+  **Cuando** · Abro Calentamiento guiado desde la preparación.<br>
+  **Entonces** · Veo los músculos previstos sin duplicados y el primer paso aplicable del catálogo con su posición y duración o repeticiones. Puedo avanzar sin iniciar un reloj obligatorio.<br>
+  Escenario `E2E-29-F07`
+
 ### Criterios de aceptación no funcionales
 
 - [ ] **N01** · Conservar la guía generada al reanudar (RNF-05).  
@@ -115,6 +121,24 @@ Cada criterio define un escenario pendiente de automatizar. Las variantes se com
   **Cuando** · Genero ambas guías.  
   **Entonces** · Los identificadores, el orden y las cantidades de los pasos coinciden.  
   Escenario `E2E-29-N04`
+
+- [ ] **N05** · Usar lenguaje de entrenamiento en la interfaz (RNF-12).<br>
+  **Dado** · Abro la vista para hacer el calentamiento guiado en móvil y web.<br>
+  **Cuando** · Reviso la pantalla, los estados alternativos aplicables, los avisos y los diálogos, incluidos el título, la ruta visible y los nombres accesibles.<br>
+  **Entonces** · Los textos propios de la aplicación describen acciones o datos de entrenamiento. No aparecen códigos de historias, casos, requisitos, pruebas, componentes ni paquetes, ni selectores de historias. Se conservan cantidades y posiciones reales.<br>
+  Escenario `E2E-29-N05`
+
+- [ ] **N06** · Limitar acciones y profundidad del recorrido (RNF-13).<br>
+  **Dado** · Parto de «Preparar sesión» con los datos de F07 y los valores propuestos en la ficha.<br>
+  **Cuando** · Realizo el recorrido «Calentamiento guiado» con toque y luego con ratón, en ejecuciones independientes.<br>
+  **Entonces** · En cada formato se cumple el resultado de F07 con un máximo de 1 acción y 1 nivel de profundidad. Se mantienen los avisos y confirmaciones requeridos.<br>
+  Escenario `E2E-29-N06`
+
+- [ ] **N07** · Mantener la jerarquía y el acceso a los controles (RNF-14).<br>
+  **Dado** · La vista de «Comenzar el calentamiento según los músculos» se presenta a 320, 390, 900 y 1366 px de ancho o su equivalente lógico.<br>
+  **Cuando** · Recorro los controles con entrada táctil o ratón y repito con teclado y lector de pantalla en los entornos compatibles.<br>
+  **Entonces** · El paso, su posición y la cantidad se anuncian juntos. El nombre de cada músculo está disponible en texto y el avance es operable por teclado. Los controles se alcanzan en orden, con nombre y foco visible. Sus áreas activas miden al menos 44 × 44 unidades lógicas, sin recortes ni desplazamiento horizontal de la página.<br>
+  Escenario `E2E-29-N07`
 
 ## Diseño lógico del frontend
 
